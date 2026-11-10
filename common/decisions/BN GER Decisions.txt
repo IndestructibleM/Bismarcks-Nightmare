@@ -280,6 +280,7 @@ GER_root_out_reaction_cat = {
                     modifier = GER_DNVP_activity
                 }
             }
+            is_ai = no
         }
         available = {
             has_country_flag = GER_fighting_DNVP
