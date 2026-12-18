@@ -1,6 +1,7 @@
 equipments = {
 	#archetype
 	train_equipment = {
+		lend_lease_cost = 20 # BN: added from vanilla 1.19
 		year = 1910
 
 		is_archetype = yes

@@ -12,7 +12,7 @@ characters={
 		name=QBC_louis-alexandre_taschereau
 		portraits={ civilian={ large=GFX_portrait_Arthur_Seyss_Inquart } }
 		country_leader={
-			ideology=liberalism
+			ideology=conservatism
 			expire="1965.1.1.1"
 			id=-1
 		}
@@ -30,7 +30,7 @@ characters={
 		name=QBC_maurice_duplessis
 		portraits={ civilian={ large=GFX_portrait_FRA_denis_guillaumat } }
 		country_leader={
-			ideology=despotism
+			ideology=oligarchism
 			expire="1965.1.1.1"
 			id=-1
 		}

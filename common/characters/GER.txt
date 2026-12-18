@@ -67,7 +67,7 @@ characters = {
 			}
 			# He is meant to be quite hidden since he is an easter-egg for the most part
 			visible = {
-				has_completed_focus = GER_expatriate_the_communists_ww
+				always = no # BN_MISSING_FOCUS: GER_expatriate_the_communists_ww
 				has_country_flag = GER_strasserism_relevant_in_germany_flag
 			}
 			available = {
@@ -255,7 +255,7 @@ characters = {
 			logistics_skill = 2
 			visible = {
 				NOT = {
-					has_completed_focus = GER_reorganize_the_wehrmacht
+					always = no # BN_MISSING_FOCUS: GER_reorganize_the_wehrmacht
 				}
 			}
 		}
@@ -270,12 +270,12 @@ characters = {
 			}
 			visible = {
 				NOT = {
-					has_completed_focus = GER_reorganize_the_wehrmacht
+					always = no # BN_MISSING_FOCUS: GER_reorganize_the_wehrmacht
 				}
 			}
 			available = {
 				NOT = {
-					has_completed_focus = GER_reorganize_the_wehrmacht
+					always = no # BN_MISSING_FOCUS: GER_reorganize_the_wehrmacht
 				}
 			}
 			traits = {
@@ -356,7 +356,7 @@ characters = {
 			legacy_id = 10
 			visible = {
 				OR = {
-					has_completed_focus = GER_bribe_senior_officers
+					always = no # BN_MISSING_FOCUS: GER_bribe_senior_officers
 					has_global_flag = GER_civil_war_has_started
 				}
 			}
@@ -379,7 +379,7 @@ characters = {
 			planning_skill = 2
 			logistics_skill = 2
 			visible = {
-				has_completed_focus = GER_reorganize_nationale_volksarmee
+				always = no # BN_MISSING_FOCUS: GER_reorganize_nationale_volksarmee
 			}
 		}
 	}
@@ -413,7 +413,7 @@ characters = {
 			}
 			visible = {
 				NOT = {
-					has_completed_focus = GER_reorganize_the_wehrmacht
+					always = no # BN_MISSING_FOCUS: GER_reorganize_the_wehrmacht
 				}
 			}
 			available = {
@@ -423,7 +423,7 @@ characters = {
 					}
 					not_already_hired_except_as = high_command
 					NOT = {
-						has_completed_focus = GER_reorganize_the_wehrmacht
+						always = no # BN_MISSING_FOCUS: GER_reorganize_the_wehrmacht
 					}
 				}
 			}
@@ -446,14 +446,14 @@ characters = {
 			}
 			visible = {
 				NOT = {
-					has_completed_focus = GER_remilitarize_the_rhineland
-					has_completed_focus = GER_the_monarchy_compromise_ww
-					has_completed_focus = GER_start_the_proletarian_revolution
+					always = no # BN_MISSING_FOCUS: GER_remilitarize_the_rhineland
+					always = no # BN_MISSING_FOCUS: GER_the_monarchy_compromise_ww
+					always = no # BN_MISSING_FOCUS: GER_start_the_proletarian_revolution
 				}
 			}
 			available = {
 				not_already_hired_except_as = army_chief
-				has_completed_focus = GER_prussian_artillery
+				always = no # BN_MISSING_FOCUS: GER_prussian_artillery
 			}
 			traits = {
 				army_chief_army_high_command
@@ -473,7 +473,7 @@ characters = {
 			logistics_skill = 3
 			visible = {
 				NOT = {
-					has_completed_focus = GER_reorganize_the_wehrmacht
+					always = no # BN_MISSING_FOCUS: GER_reorganize_the_wehrmacht
 				}
 			}
 		}
@@ -496,7 +496,7 @@ characters = {
 			logistics_skill = 3
 			visible = {
 				NOT = {
-					has_completed_focus = GER_reorganize_the_wehrmacht
+					always = no # BN_MISSING_FOCUS: GER_reorganize_the_wehrmacht
 				}
 			}
 		}
@@ -537,7 +537,7 @@ characters = {
 				original_tag = GER
 			}
 			available = {
-				has_completed_focus = GER_adopt_new_panzer_doctrine
+				always = no # BN_MISSING_FOCUS: GER_adopt_new_panzer_doctrine
 			}
 			traits = {
 				army_armored_3
@@ -547,16 +547,16 @@ characters = {
 				base = 8
 				modifier = {
 					factor = 0
-					has_completed_focus = GER_start_the_proletarian_revolution
+					always = no # BN_MISSING_FOCUS: GER_start_the_proletarian_revolution
 					NOT = {
-						has_completed_focus = GER_the_peoples_victory
+						always = no # BN_MISSING_FOCUS: GER_the_peoples_victory
 					}
 				}
 			}
 		}
 		
 		corps_commander = {
-			visible = { has_completed_focus = GER_adopt_new_panzer_doctrine }
+			visible = { always = no } # BN_MISSING_FOCUS: GER_adopt_new_panzer_doctrine
 			traits = { trait_reckless media_personality armor_officer war_hero trickster }
 			skill = 4
 			attack_skill = 5
@@ -616,7 +616,7 @@ characters = {
 				original_tag = GER
 			}
 			available = {
-				has_completed_focus = GER_adopt_new_panzer_doctrine
+				always = no # BN_MISSING_FOCUS: GER_adopt_new_panzer_doctrine
 			}
 			traits = {
 				blitzkrieg_theorist
@@ -624,7 +624,7 @@ characters = {
 		}
 		
 		corps_commander = {
-			visible = { has_completed_focus = GER_adopt_new_panzer_doctrine }
+			visible = { always = no } # BN_MISSING_FOCUS: GER_adopt_new_panzer_doctrine
 			traits = { brilliant_strategist career_officer armor_officer trickster panzer_leader }
 			skill = 4
 			attack_skill = 3
@@ -773,7 +773,7 @@ characters = {
 			}
 
 			available = {
-				has_completed_focus = GER_fallschirmjager
+				always = no # BN_MISSING_FOCUS: GER_fallschirmjager
 			}
 		}
 		
@@ -786,7 +786,7 @@ characters = {
 			logistics_skill = 3
 			legacy_id = 16
 			visible = {
-				has_completed_focus = GER_fallschirmjager
+				always = no # BN_MISSING_FOCUS: GER_fallschirmjager
 			}
 		}
 	}
@@ -829,7 +829,7 @@ characters = {
 			visible = {
 				OR = {
 					has_global_flag = GER_civil_war_has_started
-					has_completed_focus = GER_bribe_senior_officers
+					always = no # BN_MISSING_FOCUS: GER_bribe_senior_officers
 				}
 			}
 		}
@@ -890,7 +890,7 @@ characters = {
 			legacy_id = 25
 
 			visible = {
-				has_completed_focus = GER_panzer_troops_school
+				always = no # BN_MISSING_FOCUS: GER_panzer_troops_school
 			}
 		}
 	}
@@ -968,7 +968,7 @@ characters = {
 			legacy_id = 34
 
 			visible = {
-				has_completed_focus = GER_lessons_of_the_great_war
+				always = no # BN_MISSING_FOCUS: GER_lessons_of_the_great_war
 			}
 		}
 	}
@@ -1010,7 +1010,7 @@ characters = {
 			legacy_id = 21
 
 			visible = {
-				has_completed_focus = GER_lessons_of_the_great_war
+				always = no # BN_MISSING_FOCUS: GER_lessons_of_the_great_war
 			}
 		}
 	}
@@ -1034,7 +1034,7 @@ characters = {
 
 			visible = {
 				OR = {
-					has_completed_focus = GER_strengthen_the_waffen_ss
+					always = no # BN_MISSING_FOCUS: GER_strengthen_the_waffen_ss
 					has_global_flag = GER_civil_war_has_started
 				}
 			}
@@ -1082,7 +1082,7 @@ characters = {
 			legacy_id = -1
 
 			visible = {
-				has_completed_focus = GER_re_form_the_freikorps
+				always = no # BN_MISSING_FOCUS: GER_re_form_the_freikorps
 			}
 		}
 	}
@@ -1103,7 +1103,7 @@ characters = {
 			planning_skill = 2
 			logistics_skill = 3
 			visible = {
-				has_completed_focus = GER_oppose_hitler_ww
+				always = no # BN_MISSING_FOCUS: GER_oppose_hitler_ww
 				NOT = {
 					has_government = communism
 				}
@@ -1130,7 +1130,7 @@ characters = {
 
 			visible = {
 				OR = {
-					has_completed_focus = GER_strengthen_the_waffen_ss
+					always = no # BN_MISSING_FOCUS: GER_strengthen_the_waffen_ss
 					has_global_flag = GER_civil_war_has_started
 				}
 			}
@@ -1156,7 +1156,7 @@ characters = {
 
 			visible = {
 				OR = {
-					has_completed_focus = GER_strengthen_the_waffen_ss
+					always = no # BN_MISSING_FOCUS: GER_strengthen_the_waffen_ss
 					has_global_flag = GER_civil_war_has_started
 				}
 			}
@@ -1182,7 +1182,7 @@ characters = {
 
 			visible = {
 				OR = {
-					has_completed_focus = GER_strengthen_the_waffen_ss
+					always = no # BN_MISSING_FOCUS: GER_strengthen_the_waffen_ss
 					has_global_flag = GER_civil_war_has_started
 				}
 			}
@@ -1273,7 +1273,7 @@ characters = {
 			planning_skill = 2
 			logistics_skill = 2
 			visible = {
-				has_completed_focus = GER_panzer_troops_school
+				always = no # BN_MISSING_FOCUS: GER_panzer_troops_school
 			}
 		}
 	}
@@ -1294,7 +1294,7 @@ characters = {
 			planning_skill = 2
 			logistics_skill = 2
 			visible = {
-				has_completed_focus = GER_reorganize_nationale_volksarmee
+				always = no # BN_MISSING_FOCUS: GER_reorganize_nationale_volksarmee
 			}
 		}
 	}
@@ -1315,7 +1315,7 @@ characters = {
 			planning_skill = 1
 			logistics_skill = 1
 			visible = {
-				has_completed_focus = GER_reorganize_nationale_volksarmee
+				always = no # BN_MISSING_FOCUS: GER_reorganize_nationale_volksarmee
 			}
 		}
 	}
@@ -1336,7 +1336,7 @@ characters = {
 			planning_skill = 3
 			logistics_skill = 2
 			visible = {
-				has_completed_focus = GER_reorganize_nationale_volksarmee
+				always = no # BN_MISSING_FOCUS: GER_reorganize_nationale_volksarmee
 			}
 		}
 	}
@@ -1370,7 +1370,7 @@ characters = {
 				original_tag = GER
 			}
 			available = {
-				has_completed_focus = GER_trade_interdiction
+				always = no # BN_MISSING_FOCUS: GER_trade_interdiction
 			}
 			traits = {
 				navy_chief_commerce_raiding_3
@@ -1457,7 +1457,7 @@ characters = {
 				original_tag = GER
 			}
 			available = {
-				has_completed_focus = GER_wolfpack_tactics
+				always = no # BN_MISSING_FOCUS: GER_wolfpack_tactics
 			}
 			traits = {
 				submarine_specialist
@@ -1623,7 +1623,7 @@ characters = {
 				original_tag = GER
 			}
 			available = {
-				has_completed_focus = GER_dive_bombers
+				always = no # BN_MISSING_FOCUS: GER_dive_bombers
 			}
 			traits = {
 				dive_bomber
@@ -1727,7 +1727,7 @@ characters = {
 				original_tag = GER
 			}
 			available = {
-				has_completed_focus = GER_instill_auftragstaktik
+				always = no # BN_MISSING_FOCUS: GER_instill_auftragstaktik
 			}
 			traits = {
 				army_chief_offensive_2
@@ -1753,7 +1753,7 @@ characters = {
 				original_tag = GER
 			}
 			available = {
-				has_completed_focus = GER_develop_modern_maneuver_warfare
+				always = no # BN_MISSING_FOCUS: GER_develop_modern_maneuver_warfare
 			}
 			traits = {
 				army_chief_maneuver_2
@@ -1796,7 +1796,7 @@ characters = {
 				original_tag = GER
 			}
 			available = {
-				has_completed_focus = GER_re_establish_the_seekriegsleitung
+				always = no # BN_MISSING_FOCUS: GER_re_establish_the_seekriegsleitung
 			}
 			traits = {
 				navy_chief_maneuver_2
@@ -1849,13 +1849,13 @@ characters = {
 			}
 			available = {
 				has_government = ultranationalism
-				NOT = { has_completed_focus = GER_ascension_of_goring }
+				NOT = { always = no } # BN_MISSING_FOCUS: GER_ascension_of_goring
 			}
 			visible = {
 				always = no #MM: Part of Inner Circle.
 				has_government = ultranationalism
 				NOT = {
-					has_completed_focus = GER_oppose_hitler_ww
+					always = no # BN_MISSING_FOCUS: GER_oppose_hitler_ww
 				}
 			}
 			traits = {
@@ -1881,7 +1881,7 @@ characters = {
 			visible = {
 				has_government = ultranationalism
 				NOT = {
-					has_completed_focus = GER_oppose_hitler_ww
+					always = no # BN_MISSING_FOCUS: GER_oppose_hitler_ww
 				}
 			}
 			traits = {
@@ -1933,7 +1933,7 @@ characters = {
 				original_tag = GER
 			}
 			available = {
-				has_completed_focus = GER_expanding_the_luftwaffe
+				always = no # BN_MISSING_FOCUS: GER_expanding_the_luftwaffe
 			}
 			traits = {
 				air_chief_all_weather_2
@@ -1960,7 +1960,7 @@ characters = {
 			}
 			available = {
 				NOT = { has_government = ultranationalism }
-				has_completed_focus = GER_reorganize_the_luftwaffe
+				always = no # BN_MISSING_FOCUS: GER_reorganize_the_luftwaffe
 			}
 			traits = {
 				air_chief_ground_support_3
@@ -2082,7 +2082,7 @@ characters = {
 				original_tag = GER
 			}
 			available = {
-				has_completed_focus = GER_dive_bombers
+				always = no # BN_MISSING_FOCUS: GER_dive_bombers
 			}
 			traits = {
 				air_close_air_support_2
@@ -2109,7 +2109,7 @@ characters = {
 				original_tag = GER
 			}
 			available = {
-				has_completed_focus = GER_tactical_bombers
+				always = no # BN_MISSING_FOCUS: GER_tactical_bombers
 			}
 			traits = {
 				air_tactical_bombing_2
@@ -2136,7 +2136,7 @@ characters = {
 				original_tag = GER
 			}
 			available = {
-				has_completed_focus = GER_uralbomber_program
+				always = no # BN_MISSING_FOCUS: GER_uralbomber_program
 			}
 			traits = {
 				air_strategic_bombing_2
@@ -2187,7 +2187,7 @@ characters = {
 				original_tag = GER
 			}
 			available = {
-				has_completed_focus = GER_salvage_captured_equipment
+				always = no # BN_MISSING_FOCUS: GER_salvage_captured_equipment
 			}
 			traits = {
 				GER_adaptive_engineer
@@ -2215,9 +2215,9 @@ characters = {
 			}
 			available = {
 				OR = {
-					has_completed_focus = GER_rocketry_innovations
-					has_completed_focus = GER_wunderwaffe
-					has_completed_focus = GER_glorious_mechanical_machinations
+					always = no # BN_MISSING_FOCUS: GER_rocketry_innovations
+					always = no # BN_MISSING_FOCUS: GER_wunderwaffe
+					always = no # BN_MISSING_FOCUS: GER_glorious_mechanical_machinations
 				}
 			}
 			traits = {
@@ -2246,7 +2246,7 @@ characters = {
 				original_tag = FIN
 			}
 			available = {
-				has_completed_focus = FIN_german_military_advisors
+				always = no # BN_MISSING_FOCUS: FIN_german_military_advisors
 				NOT = { has_war_with = GER }
 				NOT = { has_government = communism }
 			}
@@ -2290,8 +2290,8 @@ characters = {
 					has_country_flag = GER_reinstated_nazi_leadership
 					NOT = {
 						OR = {
-							has_completed_focus = GER_heed_von_neuraths_concerns
-							has_completed_focus = GER_oppose_hitler_ww
+							always = no # BN_MISSING_FOCUS: GER_heed_von_neuraths_concerns
+							always = no # BN_MISSING_FOCUS: GER_oppose_hitler_ww
 						}
 					}
 				}
@@ -2299,7 +2299,7 @@ characters = {
 			available = {
 				OR = {
 					AND = {
-						has_completed_focus = GER_reorganize_the_wehrmacht
+						always = no # BN_MISSING_FOCUS: GER_reorganize_the_wehrmacht
 						has_government = ultranationalism 
 					}
 					has_country_flag = GER_reinstated_nazi_leadership 
@@ -2334,14 +2334,14 @@ characters = {
 			visible = {
 				NOT = {
 					OR = {
-						has_completed_focus = GER_reorganize_the_wehrmacht
-						has_completed_focus = GER_oppose_hitler_ww
+						always = no # BN_MISSING_FOCUS: GER_reorganize_the_wehrmacht
+						always = no # BN_MISSING_FOCUS: GER_oppose_hitler_ww
 					}
 				}
 			}
 			available = {
 				NOT = { has_government = communism }
-				has_completed_focus = GER_heed_von_neuraths_concerns
+				always = no # BN_MISSING_FOCUS: GER_heed_von_neuraths_concerns
 			}
 			cost = 50
 			traits = {
@@ -2481,8 +2481,8 @@ characters = {
 				has_government = ultranationalism
 				NOT = {
 					OR = {
-						has_completed_focus = GER_oppose_hitler
-						has_completed_focus = GER_oppose_hitler_ww
+						always = no # BN_MISSING_FOCUS: GER_oppose_hitler
+						always = no # BN_MISSING_FOCUS: GER_oppose_hitler_ww
 					}
 				}
 			}
@@ -2521,7 +2521,7 @@ characters = {
 					}
 					NOT = {
 						has_autonomy_state = autonomy_supervised_state
-						has_completed_focus = GER_ascension_of_goebbels
+						always = no # BN_MISSING_FOCUS: GER_ascension_of_goebbels
 					}
 				}
 			}
@@ -2562,7 +2562,7 @@ characters = {
 					GER_martin_bormann = {
 						is_hired_as_advisor  = yes 
 					}
-					has_completed_focus = GER_party_chancellor_hess
+					always = no # BN_MISSING_FOCUS: GER_party_chancellor_hess
 				}
 				OR = {
 					has_government = ultranationalism 
@@ -2573,7 +2573,7 @@ characters = {
 				always = no #MM: Part of Inner Circle.
 				has_government = ultranationalism
 				NOT = {
-					has_completed_focus = GER_oppose_hitler_ww
+					always = no # BN_MISSING_FOCUS: GER_oppose_hitler_ww
 				}
 			}
 			traits = {
@@ -2607,13 +2607,13 @@ characters = {
 					has_government = ultranationalism 
 					has_country_flag = GER_reinstated_nazi_leadership 
 				}
-				NOT = { has_completed_focus = GER_ascension_of_himmler }
+				NOT = { always = no } # BN_MISSING_FOCUS: GER_ascension_of_himmler
 			}
 			visible = {
 				always = no #MM: Part of Inner Circle.
 				has_government = ultranationalism
 				NOT = {
-					has_completed_focus = GER_oppose_hitler_ww
+					always = no # BN_MISSING_FOCUS: GER_oppose_hitler_ww
 				}
 			}
 			on_add = {
@@ -2644,7 +2644,7 @@ characters = {
 					GER_rudolf_hess = {
 						is_hired_as_advisor  = yes 
 					}
-					has_completed_focus = GER_party_chancellor_bormann
+					always = no # BN_MISSING_FOCUS: GER_party_chancellor_bormann
 				}
 				OR = {
 					has_government = ultranationalism 
@@ -2655,7 +2655,7 @@ characters = {
 				always = no #MM: Part of Inner Circle.
 				has_government = ultranationalism
 				NOT = {
-					has_completed_focus = GER_oppose_hitler_ww
+					always = no # BN_MISSING_FOCUS: GER_oppose_hitler_ww
 				}
 			}
 			ai_will_do = {
@@ -2694,7 +2694,7 @@ characters = {
 			available = {
 				OR = {
 					has_country_flag = GER_reinstated_nazi_leadership
-					has_completed_focus = GER_fund_the_film_department
+					always = no # BN_MISSING_FOCUS: GER_fund_the_film_department
 				}
 			}
 			traits = {
@@ -2767,7 +2767,7 @@ characters = {
 					has_government = ultranationalism
 				}
 				NOT = {
-					has_completed_focus = GER_hegemony_of_the_ss
+					always = no # BN_MISSING_FOCUS: GER_hegemony_of_the_ss
 				}
 			}
 			traits = {
@@ -2833,7 +2833,7 @@ characters = {
 				}
 				visible = {
 					NOT = {
-						has_completed_focus = GER_oppose_hitler_ww
+						always = no # BN_MISSING_FOCUS: GER_oppose_hitler_ww
 					}
 				}
 				available = {
@@ -2863,12 +2863,12 @@ characters = {
 			available = {
 				has_intelligence_agency = yes
 				NOT = { 
-					has_completed_focus = GER_reorganize_secret_services
-					has_completed_focus = GER_start_the_proletarian_revolution
+					always = no # BN_MISSING_FOCUS: GER_reorganize_secret_services
+					always = no # BN_MISSING_FOCUS: GER_start_the_proletarian_revolution
 				}
 			}
 			visible = {
-				NOT = { has_completed_focus = GER_start_the_proletarian_revolution }
+				NOT = { always = no } # BN_MISSING_FOCUS: GER_start_the_proletarian_revolution
 			}
 			traits = {
 				head_of_the_abwehr
@@ -2894,7 +2894,7 @@ characters = {
 				NOT = {
 					AND = {
 						has_government = ultranationalism
-						has_completed_focus = GER_remilitarize_the_rhineland
+						always = no # BN_MISSING_FOCUS: GER_remilitarize_the_rhineland
 					}
 				}
 			}
@@ -2905,10 +2905,10 @@ characters = {
 							has_dlc = "Gotterdammerung"
 						}
 					}
-					has_completed_focus = GER_oppose_hitler 
+					always = no # BN_MISSING_FOCUS: GER_oppose_hitler
 				}
 				ELSE = {
-					has_completed_focus = GER_oppose_hitler_ww 
+					always = no # BN_MISSING_FOCUS: GER_oppose_hitler_ww
 				}
 			}
 			traits = {
@@ -2943,10 +2943,10 @@ characters = {
 						AND = {
 							original_tag = GER
 							has_government = ultranationalism
-							has_completed_focus = GER_remilitarize_the_rhineland
+							always = no # BN_MISSING_FOCUS: GER_remilitarize_the_rhineland
 						}
 					}
-					has_completed_focus = GER_start_the_proletarian_revolution
+					always = no # BN_MISSING_FOCUS: GER_start_the_proletarian_revolution
 				}
 			}
 			available = {
@@ -2956,12 +2956,12 @@ characters = {
 							has_dlc = "Gotterdammerung"
 						}
 					}
-					has_completed_focus = GER_revive_the_kaiserreich 
+					always = no # BN_MISSING_FOCUS: GER_revive_the_kaiserreich
 				}
 				ELSE = {
 					OR = {
-						has_completed_focus = GER_revive_the_kaiserreich_ww  
-						has_completed_focus = COG_invite_german_kasierist_exiles 
+						always = no # BN_MISSING_FOCUS: GER_revive_the_kaiserreich_ww
+						always = no # BN_MISSING_FOCUS: COG_invite_german_kasierist_exiles
 					}
 				}
 			}
@@ -3001,10 +3001,10 @@ characters = {
 						AND = {
 							original_tag = GER
 							has_government = ultranationalism
-							has_completed_focus = GER_remilitarize_the_rhineland
+							always = no # BN_MISSING_FOCUS: GER_remilitarize_the_rhineland
 						}
 					}
-					has_completed_focus = GER_start_the_proletarian_revolution
+					always = no # BN_MISSING_FOCUS: GER_start_the_proletarian_revolution
 				}
 			}
 			available = {
@@ -3014,13 +3014,13 @@ characters = {
 							has_dlc = "Gotterdammerung"
 						}
 					}
-					has_completed_focus = GER_revive_the_kaiserreich 
+					always = no # BN_MISSING_FOCUS: GER_revive_the_kaiserreich
 				}
 				ELSE = {
 					OR = {
-						has_completed_focus = GER_revive_the_kaiserreich_ww  
-						has_completed_focus = COG_invite_german_kasierist_exiles 
-						has_completed_focus = GER_strive_for_conservative_values 
+						always = no # BN_MISSING_FOCUS: GER_revive_the_kaiserreich_ww
+						always = no # BN_MISSING_FOCUS: COG_invite_german_kasierist_exiles
+						always = no # BN_MISSING_FOCUS: GER_strive_for_conservative_values
 					}
 				}
 			}
@@ -3051,11 +3051,11 @@ characters = {
 				NOT = {
 					AND = {
 						has_government = ultranationalism
-						has_completed_focus = GER_remilitarize_the_rhineland
+						always = no # BN_MISSING_FOCUS: GER_remilitarize_the_rhineland
 					}
-					has_completed_focus = GER_revive_the_kaiserreich_ww
-					has_completed_focus = GER_revive_the_kaiserreich
-					has_completed_focus = GER_start_the_proletarian_revolution
+					always = no # BN_MISSING_FOCUS: GER_revive_the_kaiserreich_ww
+					always = no # BN_MISSING_FOCUS: GER_revive_the_kaiserreich
+					always = no # BN_MISSING_FOCUS: GER_start_the_proletarian_revolution
 				}
 			}
 			available = {
@@ -3065,10 +3065,10 @@ characters = {
 							has_dlc = "Gotterdammerung"
 						}
 					}
-					has_completed_focus = GER_reestablish_free_elections 
+					always = no # BN_MISSING_FOCUS: GER_reestablish_free_elections
 				}
 				ELSE = {
-					has_completed_focus = GER_re_establish_free_elections_ww
+					always = no # BN_MISSING_FOCUS: GER_re_establish_free_elections_ww
 				}
 			}
 			traits = {
@@ -3097,11 +3097,11 @@ characters = {
 				NOT = {
 					AND = {
 						has_government = ultranationalism
-						has_completed_focus = GER_remilitarize_the_rhineland
+						always = no # BN_MISSING_FOCUS: GER_remilitarize_the_rhineland
 					}
-					has_completed_focus = GER_revive_the_kaiserreich_ww
-					has_completed_focus = GER_revive_the_kaiserreich
-					has_completed_focus = GER_start_the_proletarian_revolution
+					always = no # BN_MISSING_FOCUS: GER_revive_the_kaiserreich_ww
+					always = no # BN_MISSING_FOCUS: GER_revive_the_kaiserreich
+					always = no # BN_MISSING_FOCUS: GER_start_the_proletarian_revolution
 				}
 			}
 			available = {
@@ -3111,10 +3111,10 @@ characters = {
 							has_dlc = "Gotterdammerung"
 						}
 					}
-					has_completed_focus = GER_reestablish_free_elections 
+					always = no # BN_MISSING_FOCUS: GER_reestablish_free_elections
 				}
 				ELSE = {
-					has_completed_focus = GER_re_establish_free_elections_ww
+					always = no # BN_MISSING_FOCUS: GER_re_establish_free_elections_ww
 				}
 			}
 			traits = {
@@ -3149,11 +3149,11 @@ characters = {
 				NOT = {
 					AND = {
 						has_government = ultranationalism
-						has_completed_focus = GER_remilitarize_the_rhineland
+						always = no # BN_MISSING_FOCUS: GER_remilitarize_the_rhineland
 					}
-					has_completed_focus = GER_revive_the_kaiserreich_ww
-					has_completed_focus = GER_revive_the_kaiserreich
-					has_completed_focus = GER_start_the_proletarian_revolution
+					always = no # BN_MISSING_FOCUS: GER_revive_the_kaiserreich_ww
+					always = no # BN_MISSING_FOCUS: GER_revive_the_kaiserreich
+					always = no # BN_MISSING_FOCUS: GER_start_the_proletarian_revolution
 				}
 			}
 			available = {
@@ -3163,10 +3163,10 @@ characters = {
 							has_dlc = "Gotterdammerung"
 						}
 					}
-					has_completed_focus = GER_reestablish_free_elections 
+					always = no # BN_MISSING_FOCUS: GER_reestablish_free_elections
 				}
 				ELSE = {
-					has_completed_focus = GER_re_establish_free_elections_ww
+					always = no # BN_MISSING_FOCUS: GER_re_establish_free_elections_ww
 				}
 			}
 			traits = {
@@ -3205,7 +3205,7 @@ characters = {
 			visible = {
 				NOT = {
 					AND = {
-						has_completed_focus = GER_remilitarize_the_rhineland
+						always = no # BN_MISSING_FOCUS: GER_remilitarize_the_rhineland
 						has_government = ultranationalism
 					}
 				}
@@ -3252,11 +3252,11 @@ characters = {
 			}
 			visible = {
 				NOT = {
-					has_completed_focus = GER_the_four_year_plan
+					always = no # BN_MISSING_FOCUS: GER_the_four_year_plan
 				}
 			}
 			available = {
-				has_completed_focus = GER_prioritize_economic_growth
+				always = no # BN_MISSING_FOCUS: GER_prioritize_economic_growth
 				GER_walther_funk = {
 					is_hired_as_advisor = no
 				}
@@ -3285,7 +3285,7 @@ characters = {
 			legacy_id = -1
 
 			visible = {
-				has_completed_focus = GER_re_form_the_freikorps
+				always = no # BN_MISSING_FOCUS: GER_re_form_the_freikorps
 			}
 		}
 		advisor = {
@@ -3297,14 +3297,14 @@ characters = {
 			}
 			visible = {
 				NOT = {
-					has_completed_focus = GER_remilitarize_the_rhineland
-					has_completed_focus = GER_start_the_proletarian_revolution
-					has_completed_focus = GER_the_monarchy_compromise_ww
+					always = no # BN_MISSING_FOCUS: GER_remilitarize_the_rhineland
+					always = no # BN_MISSING_FOCUS: GER_start_the_proletarian_revolution
+					always = no # BN_MISSING_FOCUS: GER_the_monarchy_compromise_ww
 				}
 			}
 			available = {
 				has_government = despotism
-				has_completed_focus = GER_re_form_the_freikorps
+				always = no # BN_MISSING_FOCUS: GER_re_form_the_freikorps
 			}
 			traits = {
 				GER_freikorps_commander
@@ -3341,9 +3341,9 @@ characters = {
 				NOT = {
 					AND = {
 						has_government = ultranationalism
-						has_completed_focus = GER_remilitarize_the_rhineland
+						always = no # BN_MISSING_FOCUS: GER_remilitarize_the_rhineland
 					}
-					has_completed_focus = GER_start_the_proletarian_revolution
+					always = no # BN_MISSING_FOCUS: GER_start_the_proletarian_revolution
 				}
 			}
 			available = {
@@ -3376,12 +3376,12 @@ characters = {
 			}
 			visible = {
 				NOT = {
-					has_completed_focus = GER_remilitarize_the_rhineland
-					has_completed_focus = GER_start_the_proletarian_revolution
+					always = no # BN_MISSING_FOCUS: GER_remilitarize_the_rhineland
+					always = no # BN_MISSING_FOCUS: GER_start_the_proletarian_revolution
 				}
 			}
 			available = {
-				has_completed_focus = GER_monarchist_sentiment
+				always = no # BN_MISSING_FOCUS: GER_monarchist_sentiment
 			}
 			traits = {
 				GER_monarchist_jurist
@@ -3407,12 +3407,12 @@ characters = {
 			}
 			visible = {
 				NOT = {
-					has_completed_focus = GER_remilitarize_the_rhineland
-					has_completed_focus = GER_start_the_proletarian_revolution
+					always = no # BN_MISSING_FOCUS: GER_remilitarize_the_rhineland
+					always = no # BN_MISSING_FOCUS: GER_start_the_proletarian_revolution
 				}
 			}
 			available = {
-				has_completed_focus = GER_monarchist_sentiment
+				always = no # BN_MISSING_FOCUS: GER_monarchist_sentiment
 			}
 			traits = {
 				GER_minister_of_agriculture
@@ -3438,7 +3438,7 @@ characters = {
 			}
 			visible = {
 				NOT = {
-					has_completed_focus = GER_remilitarize_the_rhineland
+					always = no # BN_MISSING_FOCUS: GER_remilitarize_the_rhineland
 				}
 			}
 			available = {
@@ -3526,8 +3526,8 @@ characters = {
 				visible = {
 					NOT = {
 						OR = {
-							has_completed_focus = GER_remilitarize_the_rhineland
-							has_completed_focus = GER_monarchist_sentiment
+							always = no # BN_MISSING_FOCUS: GER_remilitarize_the_rhineland
+							always = no # BN_MISSING_FOCUS: GER_monarchist_sentiment
 						}
 					}
 				}
@@ -3567,19 +3567,19 @@ characters = {
 				NOT = {
 					AND = {
 						has_government = ultranationalism
-						has_completed_focus = GER_remilitarize_the_rhineland
+						always = no # BN_MISSING_FOCUS: GER_remilitarize_the_rhineland
 					}
-					has_completed_focus = GER_revive_the_kaiserreich_ww
+					always = no # BN_MISSING_FOCUS: GER_revive_the_kaiserreich_ww
 				}
 			}
 			available = {
 				is_country_leader = no
 				OR = {
-					has_completed_focus = GER_start_the_proletarian_revolution
+					always = no # BN_MISSING_FOCUS: GER_start_the_proletarian_revolution
 					has_government = communism
 				}
 				NOT = {
-					has_completed_focus = GER_revive_the_kaiserreich_ww
+					always = no # BN_MISSING_FOCUS: GER_revive_the_kaiserreich_ww
 				}
 			}
 			traits = {
@@ -3611,13 +3611,13 @@ characters = {
 			visible = {
 				NOT = {
 					OR = {
-						has_completed_focus = GER_remilitarize_the_rhineland
-						has_completed_focus = GER_monarchist_sentiment
+						always = no # BN_MISSING_FOCUS: GER_remilitarize_the_rhineland
+						always = no # BN_MISSING_FOCUS: GER_monarchist_sentiment
 					}
 				}
 			}
 			available = {
-				has_completed_focus = GER_formalize_the_intelligence_wing
+				always = no # BN_MISSING_FOCUS: GER_formalize_the_intelligence_wing
 			}
 
 			traits = {
@@ -3649,13 +3649,13 @@ characters = {
 			visible = {
 				NOT = {
 					OR = {
-						has_completed_focus = GER_remilitarize_the_rhineland
-						has_completed_focus = GER_monarchist_sentiment
+						always = no # BN_MISSING_FOCUS: GER_remilitarize_the_rhineland
+						always = no # BN_MISSING_FOCUS: GER_monarchist_sentiment
 					}
 				}
 			}
 			available = {
-				has_completed_focus = GER_legacy_of_the_spartacus_league
+				always = no # BN_MISSING_FOCUS: GER_legacy_of_the_spartacus_league
 			}
 
 			traits = {
@@ -3688,14 +3688,14 @@ characters = {
 				NOT = {
 					AND = {
 						has_government = ultranationalism
-						has_completed_focus = GER_remilitarize_the_rhineland
+						always = no # BN_MISSING_FOCUS: GER_remilitarize_the_rhineland
 					}
 					AND = {
 						OR = {	
 							has_government = despotism
 							has_government = liberalism
 						}
-						has_completed_focus = GER_monarchist_sentiment
+						always = no # BN_MISSING_FOCUS: GER_monarchist_sentiment
 					}
 				}
 			}
@@ -3733,14 +3733,14 @@ characters = {
 				NOT = {
 					AND = {
 						has_government = ultranationalism
-						has_completed_focus = GER_remilitarize_the_rhineland
+						always = no # BN_MISSING_FOCUS: GER_remilitarize_the_rhineland
 					}
 					AND = {
 						OR = {	
 							has_government = despotism
 							has_government = liberalism
 						}
-						has_completed_focus = GER_monarchist_sentiment
+						always = no # BN_MISSING_FOCUS: GER_monarchist_sentiment
 					}
 				}
 			}
@@ -3777,13 +3777,13 @@ characters = {
 			visible = {
 				NOT = {
 					OR = {
-						has_completed_focus = GER_remilitarize_the_rhineland
-						has_completed_focus = GER_monarchist_sentiment
+						always = no # BN_MISSING_FOCUS: GER_remilitarize_the_rhineland
+						always = no # BN_MISSING_FOCUS: GER_monarchist_sentiment
 					}
 				}
 			}
 			available = {
-				has_completed_focus = GER_start_the_proletarian_revolution
+				always = no # BN_MISSING_FOCUS: GER_start_the_proletarian_revolution
 			}
 
 			traits = {

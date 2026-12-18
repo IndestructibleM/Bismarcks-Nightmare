@@ -18,16 +18,17 @@ set_technology = {
 #	naval_bomber1 = 1
 #	CAS1 = 1
 	transport = 1
-	trench_warfare = 1
+	#trench_warfare = 1 # BN: not a tech in 1.19
 }
+set_grand_doctrine = grand_battleplan
 
 set_convoys = 10
 add_ideas = { neutrality_idea disarmed_nation civilian_economy }
 
-country_event = {
-    id = mer_event.8
-    days = 553
-}
+#country_event = { # BN: mer_event.8 not defined in this mod
+#    id = mer_event.8
+#    days = 553
+#}
 
 set_politics = {
 	ruling_party = despotism

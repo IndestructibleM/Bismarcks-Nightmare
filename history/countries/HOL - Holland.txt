@@ -119,7 +119,7 @@ set_popularities = {
 set_convoys = 150
 
 recruit_character = HOL_wilhelmina
-recruit_character = HOL_cornelis_jacobus_snijder
+#recruit_character = HOL_cornelis_jacobus_snijder # BN: character not defined
 recruit_character = HOL_anton_pannekoek
 recruit_character = HOL_pieter_jelles_troelstra
 recruit_character = HOL_pieter_cort_van_der_linden

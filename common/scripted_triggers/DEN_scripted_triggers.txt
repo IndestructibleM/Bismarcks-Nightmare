@@ -166,7 +166,7 @@ DEN_rearmament_seller_trigger = {
 	if = {
 		limit = {
 			NOT = {
-				has_completed_focus = DEN_strength_in_numbers
+				always = no # BN_MISSING_FOCUS: DEN_strength_in_numbers
 			}
 			is_faction_leader = no
 		}

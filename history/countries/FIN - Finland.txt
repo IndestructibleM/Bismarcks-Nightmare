@@ -483,7 +483,7 @@ set_popularities = {
 add_stability = -0.1
 
 #Event for Svinhufvud's Term Ending
-country_event = { id = AAT_finland_political.02 days = 426 }
+#country_event = { id = AAT_finland_political.02 days = 426 } # BN: event not defined in this mod
 
 
 ### VARIANTS ###

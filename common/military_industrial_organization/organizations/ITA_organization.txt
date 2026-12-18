@@ -53,7 +53,7 @@ ITA_fiat_organization = {
 		IF = {
 			limit = { FROM = { original_tag = GRE } }
 			FROM = {
-				has_completed_focus = GRE_rapprochement_with_the_italians
+				always = no # BN_MISSING_FOCUS: GRE_rapprochement_with_the_italians
 			}
 		}
 		IF = {
@@ -73,7 +73,7 @@ ITA_fiat_organization = {
 					is_subject_of = GER
 				}
 				#is_in_faction_with = GER
-				NOT = { has_completed_focus = BUL_nationalization }
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 		}
 	}
@@ -88,8 +88,8 @@ ITA_fiat_organization = {
 		
 		available = {
 			FROM = {
-				has_completed_focus = ITA_new_industrialization_program
-				has_completed_focus = ITA_strengthen_northern_industry
+				always = no # BN_MISSING_FOCUS: ITA_new_industrialization_program
+				always = no # BN_MISSING_FOCUS: ITA_strengthen_northern_industry
 			}
 		}
 
@@ -166,7 +166,7 @@ ITA_crda_organization = {
 					is_subject_of = GER
 				}
 				#is_in_faction_with = GER
-				NOT = { has_completed_focus = BUL_nationalization }
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 		}
 	}
@@ -181,8 +181,8 @@ ITA_crda_organization = {
 		
 		available = {
 			FROM = {
-				has_completed_focus = ITA_new_industrialization_program
-				has_completed_focus = ITA_strengthen_northern_industry
+				always = no # BN_MISSING_FOCUS: ITA_new_industrialization_program
+				always = no # BN_MISSING_FOCUS: ITA_strengthen_northern_industry
 			}
 		}
 
@@ -223,8 +223,8 @@ ITA_cantiere_oto_organization = {
 		
 		available = {
 			FROM = {
-				has_completed_focus = ITA_new_industrialization_program
-				has_completed_focus = ITA_strengthen_northern_industry
+				always = no # BN_MISSING_FOCUS: ITA_new_industrialization_program
+				always = no # BN_MISSING_FOCUS: ITA_strengthen_northern_industry
 			}
 		}
 
@@ -263,8 +263,8 @@ ITA_navalmeccanica_organization = {
 		
 		available = {
 			FROM = {
-				has_completed_focus = ITA_new_industrialization_program
-				has_completed_focus = ITA_modernize_the_mezzogiorno
+				always = no # BN_MISSING_FOCUS: ITA_new_industrialization_program
+				always = no # BN_MISSING_FOCUS: ITA_modernize_the_mezzogiorno
 			}
 		}
 
@@ -303,8 +303,8 @@ ITA_cantiere_navale_di_ancona_organization = {
 		
 		available = {
 			FROM = {
-				has_completed_focus = ITA_new_industrialization_program
-				has_completed_focus = ITA_modernize_the_mezzogiorno
+				always = no # BN_MISSING_FOCUS: ITA_new_industrialization_program
+				always = no # BN_MISSING_FOCUS: ITA_modernize_the_mezzogiorno
 			}
 		}
 
@@ -344,8 +344,8 @@ ITA_cantieri_navali_tosi_organization = {
 		
 		available = {
 			FROM = {
-				has_completed_focus = ITA_new_industrialization_program
-				has_completed_focus = ITA_modernize_the_mezzogiorno
+				always = no # BN_MISSING_FOCUS: ITA_new_industrialization_program
+				always = no # BN_MISSING_FOCUS: ITA_modernize_the_mezzogiorno
 			}
 		}
 
@@ -406,8 +406,8 @@ ITA_macchi_organization = {
 		
 		available = {
 			FROM = {
-				has_completed_focus = ITA_new_industrialization_program
-				has_completed_focus = ITA_strengthen_northern_industry
+				always = no # BN_MISSING_FOCUS: ITA_new_industrialization_program
+				always = no # BN_MISSING_FOCUS: ITA_strengthen_northern_industry
 			}
 		}
 
@@ -504,8 +504,8 @@ ITA_savoia_marchetti_organization = {
 		
 		available = {
 			FROM = {
-				has_completed_focus = ITA_new_industrialization_program
-				has_completed_focus = ITA_strengthen_northern_industry
+				always = no # BN_MISSING_FOCUS: ITA_new_industrialization_program
+				always = no # BN_MISSING_FOCUS: ITA_strengthen_northern_industry
 			}
 		}
 
@@ -553,8 +553,8 @@ ITA_caproni_organization = {
 		
 		available = {
 			FROM = {
-				has_completed_focus = ITA_new_industrialization_program
-				has_completed_focus = ITA_strengthen_northern_industry
+				always = no # BN_MISSING_FOCUS: ITA_new_industrialization_program
+				always = no # BN_MISSING_FOCUS: ITA_strengthen_northern_industry
 			}
 		}
 
@@ -593,8 +593,8 @@ ITA_piaggio_organization = {
 		
 		available = {
 			FROM = {
-				has_completed_focus = ITA_new_industrialization_program
-				has_completed_focus = ITA_modernize_the_mezzogiorno
+				always = no # BN_MISSING_FOCUS: ITA_new_industrialization_program
+				always = no # BN_MISSING_FOCUS: ITA_modernize_the_mezzogiorno
 			}
 		}
 
@@ -642,8 +642,8 @@ ITA_imam_organization = {
 		
 		available = {
 			FROM = {
-				has_completed_focus = ITA_new_industrialization_program
-				has_completed_focus = ITA_modernize_the_mezzogiorno
+				always = no # BN_MISSING_FOCUS: ITA_new_industrialization_program
+				always = no # BN_MISSING_FOCUS: ITA_modernize_the_mezzogiorno
 			}
 		}
 
@@ -686,8 +686,8 @@ ITA_crda_cant_organization = {
 		
 		available = {
 			FROM = {
-				has_completed_focus = ITA_new_industrialization_program
-				has_completed_focus = ITA_strengthen_northern_industry
+				always = no # BN_MISSING_FOCUS: ITA_new_industrialization_program
+				always = no # BN_MISSING_FOCUS: ITA_strengthen_northern_industry
 			}
 		}
 
@@ -757,8 +757,8 @@ ITA_fiat_aviazione_organization = {
 		
 		available = {
 			FROM = {
-				has_completed_focus = ITA_new_industrialization_program
-				has_completed_focus = ITA_strengthen_northern_industry
+				always = no # BN_MISSING_FOCUS: ITA_new_industrialization_program
+				always = no # BN_MISSING_FOCUS: ITA_strengthen_northern_industry
 			}
 		}
 
@@ -818,8 +818,8 @@ ITA_beretta_organization = {
 		
 		available = {
 			FROM = {
-				has_completed_focus = ITA_new_industrialization_program
-				has_completed_focus = ITA_strengthen_northern_industry
+				always = no # BN_MISSING_FOCUS: ITA_new_industrialization_program
+				always = no # BN_MISSING_FOCUS: ITA_strengthen_northern_industry
 			}
 		}
 
@@ -882,7 +882,7 @@ ITA_lancia_organization = {
 					is_subject_of = GER
 				}
 				#is_in_faction_with = GER
-				NOT = { has_completed_focus = BUL_nationalization }
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 		}
 	}
@@ -897,8 +897,8 @@ ITA_lancia_organization = {
 		
 		available = {
 			FROM = {
-				has_completed_focus = ITA_new_industrialization_program
-				has_completed_focus = ITA_strengthen_northern_industry
+				always = no # BN_MISSING_FOCUS: ITA_new_industrialization_program
+				always = no # BN_MISSING_FOCUS: ITA_strengthen_northern_industry
 			}
 		}
 
@@ -945,8 +945,8 @@ ITA_breda_organization = {
 		
 		available = {
 			FROM = {
-				has_completed_focus = ITA_new_industrialization_program
-				has_completed_focus = ITA_strengthen_northern_industry
+				always = no # BN_MISSING_FOCUS: ITA_new_industrialization_program
+				always = no # BN_MISSING_FOCUS: ITA_strengthen_northern_industry
 			}
 		}
 
@@ -985,8 +985,8 @@ ITA_brescia_arsenal_organization = {
 		
 		available = {
 			FROM = {
-				has_completed_focus = ITA_new_industrialization_program
-				has_completed_focus = ITA_strengthen_northern_industry
+				always = no # BN_MISSING_FOCUS: ITA_new_industrialization_program
+				always = no # BN_MISSING_FOCUS: ITA_strengthen_northern_industry
 			}
 		}
 
@@ -1013,8 +1013,8 @@ ITA_officine_meccaniche_organization = {
 		FROM = {
 			controls_state = 709
 			OR = {
-				has_completed_focus = ITA_new_industrialization_program
-				has_completed_focus = ITA_new_ricostruzione_industriale
+				always = no # BN_MISSING_FOCUS: ITA_new_industrialization_program
+				always = no # BN_MISSING_FOCUS: ITA_new_ricostruzione_industriale
 			}
 		}
 		ITA_is_northern_designer = yes
@@ -1071,7 +1071,7 @@ ITA_officine_meccaniche_organization = {
 		
 		available = {
 			FROM = {
-				has_completed_focus = ITA_new_ricostruzione_industriale
+				always = no # BN_MISSING_FOCUS: ITA_new_ricostruzione_industriale
 			}
 		}
 
@@ -1100,7 +1100,7 @@ ITA_officine_meccaniche_organization = {
 		
 		available = {
 			FROM = {
-				has_completed_focus = ITA_new_ricostruzione_industriale
+				always = no # BN_MISSING_FOCUS: ITA_new_ricostruzione_industriale
 			}
 		}
 
@@ -1127,7 +1127,7 @@ ITA_officine_meccaniche_organization = {
 		
 		available = {
 			FROM = {
-				has_completed_focus = ITA_new_ricostruzione_industriale
+				always = no # BN_MISSING_FOCUS: ITA_new_ricostruzione_industriale
 			}
 		}
 

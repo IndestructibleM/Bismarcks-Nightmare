@@ -18,8 +18,9 @@ set_technology = {
 #	naval_bomber1 = 1
 #	CAS1 = 1
 	transport = 1
-	trench_warfare = 1
+	#trench_warfare = 1 # BN: not a tech in 1.19
 }
+set_grand_doctrine = grand_battleplan
 add_ideas = { neutrality_idea civilian_economy }
 set_politics = {
 	ruling_party = despotism
@@ -40,7 +41,7 @@ create_country_leader = {
 	desc = ""
 	picture = "gfx/leaders/Europe/portrait_europe_generic_4.dds"
 	expire = "1949.5.9"
-	ideology = despotism
+	ideology = oligarchism
 	traits = {
 	}
 }

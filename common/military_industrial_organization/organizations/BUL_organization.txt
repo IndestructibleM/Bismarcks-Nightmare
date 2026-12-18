@@ -40,7 +40,7 @@ BUL_varna_naval_dockyard_organization = {
 	}
 	
 	available = {
-		FROM = { has_completed_focus = BUL_expand_varna_naval_base }
+		FROM = { always = no } # BN_MISSING_FOCUS: BUL_expand_varna_naval_base
 	}
 
 	research_bonus = 0
@@ -55,7 +55,7 @@ BUL_varna_naval_dockyard_organization = {
 		
 		available = {
 			FROM = {
-				has_completed_focus = BUL_an_aegean_sea_fleet
+				always = no # BN_MISSING_FOCUS: BUL_an_aegean_sea_fleet
 			}
 		}
 
@@ -99,7 +99,7 @@ BUL_dar_organization = {
 			limit = {
 				has_dlc = "Battle for the Bosporus"
 			}
-			FROM = { has_completed_focus = BUL_darzhavna_aeroplanna_rabotilnitsa }
+			FROM = { always = no } # BN_MISSING_FOCUS: BUL_darzhavna_aeroplanna_rabotilnitsa
 		}
 	}
 
@@ -113,7 +113,7 @@ BUL_dar_organization = {
 		
 		available = {
 			FROM = {
-				has_completed_focus = BUL_prussia_of_the_balkans
+				always = no # BN_MISSING_FOCUS: BUL_prussia_of_the_balkans
 			}
 		}
 
@@ -137,7 +137,7 @@ BUL_kaproni_bulgarski_organization = {
 	}
 
 	available = {
-		FROM = { has_completed_focus = BUL_kaproni_bulgarski }
+		FROM = { always = no } # BN_MISSING_FOCUS: BUL_kaproni_bulgarski
 	}
 
 	add_trait = { 
@@ -150,7 +150,7 @@ BUL_kaproni_bulgarski_organization = {
 		
 		available = {
 			FROM = {
-				has_completed_focus = BUL_prussia_of_the_balkans
+				always = no # BN_MISSING_FOCUS: BUL_prussia_of_the_balkans
 			}
 		}
 
@@ -192,7 +192,7 @@ BUL_dvf_organization = {
 	}
 	
 	available = {
-		FROM = { has_completed_focus = BUL_darzhavna_voenna_fabrika }
+		FROM = { always = no } # BN_MISSING_FOCUS: BUL_darzhavna_voenna_fabrika
 	}
 
 	add_trait = { 
@@ -205,7 +205,7 @@ BUL_dvf_organization = {
 		
 		available = {
 			FROM = {
-				has_completed_focus = BUL_prussia_of_the_balkans
+				always = no # BN_MISSING_FOCUS: BUL_prussia_of_the_balkans
 			}
 		}
 
@@ -229,7 +229,7 @@ BUL_dvf_sopot_organization = {
 	}
 
 	available = {
-		FROM = { has_completed_focus = BUL_found_dvf_sopot }
+		FROM = { always = no } # BN_MISSING_FOCUS: BUL_found_dvf_sopot
 	}
 
 	add_trait = { 
@@ -242,7 +242,7 @@ BUL_dvf_sopot_organization = {
 		
 		available = {
 			FROM = {
-				has_completed_focus = BUL_prussia_of_the_balkans
+				always = no # BN_MISSING_FOCUS: BUL_prussia_of_the_balkans
 			}
 		}
 

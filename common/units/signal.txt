@@ -1,5 +1,6 @@
 sub_units = {
 	signal_company = {
+		regimental = no # BN: added from vanilla 1.19
 		abbreviation = "SIG"
 		sprite = infantry
 		map_icon_category = infantry
@@ -60,6 +61,7 @@ sub_units = {
 
 	# WW - SP tech - Armored Signal - Using Armored Support Vehicle -> Command Vehicles
 	armored_signal = {
+		regimental = no # BN: added from vanilla 1.19
 		abbreviation = "ASC"
 		sprite = armored_signal
 		map_icon_category = armored

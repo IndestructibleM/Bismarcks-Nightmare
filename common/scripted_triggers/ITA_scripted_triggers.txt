@@ -32,11 +32,11 @@ ITA_missiolinis_can_have_a_new_mission = {
 }
 
 ITA_has_missiolini_easier_goals = {
-	has_completed_focus = ITA_boost_the_grand_council_of_fascism
+	always = no # BN_MISSING_FOCUS: ITA_boost_the_grand_council_of_fascism
 }
 
 ITA_missiolinis_weigh_mussolini_esta_flipado = {
-	has_completed_focus = ITA_to_live_as_a_lion
+	always = no # BN_MISSING_FOCUS: ITA_to_live_as_a_lion
 }
 
 ITA_missiolinis_weigh_mussolini_feels_invincible = {
@@ -171,7 +171,7 @@ ITA_has_disbanded_blackshirts = {
 		}
 		custom_trigger_tooltip = {
 			tooltip = ITA_has_disbanded_blackshirts_tt
-			has_completed_focus = ITA_disband_the_blackshirts
+			always = no # BN_MISSING_FOCUS: ITA_disband_the_blackshirts
 		}
 	}
 	else = {
@@ -187,9 +187,9 @@ ITA_government_is_really_fascist = {
 			has_dlc = "By Blood Alone"
 		}
 		NOT = {
-			has_completed_focus = ITA_defy_the_duce
-			has_completed_focus = ITA_disband_the_blackshirts
-			has_completed_focus = ITA_crush_opposition
+			always = no # BN_MISSING_FOCUS: ITA_defy_the_duce
+			always = no # BN_MISSING_FOCUS: ITA_disband_the_blackshirts
+			always = no # BN_MISSING_FOCUS: ITA_crush_opposition
 			has_government = communism
 		}
 	}
@@ -205,7 +205,7 @@ ITA_government_is_somewhat_fascist = {
 		}
 		OR = {
 			has_government = ultranationalism
-			has_completed_focus = ITA_utilize_the_blackshirts
+			always = no # BN_MISSING_FOCUS: ITA_utilize_the_blackshirts
 		}
 	}
 	else = {
@@ -222,9 +222,9 @@ ITA_is_going_antifascist_in_bba = {
 			has_dlc = "By Blood Alone"
 		}
 		OR = {
-			has_completed_focus = ITA_unite_the_opposition
-			has_completed_focus = ITA_defy_the_duce
-			has_completed_focus = ITA_revoke_the_acerbo_law
+			always = no # BN_MISSING_FOCUS: ITA_unite_the_opposition
+			always = no # BN_MISSING_FOCUS: ITA_defy_the_duce
+			always = no # BN_MISSING_FOCUS: ITA_revoke_the_acerbo_law
 		}
 	}
 }
@@ -232,7 +232,7 @@ ITA_is_going_antifascist_in_bba = {
 ITA_is_in_liberation_war = {
 	custom_trigger_tooltip = {
 		tooltip = ITA_is_in_liberation_war_tt
-		has_completed_focus = ITA_the_italian_liberation_war
+		always = no # BN_MISSING_FOCUS: ITA_the_italian_liberation_war
 	}
 }
 
@@ -396,9 +396,9 @@ ITA_has_rejected_monarchy = { # Used to change NS names from Regio/a to somethin
 		has_government = communism
 		AND = {
 			has_government = liberalism
-			has_completed_focus = ITA_the_italian_republic
+			always = no # BN_MISSING_FOCUS: ITA_the_italian_republic
 		}
-		has_completed_focus = ITA_capo_supremo
+		always = no # BN_MISSING_FOCUS: ITA_capo_supremo
 		tag = RSI
 	}
 	NOT = { has_cosmetic_tag = ITA_neutrality }
@@ -512,7 +512,7 @@ ITA_is_kinda_fascist = {
 		has_government = ultranationalism
 		AND = {
 			has_government = despotism
-			has_completed_focus = ITA_utilize_the_blackshirts
+			always = no # BN_MISSING_FOCUS: ITA_utilize_the_blackshirts
 		}
 	}
 }
@@ -523,7 +523,7 @@ ITA_is_anti_fascist = {
 		has_government = liberalism
 		AND = {
 			has_government = despotism
-			has_completed_focus = ITA_disband_the_blackshirts
+			always = no # BN_MISSING_FOCUS: ITA_disband_the_blackshirts
 		}
 	}
 }
@@ -629,7 +629,7 @@ ITA_is_italian_tag_for_music = {
 ITA_is_appropriate_cw_side_for_character_split = {
 	if = { #BoP CW
 		limit = {
-			NOT = { has_completed_focus = ITA_defy_the_duce }
+			NOT = { always = no } # BN_MISSING_FOCUS: ITA_defy_the_duce
 		}
 		#FASCIST
 		if = {

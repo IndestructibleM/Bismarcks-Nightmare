@@ -3,7 +3,7 @@ characters = {
 		name = "Zog I"
 		portraits = { civilian = { large = GFX_portrait_King_Zog } }
 		country_leader = {
-			ideology = despotism
+			ideology = oligarchism
 			expire="1965.1.1.1"
 			id = -1
 		}
@@ -22,7 +22,7 @@ characters = {
 		name="Eqrem Belishi"
 		portraits={ civilian={ large=GFX_portrait_Eqrem_Belishi } }
 		country_leader={
-			ideology=socialism
+			ideology=democratic_socialism
 			expire="1941.1.1.12"
 			id=-1
 		}

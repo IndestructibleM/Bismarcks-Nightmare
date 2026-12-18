@@ -57,7 +57,7 @@ create_country_leader = {
 	name = "Ahmad II"
 	desc = ""
 	picture = "gfx/leaders/SAU/Portrait_Arabia_Generic_land_1.dds"
-	ideology = despotism
+	ideology = oligarchism
 	traits = {
 		#
 	}

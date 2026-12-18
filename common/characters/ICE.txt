@@ -9,7 +9,7 @@ characters={
 
 		}
 		country_leader = {
-			ideology = liberalism
+			ideology = conservatism
 			traits = { ICE_hot_tempered_reformer }
 			expire = "1965.1.1"
 			id = -1
@@ -27,7 +27,7 @@ characters={
 					has_government = liberalism
 					has_government = despotism
 				}
-				has_completed_focus = ICE_the_kingdom_of_iceland
+				always = no # BN_MISSING_FOCUS: ICE_the_kingdom_of_iceland
 			}
 			visible = {
 			
@@ -69,8 +69,8 @@ characters={
 			
 			}
 			available = {
-				has_completed_focus = ICE_anti_capitalist_propaganda
-				NOT = { has_completed_focus = ICE_embrace_the_workers_revolution}
+				always = no # BN_MISSING_FOCUS: ICE_anti_capitalist_propaganda
+				NOT = { always = no} # BN_MISSING_FOCUS: ICE_embrace_the_workers_revolution
 			}
 			visible = {
 			
@@ -112,8 +112,8 @@ characters={
 			
 			}
 			available = {
-				has_completed_focus = ICE_anti_capitalist_propaganda
-				NOT = { has_completed_focus = ICE_state_corporatism }
+				always = no # BN_MISSING_FOCUS: ICE_anti_capitalist_propaganda
+				NOT = { always = no } # BN_MISSING_FOCUS: ICE_state_corporatism
 			}
 			visible = {
 			
@@ -653,7 +653,7 @@ characters={
 					has_government = despotism
 					has_government = liberalism
 				}
-				has_completed_focus = ICE_the_kingdom_of_iceland
+				always = no # BN_MISSING_FOCUS: ICE_the_kingdom_of_iceland
 			}
 			visible = {
 			
@@ -752,7 +752,7 @@ characters={
 			available = {
 				OR = {
 					has_government = communism 
-					has_completed_focus = ICE_political_unity
+					always = no # BN_MISSING_FOCUS: ICE_political_unity
 				}
 			}
 			visible = {
@@ -786,7 +786,7 @@ characters={
 			available = {
 				OR = {
 					has_government = communism 
-					has_completed_focus = ICE_political_unity
+					always = no # BN_MISSING_FOCUS: ICE_political_unity
 				}
 			}
 			visible = {
@@ -819,7 +819,7 @@ characters={
 			}
 			available = {
 				has_government = ultranationalism 
-				has_completed_focus = ICE_state_visits
+				always = no # BN_MISSING_FOCUS: ICE_state_visits
 			}
 			visible = {
 			

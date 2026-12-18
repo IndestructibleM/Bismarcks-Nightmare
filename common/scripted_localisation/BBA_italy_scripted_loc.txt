@@ -89,7 +89,7 @@ defined_text = {
 	name = GetAppropriatePeriodOrColon
 	text = {
 		trigger = {
-			has_completed_focus = ITA_develop_libya
+			always = no # BN_MISSING_FOCUS: ITA_develop_libya
 			
 		}
 		localization_key = generic_current_effects
@@ -139,7 +139,7 @@ defined_text = {
 	name = GetResearchPenaltiesTooltip
 	text = {
 		trigger = {
-			has_completed_focus = ITA_end_fiat_ansaldo_duopoly #Focus removes penalties
+			always = no # BN_MISSING_FOCUS: ITA_end_fiat_ansaldo_duopoly #Focus removes penalties
 		}
 		localization_key = generic_null
 	}
@@ -152,7 +152,7 @@ defined_text = {
 	name = GetArtyProductionTooltip
 	text = {
 		trigger = {
-			has_completed_focus = ITA_increase_artillery_production #Focus grants bonuses
+			always = no # BN_MISSING_FOCUS: ITA_increase_artillery_production #Focus grants bonuses
 		}
 		localization_key = ITA_military_industry_dynamic_modifier_arty_tt
 	}
@@ -165,7 +165,7 @@ defined_text = {
 	name = GetTankettesTooltip
 	text = {
 		trigger = {
-			has_completed_focus = ITA_italian_tankettes #Focus grants bonuses
+			always = no # BN_MISSING_FOCUS: ITA_italian_tankettes #Focus grants bonuses
 		}
 		localization_key = ITA_military_industry_dynamic_modifier_tankettes_tt
 	}
@@ -178,7 +178,7 @@ defined_text = {
 	name = GetSPGTooltip
 	text = {
 		trigger = {
-			has_completed_focus = ITA_self_propelled_guns #Focus grants bonuses
+			always = no # BN_MISSING_FOCUS: ITA_self_propelled_guns #Focus grants bonuses
 		}
 		localization_key = ITA_self_propelled_guns_dynamic_modifier_tt
 	}
@@ -191,7 +191,7 @@ defined_text = {
 	name = GetFerreaMoleTooltip
 	text = {
 		trigger = {
-			has_completed_focus = ITA_ferrea_mole_ferreo_cuore #Focus grants bonuses
+			always = no # BN_MISSING_FOCUS: ITA_ferrea_mole_ferreo_cuore #Focus grants bonuses
 		}
 		localization_key = ITA_ferrea_mole_ferreo_cuore_dynamic_modifier_tt
 	}
@@ -204,13 +204,13 @@ defined_text = {
 	name = GetStandardizationOrSpecializationTooltip
 	text = {
 		trigger = {
-			has_completed_focus = ITA_standardization #Focus grants bonuses
+			always = no # BN_MISSING_FOCUS: ITA_standardization #Focus grants bonuses
 		}
 		localization_key = ITA_standardization_dynamic_modifier_tt
 	}
 	text = {
 		trigger = {
-			has_completed_focus = ITA_specialization #Focus grants bonuses
+			always = no # BN_MISSING_FOCUS: ITA_specialization #Focus grants bonuses
 		}
 		localization_key = ITA_specialization_dynamic_modifier_tt
 	}
@@ -223,7 +223,7 @@ defined_text = {
 	name = GetLightCruisersTooltip
 	text = {
 		trigger = {
-			has_completed_focus = ITA_incrociatori_leggeri #Focus grants bonuses
+			always = no # BN_MISSING_FOCUS: ITA_incrociatori_leggeri #Focus grants bonuses
 		}
 		localization_key = ITA_incrociatori_leggeri_dynamic_modifier_tt
 	}
@@ -236,7 +236,7 @@ defined_text = {
 	name = GetHeavyCruisersTooltip
 	text = {
 		trigger = {
-			has_completed_focus = ITA_incrociatori_pesanti #Focus grants bonuses
+			always = no # BN_MISSING_FOCUS: ITA_incrociatori_pesanti #Focus grants bonuses
 		}
 		localization_key = ITA_incrociatori_pesanti_dynamic_modifier_tt
 	}
@@ -249,7 +249,7 @@ defined_text = {
 	name = GetDeckConversionsTooltip
 	text = {
 		trigger = {
-			has_completed_focus = ITA_refit_civilian_ships #Focus grants bonuses
+			always = no # BN_MISSING_FOCUS: ITA_refit_civilian_ships #Focus grants bonuses
 		}
 		localization_key = ITA_deck_conversions_dynamic_modifier_tt
 	}
@@ -262,7 +262,7 @@ defined_text = {
 	name = GetRailwayGunsTooltip
 	text = {
 		trigger = {
-			has_completed_focus = ITA_mobilize_the_railway_guns #Focus grants bonuses
+			always = no # BN_MISSING_FOCUS: ITA_mobilize_the_railway_guns #Focus grants bonuses
 		}
 		localization_key = ITA_mobilize_the_railway_guns_dynamic_modifier_tt
 	}
@@ -275,7 +275,7 @@ defined_text = {
 	name = GetSuperHeavyAircraftTooltip
 	text = {
 		trigger = {
-			has_completed_focus = ITA_the_king_of_the_skies #Focus grants bonuses
+			always = no # BN_MISSING_FOCUS: ITA_the_king_of_the_skies #Focus grants bonuses
 		}
 		localization_key = ITA_the_king_of_the_skies_dynamic_modifier_tt
 	}
@@ -289,8 +289,8 @@ defined_text = {
 	text = {
 		trigger = {
 			OR = {
-				has_completed_focus = ITA_modern_musculus #Focus grants bonuses
-				has_completed_focus = ITA_a_time_for_war #Focus grants bonuses
+				always = no # BN_MISSING_FOCUS: ITA_modern_musculus #Focus grants bonuses
+				always = no # BN_MISSING_FOCUS: ITA_a_time_for_war #Focus grants bonuses
 			}
 		}
 		localization_key = ITA_modern_musculus_dynamic_modifier_tt
@@ -304,7 +304,7 @@ defined_text = {
 	name = GetSuperHeavyShipsTooltip
 	text = {
 		trigger = {
-			has_completed_focus = ITA_caligulas_pride #Focus grants bonuses
+			always = no # BN_MISSING_FOCUS: ITA_caligulas_pride #Focus grants bonuses
 		}
 		localization_key = ITA_caligulas_pride_dynamic_modifier_tt
 	}
@@ -367,7 +367,7 @@ defined_text = {
 	name = GetAfricanStates
 	text = {
 		trigger = {
-			has_completed_focus = ITA_ministry_of_italian_africa
+			always = no # BN_MISSING_FOCUS: ITA_ministry_of_italian_africa
 		}
 		localization_key = BBA_italy_colonial_management_african_states
 	}
@@ -380,7 +380,7 @@ defined_text = {
 	name = GetAlbanianStates
 	text = {
 		trigger = {
-			has_completed_focus = ITA_albanian_fascist_militia
+			always = no # BN_MISSING_FOCUS: ITA_albanian_fascist_militia
 		}
 		localization_key = BBA_italy_colonial_management_albanian_states
 	}
@@ -393,8 +393,8 @@ defined_text = {
 	name = GetAndOrNothing
 	text = {
 		trigger = {
-			has_completed_focus = ITA_ministry_of_italian_africa
-			has_completed_focus = ITA_albanian_fascist_militia
+			always = no # BN_MISSING_FOCUS: ITA_ministry_of_italian_africa
+			always = no # BN_MISSING_FOCUS: ITA_albanian_fascist_militia
 		}
 		localization_key = BBA_italy_colonial_management_and
 	}
@@ -766,7 +766,7 @@ defined_text = { #Titles Vittorio Emanuele III Dies
 	name = GetVittorioDiesEventTitles
 	text = { #Emperor Title
 		trigger = { 
-			has_completed_focus = ITA_proclaim_the_italian_empire
+			always = no # BN_MISSING_FOCUS: ITA_proclaim_the_italian_empire
 		}
 		localization_key = bba_news.106.t_emperor
 	}
@@ -779,7 +779,7 @@ defined_text = { #Desc Vittorio Emanuele III Dies
 	name = GetVittorioDiesEventDesc
 	text = { #Emperor Desc
 		trigger = { 
-			has_completed_focus = ITA_proclaim_the_italian_empire
+			always = no # BN_MISSING_FOCUS: ITA_proclaim_the_italian_empire
 		}
 		localization_key = bba_news.106.desc_emperor
 	}
@@ -818,7 +818,7 @@ defined_text = { #Litoranea Balbo name based on political path
 	name = GetAppropriateLitoraneaBalboName
 	text = {
 		trigger = { 
-			has_completed_focus = ITA_defy_the_duce
+			always = no # BN_MISSING_FOCUS: ITA_defy_the_duce
 		}
 		localization_key = ITA_litoranea_balbo_alt
 	}
@@ -849,13 +849,13 @@ defined_text = { #Moschettieri del Duce name based on political path
 	text = { # Democratic
 		trigger = { 
 			has_government = liberalism
-			NOT = { has_completed_focus = ITA_monarchia_d_italia }
+			NOT = { always = no } # BN_MISSING_FOCUS: ITA_monarchia_d_italia
 		}
 		localization_key = ITA_moschettieri_del_duce_dem
 	}
 	text = { # King
 		trigger = { 
-			has_completed_focus = ITA_monarchia_d_italia
+			always = no # BN_MISSING_FOCUS: ITA_monarchia_d_italia
 		}
 		localization_key = ITA_moschettieri_del_duce_king
 	}
@@ -875,13 +875,13 @@ defined_text = { #Moschettieri del Duce desc based on political path
 	text = { # Democratic
 		trigger = { 
 			has_government = liberalism
-			NOT = { has_completed_focus = ITA_monarchia_d_italia }
+			NOT = { always = no } # BN_MISSING_FOCUS: ITA_monarchia_d_italia
 		}
 		localization_key = ITA_moschettieri_del_duce_dem_desc
 	}
 	text = { # King
 		trigger = { 
-			has_completed_focus = ITA_monarchia_d_italia
+			always = no # BN_MISSING_FOCUS: ITA_monarchia_d_italia
 		}
 		localization_key = ITA_moschettieri_del_duce_king_desc
 	}
@@ -894,7 +894,7 @@ defined_text = { #Albanian Fascist Militia name based on political path
 	name = GetAppropriateAlbanianFascistMilitiaName
 	text = { # King
 		trigger = { 
-			has_completed_focus = ITA_monarchia_d_italia
+			always = no # BN_MISSING_FOCUS: ITA_monarchia_d_italia
 		}
 		localization_key = ITA_albanian_fascist_militia_alt
 	}

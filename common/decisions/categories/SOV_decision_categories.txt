@@ -40,7 +40,7 @@ SOV_propaganda_campaigns = {
 
 	visible = {
 		OR = {
-			has_completed_focus = SOV_expand_the_agitprop
+			always = no # BN_MISSING_FOCUS: SOV_expand_the_agitprop
 			has_country_flag = SOV_debug_show_propaganda_system_flag #Debug
 		}
 	}
@@ -76,7 +76,7 @@ SOV_industry_relocation = {
 	}
 
 	visible = {
-		has_completed_focus = SOV_move_industry_to_the_urals
+		always = no # BN_MISSING_FOCUS: SOV_move_industry_to_the_urals
 	}
 }
 
@@ -92,13 +92,13 @@ SOV_soviet_aid_to_poum_decision_category = { #Dec cat for aiding the POUM
 	}
 
 	visible = {
-		has_completed_focus = SOV_covert_support_for_spanish_poum
+		always = no # BN_MISSING_FOCUS: SOV_covert_support_for_spanish_poum
 		NOT = { has_global_flag = scw_over }
 		NOT = {
 			AND = {
 				has_global_flag = SPR_anarchist_uprising_flag
 				OR = {
-					NOT = { SPC = { has_completed_focus = SPR_the_anti_fascist_workers_revolution } }
+					NOT = { SPC = { always = no } } # BN_MISSING_FOCUS: SPR_the_anti_fascist_workers_revolution
 					NOT = { country_exists = SPC }
 				}
 			}
@@ -131,7 +131,7 @@ SOV_diplomacy_baltic_decision_category = {
 	}
 
 	visible = {
-		has_completed_focus = SOV_baltic_security
+		always = no # BN_MISSING_FOCUS: SOV_baltic_security
 		OR = {
 			country_exists = EST
 			country_exists = LAT
@@ -151,7 +151,7 @@ SOV_diplomacy_nordic_decision_category = {
 	}
 
 	visible = {
-		has_completed_focus = SOV_secure_leningrad
+		always = no # BN_MISSING_FOCUS: SOV_secure_leningrad
 		OR = {
 			country_exists = FIN
 			country_exists = SWE
@@ -172,7 +172,7 @@ SOV_diplomacy_balkan_decision_category = {
 	}
 
 	visible = {
-		has_completed_focus = SOV_claim_on_bessarabia
+		always = no # BN_MISSING_FOCUS: SOV_claim_on_bessarabia
 		any_country = {
 			BUL_is_balkan_nation = yes
 			exists = yes
@@ -192,8 +192,8 @@ SOV_diplomacy_middle_east_decision_category = {
 
 	visible = {
 		OR = {
-			has_completed_focus = SOV_support_afghan_ideology
-			has_completed_focus = SOV_the_khakimov_proposal
+			always = no # BN_MISSING_FOCUS: SOV_support_afghan_ideology
+			always = no # BN_MISSING_FOCUS: SOV_the_khakimov_proposal
 		}
 		OR = {
 			country_exists = IRQ
@@ -238,7 +238,7 @@ SOV_national_academy_of_sciences_dec_cat = {
 	}
 
 	visible = {
-		has_completed_focus = SOV_national_academies_of_sciences
+		always = no # BN_MISSING_FOCUS: SOV_national_academies_of_sciences
 		has_civil_war = no
 	}
 }
@@ -267,7 +267,7 @@ SOV_kill_trotsky_dec_cat = {
 	}
 
 	visible = {
-		has_completed_focus = SOV_behead_the_snake
+		always = no # BN_MISSING_FOCUS: SOV_behead_the_snake
 	}
 }
 
@@ -282,7 +282,7 @@ SOV_infiltrate_foreign_atomic_programs_dec_cat = {
 	}
 
 	visible = {
-		has_completed_focus = SOV_soviet_atomic_bomb_project
+		always = no # BN_MISSING_FOCUS: SOV_soviet_atomic_bomb_project
 	}
 }
 
@@ -297,7 +297,7 @@ SOV_comecon_dec_cat = {
 	}
 
 	visible = {
-		has_completed_focus = SOV_found_the_comecon
+		always = no # BN_MISSING_FOCUS: SOV_found_the_comecon
 	}
 }
 
@@ -354,7 +354,7 @@ SOV_permanent_revolution_dec_cat = {
 	}
 
 	visible = {
-		has_completed_focus = SOV_the_permanent_revolution
+		always = no # BN_MISSING_FOCUS: SOV_the_permanent_revolution
 	}
 }
 
@@ -368,6 +368,6 @@ SOV_panslavic_nationalism = {
 	}
 
 	visible = {
-		has_completed_focus = SOV_panslavic_nationalism
+		always = no # BN_MISSING_FOCUS: SOV_panslavic_nationalism
 	}
 }

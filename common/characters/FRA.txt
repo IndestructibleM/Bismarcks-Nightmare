@@ -7,7 +7,7 @@ characters={
 			}
 		}
 		country_leader={
-			ideology=liberalism
+			ideology=conservatism
 			traits={ stout_defender }
 			expire="1965.1.1.1"
 			id=-1
@@ -22,7 +22,7 @@ characters={
 			}
 		}
 		country_leader={
-			ideology=socialism
+			ideology=democratic_socialism
 			traits={ stout_defender }
 			expire="1965.1.1.1"
 			id=-1
@@ -62,8 +62,8 @@ characters={
 			}
 			available  = {
 				or  = {
-					has_completed_focus  = FRA_leftist_rhetoric 
-					has_completed_focus  = FRA_invite_communist_ministers 
+					always = no # BN_MISSING_FOCUS: FRA_leftist_rhetoric
+					always = no # BN_MISSING_FOCUS: FRA_invite_communist_ministers
 				}
 				not  = {
 					has_country_leader  = {
@@ -186,7 +186,7 @@ characters={
 				original_tag = FRA
 			}
 			available = {
-				has_completed_focus = FRA_aggressive_focus
+				always = no # BN_MISSING_FOCUS: FRA_aggressive_focus
 			}
 			cost = 100.000
 			traits = {
@@ -226,7 +226,7 @@ characters={
 				original_tag = FRA
 			}
 			available = {
-				has_completed_focus = FRA_defensive_focus
+				always = no # BN_MISSING_FOCUS: FRA_defensive_focus
 			}
 			cost = 100.000
 			traits = {
@@ -323,7 +323,7 @@ characters={
 				original_tag = FRA
 			}
 			available = {
-				has_completed_focus = FRA_battle_of_maneuver
+				always = no # BN_MISSING_FOCUS: FRA_battle_of_maneuver
 			}
 			
 			traits = {
@@ -1163,8 +1163,8 @@ characters={
 			}
 			available  = {
 				or  = {
-					has_completed_focus  = FRA_right_wing_rhetoric 
-					has_completed_focus  = FRA_utilize_the_leagues 
+					always = no # BN_MISSING_FOCUS: FRA_right_wing_rhetoric
+					always = no # BN_MISSING_FOCUS: FRA_utilize_the_leagues
 					has_focus_tree  = vichy_french_focus
 				}
 				if  = {
@@ -1216,7 +1216,7 @@ characters={
 				original_tag  = FRA
 			}
 			available  = {
-				has_completed_focus  = FRA_confirm_eastern_commitments 
+				always = no # BN_MISSING_FOCUS: FRA_confirm_eastern_commitments
 				has_government  = liberalism 
 			}
 			cost  = 75.000
@@ -1245,7 +1245,7 @@ characters={
 				original_tag  = FRA
 			}
 			available  = {
-				has_completed_focus  = FRA_buy_time 
+				always = no # BN_MISSING_FOCUS: FRA_buy_time
 				has_government  = liberalism 
 			}
 			cost  = 75.000
@@ -1274,7 +1274,7 @@ characters={
 				original_tag  = FRA
 			}
 			available  = {
-				has_completed_focus  = FRA_integralism 
+				always = no # BN_MISSING_FOCUS: FRA_integralism
 				or  = {
 					has_government  = ultranationalism 
 					has_government  = despotism 
@@ -1312,7 +1312,7 @@ characters={
 				has_dlc = "La Resistance"
 			}
 			available  = {
-				has_completed_focus  = FRA_national_regeneration 
+				always = no # BN_MISSING_FOCUS: FRA_national_regeneration
 				has_government  = ultranationalism 
 			}
 			cost  = 75.000
@@ -1446,7 +1446,7 @@ characters={
 				original_tag  = FRA
 			}
 			available  = {
-				has_completed_focus  = FRA_form_the_popular_front 
+				always = no # BN_MISSING_FOCUS: FRA_form_the_popular_front
 			}
 			traits  = {
 				financial_expert 
@@ -1475,7 +1475,7 @@ characters={
 				original_tag  = FRA
 			}
 			available  = {
-				has_completed_focus  = FRA_form_the_popular_front 
+				always = no # BN_MISSING_FOCUS: FRA_form_the_popular_front
 			}
 			traits  = {
 				compassionate_gentleman 

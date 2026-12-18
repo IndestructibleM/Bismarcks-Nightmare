@@ -1,5 +1,9 @@
 sub_units = {
 	light_flame_tank = {
+		regimental = no # BN: added from vanilla 1.19
+		essential = {
+			light_tank_flame_chassis
+		} # BN: added from vanilla 1.19
 		abbreviation = "LFT"
 		sprite = light_flame_tank
 		map_icon_category = armored
@@ -86,6 +90,10 @@ sub_units = {
 	}
 
 	medium_flame_tank = {
+		regimental = no # BN: added from vanilla 1.19
+		essential = {
+			medium_tank_flame_chassis
+		} # BN: added from vanilla 1.19
 		abbreviation = "MFT"
 		sprite = medium_armor
 		map_icon_category = armored
@@ -172,6 +180,10 @@ sub_units = {
 	}
 
 	heavy_flame_tank = {
+		regimental = no # BN: added from vanilla 1.19
+		essential = {
+			heavy_tank_flame_chassis
+		} # BN: added from vanilla 1.19
 		abbreviation = "HFT"
 		sprite = heavy_armor
 		map_icon_category = armored

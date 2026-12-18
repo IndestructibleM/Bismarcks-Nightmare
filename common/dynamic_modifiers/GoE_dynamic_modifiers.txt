@@ -136,7 +136,7 @@ AFG_amanullah_insurection_modifier = {
 	icon = GFX_idea_generic_fascism_drift_bonus	
 
 	stability_factor = AFG_amanullah_modifier_stability_factor
-	fascism_drift = AFG_amanullah_modifier_fascism_drift
+	ultranationalism_drift = AFG_amanullah_modifier_fascism_drift
 	army_core_defence_factor = AFG_amanullah_modifier_core_defense_factor
 	army_core_attack_factor = AFG_amanullah_modifier_core_attack_factor
 
@@ -171,7 +171,7 @@ AFG_1923_constitution_modifier = {
 	# = 0
 	production_factory_max_efficiency_factor = AFG_1923_const_modifier_production_factory_max_efficiency_factor
 	# = 0
-	fascism_drift = 0.03 
+	ultranationalism_drift = 0.03 
 	army_core_defence_factor = 0.1 		
 	army_core_attack_factor = 0.05  	
 
@@ -527,9 +527,9 @@ PER_opposition_modifier = {
 	research_speed_factor = PER_opposition_research_speed_factor
 	stability_factor = PER_opposition_stability_factor
 	conscription_factor = PER_opposition_conscription_factor
-	fascism_drift  = PER_opposition_fascism_drift 
+	ultranationalism_drift  = PER_opposition_fascism_drift 
 	communism_drift = PER_opposition_communism_drift
-	democratic_drift = PER_opposition_democratic_drift
+	liberalism_drift = PER_opposition_democratic_drift
 	army_core_defence_factor = PER_army_core_defence_factor
 	army_core_attack_factor = PER_army_core_attack_factor
 }

@@ -46,7 +46,7 @@ BALTIC_RAF_organization = {
 	available = {
 		FROM = { NOT = { has_war_with = ENG } }
 		FROM = {
-			has_completed_focus = BALTIC_british_designers
+			always = no # BN_MISSING_FOCUS: BALTIC_british_designers
 		}
 	}
 }

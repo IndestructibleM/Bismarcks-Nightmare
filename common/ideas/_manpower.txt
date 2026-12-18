@@ -88,14 +88,14 @@ ideas = {
 						original_tag = AST
 						has_dlc = "Together for Victory"
 					}
-					has_completed_focus = AST_citizen_military_forces
+					always = no # BN_MISSING_FOCUS: AST_citizen_military_forces
 				}
 				if = {
 					limit = {
 						original_tag = CAN
 						has_dlc = "Together for Victory"
 					}
-					has_completed_focus = CAN_commit_to_the_war
+					always = no # BN_MISSING_FOCUS: CAN_commit_to_the_war
 				}
 				if = {
 					limit = {
@@ -124,7 +124,7 @@ ideas = {
 					limit = {
 						original_tag = ENG
 						has_dlc = "Man the Guns"
-						has_completed_focus = ENG_concessions_to_the_trade_unions
+						always = no # BN_MISSING_FOCUS: ENG_concessions_to_the_trade_unions
 					}
 					NOT = { has_country_flag = ENG_cannot_increase_conscription_law }
 				}
@@ -133,7 +133,7 @@ ideas = {
 						original_tag = SPR
 						has_dlc = "La Resistance"
 					}
-					NOT = { has_completed_focus = SPR_all_must_bear_the_torch }
+					NOT = { always = no } # BN_MISSING_FOCUS: SPR_all_must_bear_the_torch
 				}
 				if = {
 					limit = {
@@ -240,16 +240,16 @@ ideas = {
 						original_tag = AST
 						has_dlc = "Together for Victory"
 					}
-					has_completed_focus = AST_citizen_military_forces
-					has_completed_focus = AST_fight_work_or_perish
+					always = no # BN_MISSING_FOCUS: AST_citizen_military_forces
+					always = no # BN_MISSING_FOCUS: AST_fight_work_or_perish
 				}
 				if = {
 					limit = {
 						original_tag = CAN
 						has_dlc = "Together for Victory"
 					}
-					has_completed_focus = CAN_commit_to_the_war
-					has_completed_focus = CAN_if_day
+					always = no # BN_MISSING_FOCUS: CAN_commit_to_the_war
+					always = no # BN_MISSING_FOCUS: CAN_if_day
 				}
 				if = {
 					limit = {
@@ -278,7 +278,7 @@ ideas = {
 					limit = {
 						original_tag = ENG
 						has_dlc = "Man the Guns"
-						has_completed_focus = ENG_concessions_to_the_trade_unions
+						always = no # BN_MISSING_FOCUS: ENG_concessions_to_the_trade_unions
 					}
 					NOT = { has_country_flag = ENG_cannot_increase_conscription_law }
 				}
@@ -287,7 +287,7 @@ ideas = {
 						original_tag = SPR
 						has_dlc = "La Resistance"
 					}
-					NOT = { has_completed_focus = SPR_all_must_bear_the_torch }
+					NOT = { always = no } # BN_MISSING_FOCUS: SPR_all_must_bear_the_torch
 				}
 				if = {
 					limit = {
@@ -399,8 +399,8 @@ ideas = {
 						original_tag = AST
 						has_dlc = "Together for Victory"
 					}
-					has_completed_focus = AST_citizen_military_forces
-					has_completed_focus = AST_fight_work_or_perish
+					always = no # BN_MISSING_FOCUS: AST_citizen_military_forces
+					always = no # BN_MISSING_FOCUS: AST_fight_work_or_perish
 				}
 
 				if = {
@@ -409,8 +409,8 @@ ideas = {
 						has_dlc = "Together for Victory"
 					}
 					OR = {
-						has_completed_focus = CAN_compromise_with_quebec
-						has_completed_focus = CAN_forced_quebec_conscription
+						always = no # BN_MISSING_FOCUS: CAN_compromise_with_quebec
+						always = no # BN_MISSING_FOCUS: CAN_forced_quebec_conscription
 					}
 				}
 				if = {
@@ -440,7 +440,7 @@ ideas = {
 					limit = {
 						original_tag = ENG
 						has_dlc = "Man the Guns"
-						has_completed_focus = ENG_concessions_to_the_trade_unions
+						always = no # BN_MISSING_FOCUS: ENG_concessions_to_the_trade_unions
 					}
 					NOT = { has_country_flag = ENG_cannot_increase_conscription_law }
 				}
@@ -449,7 +449,7 @@ ideas = {
 						original_tag = SPR
 						has_dlc = "La Resistance"
 					}
-					NOT = { has_completed_focus = SPR_all_must_bear_the_torch }
+					NOT = { always = no } # BN_MISSING_FOCUS: SPR_all_must_bear_the_torch
 				}
 				if = {
 					limit = {
@@ -561,8 +561,8 @@ ideas = {
 						original_tag = AST
 						has_dlc = "Together for Victory"
 					}
-					has_completed_focus = AST_citizen_military_forces
-					has_completed_focus = AST_fight_work_or_perish
+					always = no # BN_MISSING_FOCUS: AST_citizen_military_forces
+					always = no # BN_MISSING_FOCUS: AST_fight_work_or_perish
 				}
 
 				if = {
@@ -571,8 +571,8 @@ ideas = {
 						has_dlc = "Together for Victory"
 					}
 					OR = {
-						has_completed_focus = CAN_compromise_with_quebec
-						has_completed_focus = CAN_forced_quebec_conscription
+						always = no # BN_MISSING_FOCUS: CAN_compromise_with_quebec
+						always = no # BN_MISSING_FOCUS: CAN_forced_quebec_conscription
 					}
 				}
 				if = {
@@ -602,7 +602,7 @@ ideas = {
 					limit = {
 						original_tag = ENG
 						has_dlc = "Man the Guns"
-						has_completed_focus = ENG_concessions_to_the_trade_unions
+						always = no # BN_MISSING_FOCUS: ENG_concessions_to_the_trade_unions
 					}
 					NOT = { has_country_flag = ENG_cannot_increase_conscription_law }
 				}
@@ -611,7 +611,7 @@ ideas = {
 						original_tag = SPR
 						has_dlc = "La Resistance"
 					}
-					NOT = { has_completed_focus = SPR_all_must_bear_the_torch }
+					NOT = { always = no } # BN_MISSING_FOCUS: SPR_all_must_bear_the_torch
 				}
 				if = {
 					limit = {
@@ -681,7 +681,7 @@ ideas = {
 					limit = {
 						has_dlc = "Arms Against Tyranny"
 						original_tag = FIN
-						has_completed_focus = FIN_militarized_society
+						always = no # BN_MISSING_FOCUS: FIN_militarized_society
 						NOT = { has_idea = FIN_militarized_society }
 					}
 					add_ideas = FIN_militarized_society
@@ -725,8 +725,8 @@ ideas = {
 						original_tag = AST
 						has_dlc = "Together for Victory"
 					}
-					has_completed_focus = AST_citizen_military_forces
-					has_completed_focus = AST_fight_work_or_perish
+					always = no # BN_MISSING_FOCUS: AST_citizen_military_forces
+					always = no # BN_MISSING_FOCUS: AST_fight_work_or_perish
 				}
 
 				if = {
@@ -735,8 +735,8 @@ ideas = {
 						has_dlc = "Together for Victory"
 					}
 					OR = {
-						has_completed_focus = CAN_compromise_with_quebec
-						has_completed_focus = CAN_forced_quebec_conscription
+						always = no # BN_MISSING_FOCUS: CAN_compromise_with_quebec
+						always = no # BN_MISSING_FOCUS: CAN_forced_quebec_conscription
 					}
 				}
 				if = {
@@ -766,7 +766,7 @@ ideas = {
 					limit = {
 						original_tag = ENG
 						has_dlc = "Man the Guns"
-						has_completed_focus = ENG_concessions_to_the_trade_unions
+						always = no # BN_MISSING_FOCUS: ENG_concessions_to_the_trade_unions
 					}
 					NOT = { has_country_flag = ENG_cannot_increase_conscription_law }
 				}
@@ -775,7 +775,7 @@ ideas = {
 						original_tag = SPR
 						has_dlc = "La Resistance"
 					}
-					NOT = { has_completed_focus = SPR_all_must_bear_the_torch }
+					NOT = { always = no } # BN_MISSING_FOCUS: SPR_all_must_bear_the_torch
 				}
 				if = {
 					limit = {
@@ -832,7 +832,7 @@ ideas = {
 					limit = {
 						has_dlc = "Arms Against Tyranny"
 						original_tag = FIN
-						has_completed_focus = FIN_militarized_society
+						always = no # BN_MISSING_FOCUS: FIN_militarized_society
 						NOT = { has_idea = FIN_militarized_society }
 					}
 					add_ideas = FIN_militarized_society
@@ -927,10 +927,10 @@ ideas = {
 				always = no
 			}
 			allowed_to_remove = {
-				has_completed_focus = SWI_professionalize_militias
-				has_completed_focus = SWI_join_the_allies
-				has_completed_focus = SWI_join_france
-				has_completed_focus = SWI_jump_into_action
+				always = no # BN_MISSING_FOCUS: SWI_professionalize_militias
+				always = no # BN_MISSING_FOCUS: SWI_join_the_allies
+				always = no # BN_MISSING_FOCUS: SWI_join_france
+				always = no # BN_MISSING_FOCUS: SWI_jump_into_action
 			}
 			ai_will_do = {
 				factor = 0
@@ -953,10 +953,10 @@ ideas = {
 				always = no
 			}
 			allowed_to_remove = {
- 				has_completed_focus = SWI_professionalize_militias
-				has_completed_focus = SWI_join_the_allies
-				has_completed_focus = SWI_join_france
-				has_completed_focus = SWI_jump_into_action
+ 				always = no # BN_MISSING_FOCUS: SWI_professionalize_militias
+				always = no # BN_MISSING_FOCUS: SWI_join_the_allies
+				always = no # BN_MISSING_FOCUS: SWI_join_france
+				always = no # BN_MISSING_FOCUS: SWI_jump_into_action
 			}
 			ai_will_do = {
 				factor = 0

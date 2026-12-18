@@ -207,12 +207,12 @@ if = {
 		support_weapons = 1
 
 		#doctrines
-		air_superiority = 1
-		grand_battle_plan = 1
-		trench_warfare = 1
-		fleet_in_being = 1
-		battlefleet_concentration = 1
-		submarine_operations = 1
+		#air_superiority = 1 # BN: not a tech in 1.19
+		#grand_battle_plan = 1 # BN: not a tech in 1.19
+		#trench_warfare = 1 # BN: not a tech in 1.19
+		#fleet_in_being = 1 # BN: not a tech in 1.19
+		#battlefleet_concentration = 1 # BN: not a tech in 1.19
+		#submarine_operations = 1 # BN: not a tech in 1.19
 
 		#electronics
 		electronic_mechanical_engineering = 1
@@ -234,6 +234,9 @@ if = {
 		dispersed_industry = 1
 		dispersed_industry2 = 1
 	}
+	set_grand_doctrine = grand_battleplan
+	set_grand_doctrine = new_fleet_in_being
+	set_grand_doctrine = new_strategic_destruction
 	if = {
 		limit = {
 			NOT = { has_dlc = "No Step Back" }

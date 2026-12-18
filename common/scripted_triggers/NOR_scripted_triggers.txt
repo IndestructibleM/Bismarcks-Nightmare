@@ -142,8 +142,8 @@ NOR_kings_no_allow_trigger = {
 				has_hide_rule = yes 
 			}
 			NOT = {
-				has_completed_focus = NOR_the_stumbling_storting
-				has_completed_focus = NOR_a_resurgent_labor_movement
+				always = no # BN_MISSING_FOCUS: NOR_the_stumbling_storting
+				always = no # BN_MISSING_FOCUS: NOR_a_resurgent_labor_movement
 			}
 		}
 	}

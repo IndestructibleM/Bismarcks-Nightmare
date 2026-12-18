@@ -1,0 +1,5171 @@
+﻿# Scripted effects restored from vanilla HoI4 (1.19).
+# The mod uses replace_path on this folder but still calls these.
+
+# from vanilla AST_scripted_effects.txt
+AST_votes_change_effect = {
+
+	set_variable = {
+		var = AST_uap_votes_change_var
+		value = AST_uap_votes_daily_var
+	}
+
+	subtract_from_variable = {
+		var = AST_uap_votes_change_var
+		value = AST_alp_votes_daily_var 
+	}
+
+	set_variable = {
+		var = AST_alp_votes_change_var
+		value = AST_alp_votes_daily_var
+	}
+
+	subtract_from_variable = {
+		var = AST_alp_votes_change_var
+		value = AST_uap_votes_daily_var 
+	}
+
+	set_variable = {
+		var = AST_uap_votes_daily_impact_var
+		value = AST_uap_votes_daily_var
+	}
+
+	multiply_variable = {
+		var = AST_uap_votes_daily_impact_var
+		value = -1
+	}
+
+	set_variable = {
+		var = AST_alp_votes_daily_impact_var
+		value = AST_alp_votes_daily_var
+	}
+
+	multiply_variable = {
+		var = AST_alp_votes_daily_impact_var
+		value = -1
+	}
+	
+}
+
+# from vanilla CZE_scripted_effects.txt
+CZE_show_current_skoda_prioty_idea_stats_no_focus = {
+	if = {
+		limit = {
+			NOT = {
+				OR = {
+					has_idea = CZE_skoda_no_focus_optimization_1_idea
+					has_idea = CZE_skoda_no_focus_optimization_2_idea
+					has_idea = CZE_skoda_no_focus_optimization_3_idea
+					has_idea = CZE_skoda_no_focus_optimization_4_idea
+					has_idea = CZE_skoda_no_focus_optimization_5_idea
+					has_idea = CZE_skoda_no_focus_optimization_6_idea
+					has_idea = CZE_skoda_no_focus_optimization_7_idea
+				}
+			}
+		}
+		custom_effect_tooltip = CZE_skoda_set_sptimization_tier_to_one_tt
+		effect_tooltip = {
+			add_ideas = CZE_skoda_no_focus_optimization_1_idea
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = CZE_skoda_no_focus_optimization_1_idea
+		}
+		show_ideas_tooltip = CZE_skoda_no_focus_optimization_1_idea
+	}
+	else_if = {
+		limit = {
+			has_idea = CZE_skoda_no_focus_optimization_2_idea
+		}
+		show_ideas_tooltip = CZE_skoda_no_focus_optimization_2_idea
+	}
+	else_if = {
+		limit = {
+			has_idea = CZE_skoda_no_focus_optimization_3_idea
+		}
+		show_ideas_tooltip = CZE_skoda_no_focus_optimization_3_idea
+	}
+	else_if = {
+		limit = {
+			has_idea = CZE_skoda_no_focus_optimization_4_idea
+		}
+		show_ideas_tooltip = CZE_skoda_no_focus_optimization_4_idea
+	}
+	else_if = {
+		limit = {
+			has_idea = CZE_skoda_no_focus_optimization_5_idea
+		}
+		show_ideas_tooltip = CZE_skoda_no_focus_optimization_5_idea
+	}
+	else_if = {
+		limit = {
+			has_idea = CZE_skoda_no_focus_optimization_6_idea
+		}
+		show_ideas_tooltip = CZE_skoda_no_focus_optimization_6_idea
+	}
+	else_if = {
+		limit = {
+			has_idea = CZE_skoda_no_focus_optimization_7_idea
+		}
+		show_ideas_tooltip = CZE_skoda_no_focus_optimization_7_idea
+	}
+	else = { 
+		show_ideas_tooltip = CZE_skoda_no_focus_optimization_1_idea
+	}
+}
+
+# from vanilla CZE_scripted_effects.txt
+CZE_update_skoda_tier = {
+	hidden_effect = {
+		remove_ideas = {
+			CZE_skoda_no_focus_optimization_1_idea
+			CZE_skoda_no_focus_optimization_2_idea
+			CZE_skoda_no_focus_optimization_3_idea
+			CZE_skoda_no_focus_optimization_4_idea
+			CZE_skoda_no_focus_optimization_5_idea
+			CZE_skoda_no_focus_optimization_6_idea
+			CZE_skoda_no_focus_optimization_7_idea
+	
+			CZE_skoda_infantry_focus_optimization_1_idea
+			CZE_skoda_infantry_focus_optimization_2_idea
+			CZE_skoda_infantry_focus_optimization_3_idea
+			CZE_skoda_infantry_focus_optimization_4_idea
+			CZE_skoda_infantry_focus_optimization_5_idea
+			CZE_skoda_infantry_focus_optimization_6_idea
+			CZE_skoda_infantry_focus_optimization_7_idea
+	
+			CZE_skoda_tanks_focus_optimization_1_idea
+			CZE_skoda_tanks_focus_optimization_2_idea
+			CZE_skoda_tanks_focus_optimization_3_idea
+			CZE_skoda_tanks_focus_optimization_4_idea
+			CZE_skoda_tanks_focus_optimization_5_idea
+			CZE_skoda_tanks_focus_optimization_6_idea
+			CZE_skoda_tanks_focus_optimization_7_idea
+			
+			CZE_skoda_planes_focus_optimization_1_idea
+			CZE_skoda_planes_focus_optimization_2_idea
+			CZE_skoda_planes_focus_optimization_3_idea
+			CZE_skoda_planes_focus_optimization_4_idea
+			CZE_skoda_planes_focus_optimization_5_idea
+			CZE_skoda_planes_focus_optimization_6_idea
+			CZE_skoda_planes_focus_optimization_7_idea
+	
+			CZE_skoda_naval_focus_optimization_1_idea
+			CZE_skoda_naval_focus_optimization_2_idea
+			CZE_skoda_naval_focus_optimization_3_idea
+			CZE_skoda_naval_focus_optimization_4_idea
+			CZE_skoda_naval_focus_optimization_5_idea
+			CZE_skoda_naval_focus_optimization_6_idea
+			CZE_skoda_naval_focus_optimization_7_idea
+		}
+	}
+
+	if = {
+		limit = {
+			check_variable = { skoda_focus_var = 0 }
+		}
+		meta_effect = {
+			text = {
+				add_ideas = CZE_skoda_no_focus_optimization_[SKODA_OPT]_idea
+			}
+			SKODA_OPT = "[?skoda_optimization_tier]"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { skoda_focus_var = 1 }
+		}
+		meta_effect = {
+			text = {
+				add_ideas = CZE_skoda_infantry_focus_optimization_[SKODA_OPT]_idea
+			}
+			SKODA_OPT = "[?skoda_optimization_tier]"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { skoda_focus_var = 2 }
+		}
+		meta_effect = {
+			text = {
+				add_ideas = CZE_skoda_tanks_focus_optimization_[SKODA_OPT]_idea
+			}
+			SKODA_OPT = "[?skoda_optimization_tier]"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { skoda_focus_var = 3 }
+		}
+		meta_effect = {
+			text = {
+				add_ideas = CZE_skoda_planes_focus_optimization_[SKODA_OPT]_idea
+			}
+			SKODA_OPT = "[?skoda_optimization_tier]"
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { skoda_focus_var = 4 }
+		}
+		meta_effect = {
+			text = {
+				add_ideas = CZE_skoda_naval_focus_optimization_[SKODA_OPT]_idea
+			}
+			SKODA_OPT = "[?skoda_optimization_tier]"
+		}
+	}
+}
+
+# from vanilla GER_scripted_effects.txt
+GER_remove_mefo_bills = { 
+	if = {
+		limit = { has_idea = GER_mefo_bills_1 }
+		remove_ideas = GER_mefo_bills_1
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_2 }
+		remove_ideas = GER_mefo_bills_2
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_3 }
+		remove_ideas = GER_mefo_bills_3
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_4 }
+		remove_ideas = GER_mefo_bills_4
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_5 }
+		remove_ideas = GER_mefo_bills_5
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_6 }
+		remove_ideas = GER_mefo_bills_6
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_7 }
+		remove_ideas = GER_mefo_bills_7
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_8 }
+		remove_ideas = GER_mefo_bills_8
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_9 }
+		remove_ideas = GER_mefo_bills_9
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_10 }
+		remove_ideas = GER_mefo_bills_10
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_11 }
+		remove_ideas = GER_mefo_bills_11
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_12 }
+		remove_ideas = GER_mefo_bills_12
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_13 }
+		remove_ideas = GER_mefo_bills_13
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_14 }
+		remove_ideas = GER_mefo_bills_14
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_15 }
+		remove_ideas = GER_mefo_bills_15
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_16 }
+		remove_ideas = GER_mefo_bills_16
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_17 }
+		remove_ideas = GER_mefo_bills_17
+	}
+	else_if = {
+		limit = { has_idea = GER_mefo_bills_18 }
+		remove_ideas = GER_mefo_bills_18
+	}
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_add_influential_imperial_faction = {
+	add_to_variable = { JAP_num_of_influential_imperial_factions = 1 }
+	
+	if = { 
+		limit = {
+			check_variable = { JAP_num_of_influential_imperial_factions > 2 }
+		}
+		hidden_effect = { set_country_flag = JAP_pending_imperial_influence_decision } 
+		country_event = { id = SEA_imperial_influence_events.1 hours = 1 }
+		custom_effect_tooltip = generic_skip_one_line_tt
+	}
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_army_faction_goes_down_from_tier_2_to_tier_1 = {
+
+	IF = {
+		limit = {
+			NOT = {
+				always = no # BN_MISSING_FOCUS: JAP_end_the_interservice_rivalry
+			}
+		}
+
+		if = { 
+			limit = {
+				has_idea = JAP_army_faction_tier_2_equal_navy
+			}
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_2_equal_navy
+				add_idea = JAP_army_faction_tier_1_lesser_1
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_2_equal_army
+				add_idea = JAP_naval_faction_tier_2_greater_1
+			}
+		}
+		else_if = { 
+			limit = {
+				has_idea = JAP_army_faction_tier_2_greater_1
+			}
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_2_greater_1
+				add_idea = JAP_army_faction_tier_1_equal_navy
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_1_lesser_1
+				add_idea = JAP_naval_faction_tier_1_equal_army
+			}
+		}
+		else_if = { 
+			limit = {
+				has_idea = JAP_army_faction_tier_2_lesser_1
+			}
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_2_lesser_1
+				add_idea = JAP_army_faction_tier_1_lesser_2
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_3_greater_1
+				add_idea = JAP_naval_faction_tier_3_greater_2
+			}
+		}
+		else_if = { 
+			limit = {
+				has_idea = JAP_army_faction_tier_2_lesser_2
+			}
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_2_lesser_2
+				add_idea = JAP_army_faction_tier_1_lesser_3
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_4_greater_2
+				add_idea = JAP_naval_faction_tier_4_greater_3
+			}
+		}
+		
+	}
+	
+	ELSE = {
+		swap_ideas = {
+			remove_idea = JAP_army_faction_tier_2
+			add_idea = JAP_army_faction_tier_1
+		}
+	}
+
+	
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_army_faction_goes_down_from_tier_3_to_tier_2 = {
+
+	subtract_from_variable = { JAP_num_of_influential_imperial_factions = 1 } 
+
+	IF = {
+		limit = {
+			NOT = {
+				always = no # BN_MISSING_FOCUS: JAP_end_the_interservice_rivalry
+			}
+		}
+
+		if = { 
+			limit = {
+				has_idea = JAP_army_faction_tier_3_equal_navy
+			}
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_3_equal_navy
+				add_idea = JAP_army_faction_tier_2_lesser_1
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_3_equal_army
+				add_idea = JAP_naval_faction_tier_3_greater_1
+			}
+		}
+		else_if = { 
+			limit = {
+				has_idea = JAP_army_faction_tier_3_greater_1
+			}
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_3_greater_1
+				add_idea = JAP_army_faction_tier_2_equal_navy
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_2_lesser_1
+				add_idea = JAP_naval_faction_tier_2_equal_army
+			}
+		}
+		else_if = { 
+			limit = {
+				has_idea = JAP_army_faction_tier_3_greater_2
+			}
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_3_greater_2
+				add_idea = JAP_army_faction_tier_2_greater_1
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_1_lesser_2
+				add_idea = JAP_naval_faction_tier_2_lesser_1
+			}
+		}	
+		else_if = { 
+			limit = {
+				has_idea = JAP_army_faction_tier_3_lesser_1
+			}
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_3_lesser_1
+				add_idea = JAP_army_faction_tier_2_lesser_2
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_4_greater_1
+				add_idea = JAP_naval_faction_tier_4_greater_2
+			}
+		}
+		
+	}
+	
+	ELSE = {
+		swap_ideas = {
+			remove_idea = JAP_army_faction_tier_3
+			add_idea = JAP_army_faction_tier_2
+		}
+	}
+	
+	
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_army_faction_goes_down_from_tier_4_to_tier_3 = {
+	
+	JAP_add_influential_imperial_faction = yes
+
+	IF = {
+		limit = {
+			NOT = {
+				always = no # BN_MISSING_FOCUS: JAP_end_the_interservice_rivalry
+			}
+		}
+
+		if = {
+			limit = {
+				has_idea = JAP_army_faction_tier_4_greater_3
+			}
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_4_greater_3
+				add_idea = JAP_army_faction_tier_3_greater_2
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_1_lesser_3
+				add_idea = JAP_naval_faction_tier_1_lesser_2
+			}
+		}
+		if = {
+			limit = {
+				has_idea = JAP_army_faction_tier_4_greater_2
+			}
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_4_greater_2
+				add_idea = JAP_army_faction_tier_3_greater_1
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_2_lesser_2
+				add_idea = JAP_naval_faction_tier_2_lesser_1
+			}
+		}
+		if = {
+			limit = {
+				has_idea = JAP_army_faction_tier_4_greater_1
+			}
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_4_greater_1
+				add_idea = JAP_army_faction_tier_3_equal_navy
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_3_lesser_1
+				add_idea = JAP_naval_faction_tier_3_equal_army
+			}
+		}
+		
+	}
+	
+	ELSE = {
+		swap_ideas = {
+			remove_idea = JAP_army_faction_tier_4
+			add_idea = JAP_army_faction_tier_3
+		}
+	}
+
+	
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_army_faction_goes_up_from_tier_1_to_tier_2 = {
+
+	IF = {
+		limit = {
+			NOT = {
+				always = no # BN_MISSING_FOCUS: JAP_end_the_interservice_rivalry
+			}
+		}
+
+		if = { 
+			limit = {
+				has_idea = JAP_army_faction_tier_1_equal_navy
+			}
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_1_equal_navy
+				add_idea = JAP_army_faction_tier_2_greater_1
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_1_equal_army
+				add_idea = JAP_naval_faction_tier_1_lesser_1
+			}
+		}
+		else_if = { 
+			limit = {
+				has_idea = JAP_army_faction_tier_1_lesser_1
+			}
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_1_lesser_1
+				add_idea = JAP_army_faction_tier_2_equal_navy
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_2_greater_1
+				add_idea = JAP_naval_faction_tier_2_equal_army
+			}
+		}
+		else_if = { 
+			limit = {
+				has_idea = JAP_army_faction_tier_1_lesser_2
+			}
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_1_lesser_2
+				add_idea = JAP_army_faction_tier_2_lesser_1
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_3_greater_2
+				add_idea = JAP_naval_faction_tier_3_greater_1
+			}
+		}
+		else_if = { 
+			limit = {
+				has_idea = JAP_army_faction_tier_1_lesser_3
+			}
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_1_lesser_3
+				add_idea = JAP_army_faction_tier_2_lesser_2
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_4_greater_3
+				add_idea = JAP_naval_faction_tier_3_greater_2
+			}
+		}
+
+	}
+	
+	ELSE = {
+		swap_ideas = {
+			remove_idea = JAP_army_faction_tier_1 
+			add_idea = JAP_army_faction_tier_2
+		}
+	}
+		
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_army_faction_goes_up_from_tier_2_to_tier_3 = {
+
+	JAP_add_influential_imperial_faction = yes
+
+	IF = {
+		limit = {
+			NOT = {
+				always = no # BN_MISSING_FOCUS: JAP_end_the_interservice_rivalry
+			}
+		}
+
+		if = { 
+			limit = {
+				has_idea = JAP_army_faction_tier_2_equal_navy
+			}
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_2_equal_navy
+				add_idea = JAP_army_faction_tier_3_greater_1
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_2_equal_army
+				add_idea = JAP_naval_faction_tier_2_lesser_1
+			}
+		}
+		else_if = { 
+			limit = {
+				has_idea = JAP_army_faction_tier_2_greater_1
+			}
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_2_greater_1
+				add_idea = JAP_army_faction_tier_3_greater_2
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_2_lesser_1
+				add_idea = JAP_naval_faction_tier_2_lesser_2
+			}
+		}
+		else_if = { 
+			limit = {
+				has_idea = JAP_army_faction_tier_2_lesser_1
+			}
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_2_lesser_1
+				add_idea = JAP_army_faction_tier_3_equal_navy
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_3_greater_1
+				add_idea = JAP_naval_faction_tier_3_equal_army
+			}
+		}
+		else_if = { 
+			limit = {
+				has_idea = JAP_army_faction_tier_2_lesser_2
+			}
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_2_lesser_2
+				add_idea = JAP_army_faction_tier_3_lesser_1
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_4_greater_2
+				add_idea = JAP_naval_faction_tier_4_greater_1
+			}
+		}
+		
+	}
+	
+	ELSE = {
+		swap_ideas = {
+			remove_idea = JAP_army_faction_tier_2 
+			add_idea = JAP_army_faction_tier_3
+		}
+	}
+	
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_army_faction_goes_up_from_tier_3_to_tier_4 = {
+
+	subtract_from_variable = { JAP_num_of_influential_imperial_factions = 1 } 
+
+	IF = {
+		limit = {
+			NOT = {
+				always = no # BN_MISSING_FOCUS: JAP_end_the_interservice_rivalry
+			}
+		}
+		
+		if = { 
+			limit = {
+				has_idea = JAP_army_faction_tier_3_equal_navy
+			}
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_3_equal_navy
+				add_idea = JAP_army_faction_tier_4_greater_1
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_3_equal_army
+				add_idea = JAP_naval_faction_tier_3_lesser_1
+			}
+		}
+		else_if = { 
+			limit = {
+				has_idea = JAP_army_faction_tier_3_greater_1
+			}
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_3_greater_1
+				add_idea = JAP_army_faction_tier_4_greater_2
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_2_lesser_1
+				add_idea = JAP_naval_faction_tier_2_lesser_2
+			}
+		}
+		else_if = { 
+			limit = {
+				has_idea = JAP_army_faction_tier_3_greater_2
+			}
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_3_greater_2
+				add_idea = JAP_army_faction_tier_4_greater_3
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_1_lesser_2
+				add_idea = JAP_naval_faction_tier_1_lesser_3
+			}
+		}
+
+		else_if = { 
+			limit = {
+				has_idea = JAP_army_faction_tier_3_lesser_1
+			}
+
+			JAP_add_influential_imperial_faction = yes
+			
+			set_variable = { JAP_naval_faction_influence_level = JAP_tier_3_to_tier_4_small_gate } 
+
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_3_lesser_1
+				add_idea = JAP_army_faction_tier_4_greater_1
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_4_greater_1
+				add_idea = JAP_naval_faction_tier_3_lesser_1
+			}
+		}
+		if = { 
+			limit = {
+				OR = {
+					has_idea = JAP_zaibatsu_faction_tier_4
+					has_idea = JAP_government_faction_tier_4
+				}
+			}
+
+			JAP_add_influential_imperial_faction = yes
+
+			if = {
+				limit = {
+					has_idea = JAP_zaibatsu_faction_tier_4
+				}
+				set_variable = { JAP_zaibatsu_faction_influence_level = JAP_tier_3_to_tier_4_small_gate } 
+				swap_ideas = {
+					remove_idea = JAP_zaibatsu_faction_tier_4
+					add_idea = JAP_zaibatsu_faction_tier_3
+				}
+			}
+			if = {
+				limit = {
+					has_idea = JAP_government_faction_tier_4
+				}
+				set_variable = { JAP_government_faction_influence_level = JAP_tier_3_to_tier_4_small_gate } 
+				swap_ideas = {
+					remove_idea = JAP_government_faction_tier_4
+					add_idea = JAP_government_faction_tier_3
+				}
+			}
+		}
+
+	}
+	
+	ELSE = {
+
+		swap_ideas = {
+			remove_idea = JAP_army_faction_tier_3 
+			add_idea = JAP_army_faction_tier_4
+		}
+
+		if = { 
+			limit = {
+				OR = {
+					has_idea = JAP_zaibatsu_faction_tier_4
+					has_idea = JAP_government_faction_tier_4
+					has_idea = JAP_naval_faction_tier_4
+				}
+			}
+
+			JAP_add_influential_imperial_faction = yes
+
+			if = {
+				limit = {
+					has_idea = JAP_zaibatsu_faction_tier_4
+				}
+				set_variable = { JAP_zaibatsu_faction_influence_level = JAP_tier_3_to_tier_4_small_gate } 
+				swap_ideas = {
+					remove_idea = JAP_zaibatsu_faction_tier_4
+					add_idea = JAP_zaibatsu_faction_tier_3
+				}
+			}
+			if = {
+				limit = {
+					has_idea = JAP_government_faction_tier_4
+				}
+				set_variable = { JAP_government_faction_influence_level = JAP_tier_3_to_tier_4_small_gate } 
+				swap_ideas = {
+					remove_idea = JAP_government_faction_tier_4
+					add_idea = JAP_government_faction_tier_3
+				}
+			}
+			if = {
+				limit = {
+					has_idea = JAP_naval_faction_tier_4
+				}
+				set_variable = { JAP_naval_faction_influence_level = JAP_tier_3_to_tier_4_small_gate } 
+				swap_ideas = {
+					remove_idea = JAP_naval_faction_tier_4
+					add_idea = JAP_naval_faction_tier_3
+				}
+			}
+
+		}
+
+	}
+
+	
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_big_army_faction_gain = {
+	if = {
+		limit = {
+			check_variable = { JAP_army_faction_influence_level < JAP_tier_4_minimum_limit }
+		}
+		if = { 
+			limit = {
+				JAP_army_faction_is_tier_1 = yes
+			}
+			custom_effect_tooltip = JAP_big_army_faction_gain_tt
+			JAP_army_faction_goes_up_from_tier_1_to_tier_2 = yes
+		}
+		else_if = {
+			limit = {
+				JAP_army_faction_is_tier_2 = yes
+			}
+			if = { 
+				limit = {
+					check_variable = { JAP_army_faction_influence_level < JAP_tier_2_to_tier_3_big_gate }
+				}
+				custom_effect_tooltip = JAP_big_army_faction_gain_tt
+			}
+			else = { 
+
+				custom_effect_tooltip = JAP_big_army_faction_gain_tt
+				JAP_army_faction_goes_up_from_tier_2_to_tier_3 = yes
+			}
+		}
+		else_if = {
+			limit = {
+				JAP_army_faction_is_tier_3 = yes
+			}
+			if = { 
+				limit = {
+					check_variable = { JAP_army_faction_influence_level < JAP_tier_3_to_tier_4_big_gate }
+				}
+				custom_effect_tooltip = JAP_big_army_faction_gain_tt
+			}
+			else = { 
+				custom_effect_tooltip = JAP_big_army_faction_gain_tt
+				JAP_army_faction_goes_up_from_tier_3_to_tier_4 = yes
+			}
+		}
+		add_to_variable = { JAP_army_faction_influence_level = JAP_big_influence_point }
+	}
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_big_army_faction_loss = {
+	if = {
+		limit = {
+			check_variable = { JAP_army_faction_influence_level > JAP_tier_1_gate }
+		}
+		if = {
+			limit = {
+				JAP_army_faction_is_tier_4 = yes
+			}
+			if = { 
+				limit = {
+					check_variable = { JAP_army_faction_influence_level > JAP_maximum_faction_level_check }
+				}
+				custom_effect_tooltip = JAP_big_army_faction_loss_tt
+			}
+			else = { 
+				custom_effect_tooltip = JAP_big_army_faction_loss_tt
+				JAP_army_faction_goes_down_from_tier_4_to_tier_3 = yes
+			}
+		}
+		else_if = {
+			limit = {
+				JAP_army_faction_is_tier_3 = yes
+			}
+			if = { 
+				limit = {
+					check_variable = { JAP_army_faction_influence_level > JAP_tier_3_to_tier_2_big_gate }
+				}
+				custom_effect_tooltip = JAP_big_army_faction_loss_tt
+			}
+			else = { 
+				custom_effect_tooltip = JAP_big_army_faction_loss_tt
+				JAP_army_faction_goes_down_from_tier_3_to_tier_2 = yes
+			}
+		}
+		else_if = {
+			limit = {
+				JAP_army_faction_is_tier_2 = yes
+			}
+			if = { 
+				limit = {
+					check_variable = { JAP_army_faction_influence_level > JAP_tier_2_to_tier_1_big_gate }
+				}
+				custom_effect_tooltip = JAP_big_army_faction_loss_tt
+			}
+			else = { 
+				custom_effect_tooltip = JAP_big_army_faction_loss_tt
+				JAP_army_faction_goes_down_from_tier_2_to_tier_1 = yes
+			}
+		}
+		else = { 
+			custom_effect_tooltip = JAP_big_army_faction_loss_tt
+		}
+		subtract_from_variable = { JAP_army_faction_influence_level = JAP_big_influence_point }
+	}
+	else_if = { 
+		limit = {
+			check_variable = { JAP_army_faction_influence_level > JAP_tier_1_minimum_limit }
+		}
+		custom_effect_tooltip = JAP_small_army_faction_loss_tt
+		subtract_from_variable = { JAP_army_faction_influence_level = JAP_small_influence_point }
+	}
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_big_government_faction_gain = {
+	if = {
+		limit = {
+			check_variable = { JAP_government_faction_influence_level < JAP_tier_4_minimum_limit }
+		}
+		if = {
+			limit = {
+				has_idea = JAP_government_faction_tier_1
+			}
+			if = { 
+				limit = {
+					check_variable = { JAP_government_faction_influence_level < JAP_tier_1_to_tier_2_big_gate }
+				}
+				custom_effect_tooltip = JAP_big_government_faction_gain_tt
+			}
+			else = { 
+				custom_effect_tooltip = JAP_big_government_faction_gain_tt
+				JAP_government_faction_goes_up_from_tier_1_to_tier_2 = yes
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = JAP_government_faction_tier_2
+			}
+			if = { 
+				limit = {
+					check_variable = { JAP_government_faction_influence_level < JAP_tier_2_to_tier_3_big_gate }
+				}
+				custom_effect_tooltip = JAP_big_government_faction_gain_tt
+			}
+			else = { 
+				custom_effect_tooltip = JAP_big_government_faction_gain_tt
+
+				JAP_government_faction_goes_up_from_tier_2_to_tier_3 = yes
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = JAP_government_faction_tier_3
+			}
+			if = { 
+				limit = {
+					check_variable = { JAP_government_faction_influence_level < JAP_tier_3_to_tier_4_big_gate }
+				}
+				custom_effect_tooltip = JAP_big_government_faction_gain_tt
+			}
+			else = { 
+				custom_effect_tooltip = JAP_big_government_faction_gain_tt
+				
+				JAP_government_faction_goes_up_from_tier_3_to_tier_4 = yes
+			}
+		}
+		add_to_variable = { JAP_government_faction_influence_level = JAP_big_influence_point }
+	}
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_big_government_faction_loss = {
+	if = {
+		limit = {
+			check_variable = { JAP_government_faction_influence_level > JAP_minimum_faction_level  }
+		}
+		if = {
+			limit = {
+				has_idea = JAP_government_faction_tier_4
+			}
+			if = { 
+				limit = {
+					check_variable = { JAP_government_faction_influence_level > JAP_maximum_faction_level_check  }
+				}
+				custom_effect_tooltip = JAP_big_government_faction_loss_tt
+			}
+			else = { 
+				custom_effect_tooltip = JAP_big_government_faction_loss_tt
+
+				JAP_government_faction_goes_down_from_tier_4_to_tier_3 = yes
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = JAP_government_faction_tier_3
+			}
+			if = { 
+				limit = {
+					check_variable = { JAP_government_faction_influence_level > JAP_tier_3_to_tier_2_big_gate }
+				}
+				custom_effect_tooltip = JAP_big_government_faction_loss_tt
+			}
+			else = { 
+				custom_effect_tooltip = JAP_big_government_faction_loss_tt
+				
+				JAP_government_faction_goes_down_from_tier_3_to_tier_2 = yes
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = JAP_government_faction_tier_2
+			}
+			if = { 
+				limit = {
+					check_variable = { JAP_government_faction_influence_level > JAP_tier_2_to_tier_1_big_gate }
+				}
+				custom_effect_tooltip = JAP_big_government_faction_loss_tt
+			}
+			else = { 
+				custom_effect_tooltip = JAP_big_government_faction_loss_tt
+				
+
+				JAP_government_faction_goes_down_from_tier_2_to_tier_1 = yes
+			}
+		}
+		else = { 
+			custom_effect_tooltip = JAP_big_government_faction_loss_tt
+		}
+		subtract_from_variable = { JAP_government_faction_influence_level = JAP_big_influence_point }
+	}
+	else_if = { 
+		limit = {
+			check_variable = { JAP_government_faction_influence_level > JAP_tier_1_minimum_limit }
+		}
+		custom_effect_tooltip = JAP_small_government_faction_loss_tt
+		subtract_from_variable = { JAP_government_faction_influence_level = JAP_small_influence_point }
+	}
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_big_naval_faction_gain = {
+	if = {
+		limit = {
+			check_variable = { JAP_naval_faction_influence_level < JAP_tier_4_minimum_limit }
+		}
+		if = { 
+			limit = {
+				JAP_naval_faction_is_tier_1 = yes
+			}
+			custom_effect_tooltip = JAP_big_naval_faction_gain_tt
+			JAP_naval_faction_goes_up_from_tier_1_to_tier_2 = yes
+		}
+		else_if = {
+			limit = {
+				JAP_naval_faction_is_tier_2 = yes
+			}
+			if = { 
+				limit = {
+					check_variable = { JAP_naval_faction_influence_level < JAP_tier_2_to_tier_3_big_gate }
+				}
+				custom_effect_tooltip = JAP_big_naval_faction_gain_tt
+			}
+			else = { 
+				custom_effect_tooltip = JAP_big_naval_faction_gain_tt
+
+				JAP_naval_faction_goes_up_from_tier_2_to_tier_3 = yes
+			}
+		}
+		else_if = {
+			limit = {
+				JAP_naval_faction_is_tier_3 = yes
+			}
+			if = { 
+				limit = {
+					check_variable = { JAP_naval_faction_influence_level < JAP_tier_3_to_tier_4_big_gate }
+				}
+				custom_effect_tooltip = JAP_big_naval_faction_gain_tt
+			}
+			else = { 
+				custom_effect_tooltip = JAP_big_naval_faction_gain_tt
+				JAP_naval_faction_goes_up_from_tier_3_to_tier_4 = yes
+			}
+		}
+		add_to_variable = { JAP_naval_faction_influence_level = JAP_big_influence_point }
+	}
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_big_naval_faction_loss = {
+	if = {
+		limit = {
+			check_variable = { JAP_naval_faction_influence_level > JAP_tier_1_gate }
+		}
+		if = {
+			limit = {
+				JAP_naval_faction_is_tier_4 = yes
+			}
+			if = { 
+				limit = {
+					check_variable = { JAP_naval_faction_influence_level > JAP_maximum_faction_level_check }
+				}
+				custom_effect_tooltip = JAP_big_naval_faction_loss_tt
+			}
+			else = { 
+				custom_effect_tooltip = JAP_big_naval_faction_loss_tt
+
+				JAP_naval_faction_goes_down_from_tier_4_to_tier_3 = yes
+			}
+		}
+		else_if = {
+			limit = {
+				JAP_naval_faction_is_tier_3 = yes
+			}
+			if = { 
+				limit = {
+					check_variable = { JAP_naval_faction_influence_level > JAP_tier_3_to_tier_2_big_gate }
+				}
+				custom_effect_tooltip = JAP_big_naval_faction_loss_tt
+			}
+			else = { 
+				custom_effect_tooltip = JAP_big_naval_faction_loss_tt
+				
+				JAP_naval_faction_goes_down_from_tier_3_to_tier_2 = yes
+			}
+		}
+		else_if = {
+			limit = {
+				JAP_naval_faction_is_tier_2 = yes
+			}
+			if = { 
+				limit = {
+					check_variable = { JAP_naval_faction_influence_level > JAP_tier_2_to_tier_1_big_gate }
+				}
+				custom_effect_tooltip = JAP_big_naval_faction_loss_tt
+			}
+			else = { 
+				custom_effect_tooltip = JAP_big_naval_faction_loss_tt
+				
+				JAP_naval_faction_goes_down_from_tier_2_to_tier_1 = yes
+			}
+		}
+		else = { 
+			custom_effect_tooltip = JAP_big_naval_faction_loss_tt
+		}
+		subtract_from_variable = { JAP_naval_faction_influence_level = JAP_big_influence_point }
+	}
+	else_if = { 
+		limit = {
+			check_variable = { JAP_naval_faction_influence_level > JAP_tier_1_minimum_limit }
+		}
+		custom_effect_tooltip = JAP_small_naval_faction_loss_tt
+		subtract_from_variable = { JAP_naval_faction_influence_level = JAP_small_influence_point }
+	}
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_big_zaibatsu_faction_gain = {
+	if = {
+		limit = {
+			check_variable = { JAP_zaibatsu_faction_influence_level < JAP_tier_4_minimum_limit }
+		}
+		if = {
+			limit = {
+				has_idea = JAP_zaibatsu_faction_tier_1
+			}
+			if = { 
+				limit = {
+					check_variable = { JAP_zaibatsu_faction_influence_level < JAP_tier_1_to_tier_2_big_gate }
+				}
+				custom_effect_tooltip = JAP_big_zaibatsu_faction_gain_tt
+			}
+			else = { 
+				custom_effect_tooltip = JAP_big_zaibatsu_faction_gain_tt
+
+				JAP_zaibatsu_faction_goes_up_from_tier_1_to_tier_2 = yes
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = JAP_zaibatsu_faction_tier_2
+			}
+			if = { 
+				limit = {
+					check_variable = { JAP_zaibatsu_faction_influence_level < JAP_tier_2_to_tier_3_big_gate }
+				}
+				custom_effect_tooltip = JAP_big_zaibatsu_faction_gain_tt
+			}
+			else = { 
+				custom_effect_tooltip = JAP_big_zaibatsu_faction_gain_tt
+
+				JAP_zaibatsu_faction_goes_up_from_tier_2_to_tier_3 = yes
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = JAP_zaibatsu_faction_tier_3
+			}
+			if = { 
+				limit = {
+					check_variable = { JAP_zaibatsu_faction_influence_level < JAP_tier_3_to_tier_4_big_gate }
+				}
+				custom_effect_tooltip = JAP_big_zaibatsu_faction_gain_tt
+			}
+			else = { 
+				custom_effect_tooltip = JAP_big_zaibatsu_faction_gain_tt
+				
+				JAP_zaibatsu_faction_goes_up_from_tier_3_to_tier_4 = yes
+			}
+		}
+		add_to_variable = { JAP_zaibatsu_faction_influence_level = JAP_big_influence_point }
+	}
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_big_zaibatsu_faction_loss = {
+	if = {
+		limit = {
+			check_variable = { JAP_zaibatsu_faction_influence_level > JAP_minimum_faction_level  }
+		}
+		if = {
+			limit = {
+				has_idea = JAP_zaibatsu_faction_tier_4
+			}
+			if = { 
+				limit = {
+					check_variable = { JAP_zaibatsu_faction_influence_level > JAP_maximum_faction_level_check  }
+				}
+				custom_effect_tooltip = JAP_big_zaibatsu_faction_loss_tt
+			}
+			else = { 
+				custom_effect_tooltip = JAP_big_zaibatsu_faction_loss_tt
+
+				JAP_zaibatsu_faction_goes_down_from_tier_4_to_tier_3 = yes
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = JAP_zaibatsu_faction_tier_3
+			}
+			if = { 
+				limit = {
+					check_variable = { JAP_zaibatsu_faction_influence_level > JAP_tier_3_to_tier_2_big_gate }
+				}
+				custom_effect_tooltip = JAP_big_zaibatsu_faction_loss_tt
+			}
+			else = { 
+				custom_effect_tooltip = JAP_big_zaibatsu_faction_loss_tt
+				
+				JAP_zaibatsu_faction_goes_down_from_tier_3_to_tier_2 = yes
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = JAP_zaibatsu_faction_tier_2
+			}
+			if = { 
+				limit = {
+					check_variable = { JAP_zaibatsu_faction_influence_level > JAP_tier_2_to_tier_1_big_gate }
+				}
+				custom_effect_tooltip = JAP_big_zaibatsu_faction_loss_tt
+			}
+			else = { 
+				custom_effect_tooltip = JAP_big_zaibatsu_faction_loss_tt
+				
+				JAP_zaibatsu_faction_goes_down_from_tier_2_to_tier_1 = yes
+			}
+		}
+		else = { 
+			custom_effect_tooltip = JAP_big_zaibatsu_faction_loss_tt
+		}
+		subtract_from_variable = { JAP_zaibatsu_faction_influence_level = JAP_big_influence_point }
+	}
+	else_if = { 
+		limit = {
+			check_variable = { JAP_zaibatsu_faction_influence_level > JAP_tier_1_minimum_limit }
+		}
+		custom_effect_tooltip = JAP_small_zaibatsu_faction_loss_tt
+		subtract_from_variable = { JAP_zaibatsu_faction_influence_level = JAP_small_influence_point }
+	}
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_government_faction_goes_down_from_tier_2_to_tier_1 = {
+	swap_ideas = {
+		remove_idea = JAP_government_faction_tier_2
+		add_idea = JAP_government_faction_tier_1
+	}
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_government_faction_goes_down_from_tier_3_to_tier_2 = {
+
+	subtract_from_variable = { JAP_num_of_influential_imperial_factions = 1 } 
+
+	swap_ideas = {
+		remove_idea = JAP_government_faction_tier_3
+		add_idea = JAP_government_faction_tier_2
+	}
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_government_faction_goes_down_from_tier_4_to_tier_3 = {
+	
+	JAP_add_influential_imperial_faction = yes
+	
+	swap_ideas = {
+		remove_idea = JAP_government_faction_tier_4
+		add_idea = JAP_government_faction_tier_3
+	}
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_government_faction_goes_up_from_tier_1_to_tier_2 = {
+	swap_ideas = {
+		remove_idea = JAP_government_faction_tier_1
+		add_idea = JAP_government_faction_tier_2
+	}
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_government_faction_goes_up_from_tier_2_to_tier_3 = {
+	
+	JAP_add_influential_imperial_faction = yes
+	
+	swap_ideas = {
+		remove_idea = JAP_government_faction_tier_2
+		add_idea = JAP_government_faction_tier_3
+	}
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_government_faction_goes_up_from_tier_3_to_tier_4 = {
+
+	subtract_from_variable = { JAP_num_of_influential_imperial_factions = 1 } 
+
+	swap_ideas = {
+		remove_idea = JAP_government_faction_tier_3
+		add_idea = JAP_government_faction_tier_4
+	}
+
+	IF = {
+		limit = {
+			NOT = {
+				always = no # BN_MISSING_FOCUS: JAP_end_the_interservice_rivalry
+			}
+		}
+
+		
+		if = { 
+			limit = {
+				OR = {
+					has_idea = JAP_zaibatsu_faction_tier_4
+					JAP_army_faction_is_tier_4 = yes
+					JAP_naval_faction_is_tier_4 = yes
+				}
+			}
+
+			JAP_add_influential_imperial_faction = yes 
+
+			if = {
+				limit = {
+					has_idea = JAP_zaibatsu_faction_tier_4
+				}
+				set_variable = { JAP_zaibatsu_faction_influence_level = JAP_tier_3_to_tier_4_small_gate } 
+				swap_ideas = {
+					remove_idea = JAP_zaibatsu_faction_tier_4
+					add_idea = JAP_zaibatsu_faction_tier_3
+				}
+			}
+			else_if = {
+				limit = {
+					JAP_army_faction_is_tier_4 = yes
+				}
+				set_variable = { JAP_army_faction_influence_level = JAP_tier_3_to_tier_4_small_gate } 
+				if = {
+					limit = {
+						has_idea = JAP_army_faction_tier_4_greater_3
+					}
+					swap_ideas = {
+						remove_idea = JAP_army_faction_tier_4_greater_3
+						add_idea = JAP_army_faction_tier_3_greater_2
+					}
+					custom_effect_tooltip = JAP_interservice_rivalry_effects
+					swap_ideas = {
+						remove_idea = JAP_naval_faction_tier_1_lesser_3
+						add_idea = JAP_naval_faction_tier_1_lesser_2
+					}
+				}
+				else_if = {
+					limit = {
+						has_idea = JAP_army_faction_tier_4_greater_2
+					}
+					swap_ideas = {
+						remove_idea = JAP_army_faction_tier_4_greater_2
+						add_idea = JAP_army_faction_tier_3_greater_1
+					}
+					custom_effect_tooltip = JAP_interservice_rivalry_effects
+					swap_ideas = {
+						remove_idea = JAP_naval_faction_tier_2_lesser_2
+						add_idea = JAP_naval_faction_tier_2_lesser_1
+					}
+				}
+				else_if = {
+					limit = {
+						has_idea = JAP_army_faction_tier_4_greater_1
+					}
+					swap_ideas = {
+						remove_idea = JAP_army_faction_tier_4_greater_1
+						add_idea = JAP_army_faction_tier_3_equal_navy
+					}
+					custom_effect_tooltip = JAP_interservice_rivalry_effects
+					swap_ideas = {
+						remove_idea = JAP_naval_faction_tier_3_lesser_1
+						add_idea = JAP_naval_faction_tier_3_equal_army
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					JAP_naval_faction_is_tier_4 = yes
+				}
+				set_variable = { JAP_naval_faction_influence_level = JAP_tier_3_to_tier_4_small_gate } 
+				if = {
+					limit = {
+						has_idea = JAP_naval_faction_tier_4_greater_3
+					}
+					swap_ideas = {
+						remove_idea = JAP_naval_faction_tier_4_greater_3
+						add_idea = JAP_naval_faction_tier_3_greater_2
+					}
+					custom_effect_tooltip = JAP_interservice_rivalry_effects
+					swap_ideas = {
+						remove_idea = JAP_army_faction_tier_1_lesser_3
+						add_idea = JAP_army_faction_tier_1_lesser_2
+					}
+				}
+				if = {
+					limit = {
+						has_idea = JAP_naval_faction_tier_4_greater_2
+					}
+					swap_ideas = {
+						remove_idea = JAP_naval_faction_tier_4_greater_2
+						add_idea = JAP_naval_faction_tier_3_greater_1
+					}
+					custom_effect_tooltip = JAP_interservice_rivalry_effects
+					swap_ideas = {
+						remove_idea = JAP_army_faction_tier_2_lesser_2
+						add_idea = JAP_army_faction_tier_2_lesser_1
+					}
+				}
+				if = {
+					limit = {
+						has_idea = JAP_naval_faction_tier_4_greater_1
+					}
+					swap_ideas = {
+						remove_idea = JAP_naval_faction_tier_4_greater_1
+						add_idea = JAP_naval_faction_tier_3_equal_army
+					}
+					custom_effect_tooltip = JAP_interservice_rivalry_effects
+					swap_ideas = {
+						remove_idea = JAP_army_faction_tier_3_lesser_1
+						add_idea = JAP_army_faction_tier_3_equal_navy
+					}
+				}
+			}
+
+		}
+
+	}
+	
+	ELSE = {
+
+		
+		if = { 
+			limit = {
+				OR = {
+					has_idea = JAP_zaibatsu_faction_tier_4
+					JAP_army_faction_is_tier_4 = yes
+					JAP_naval_faction_is_tier_4 = yes
+				}
+			}
+
+			JAP_add_influential_imperial_faction = yes 
+
+			if = {
+				limit = {
+					has_idea = JAP_zaibatsu_faction_tier_4
+				}
+				set_variable = { JAP_zaibatsu_faction_influence_level = JAP_tier_3_to_tier_4_small_gate } 
+				swap_ideas = {
+					remove_idea = JAP_zaibatsu_faction_tier_4
+					add_idea = JAP_zaibatsu_faction_tier_3
+				}
+			}
+			else_if = {
+				limit = {
+					JAP_army_faction_is_tier_4 = yes
+				}
+				set_variable = { JAP_army_faction_influence_level = JAP_tier_3_to_tier_4_small_gate } 
+				if = {
+					limit = {
+						has_idea = JAP_army_faction_tier_4
+					}
+					swap_ideas = {
+						remove_idea = JAP_army_faction_tier_4
+						add_idea = JAP_army_faction_tier_3
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					JAP_naval_faction_is_tier_4 = yes
+				}
+				set_variable = { JAP_naval_faction_influence_level = JAP_tier_3_to_tier_4_small_gate } 
+				if = {
+					limit = {
+						has_idea = JAP_naval_faction_tier_4
+					}
+					swap_ideas = {
+						remove_idea = JAP_naval_faction_tier_4
+						add_idea = JAP_naval_faction_tier_3
+					}
+				}
+			}
+
+		}
+
+	}
+
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_intervene_in_china_remove = {
+
+	if = {
+		limit = { has_idea = JAP_intervene_in_china_5 }
+		remove_ideas = JAP_intervene_in_china_5
+	}
+	
+	if = {
+		limit = { has_idea = JAP_intervene_in_china_4 }
+		remove_ideas = JAP_intervene_in_china_4
+	}
+	
+	if = {
+		limit = { has_idea = JAP_intervene_in_china_3 }
+		remove_ideas = JAP_intervene_in_china_3
+	}
+	
+	if = {
+		limit = { has_idea = JAP_intervene_in_china_2 }
+		remove_ideas = JAP_intervene_in_china_2
+	}
+	else = {		
+		remove_ideas = JAP_intervene_in_china_1
+	}	
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_naval_faction_goes_down_from_tier_2_to_tier_1 = {
+
+	IF = {
+		limit = {
+			NOT = {
+				always = no # BN_MISSING_FOCUS: JAP_end_the_interservice_rivalry
+			}
+		}
+		
+		if = { 
+			limit = {
+				has_idea = JAP_naval_faction_tier_2_equal_army
+			}
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_2_equal_army
+				add_idea = JAP_naval_faction_tier_1_lesser_1
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_2_equal_navy
+				add_idea = JAP_army_faction_tier_2_greater_1
+			}
+		}
+		else_if = { 
+			limit = {
+				has_idea = JAP_naval_faction_tier_2_greater_1
+			}
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_2_greater_1
+				add_idea = JAP_naval_faction_tier_1_equal_army
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_1_lesser_1
+				add_idea = JAP_army_faction_tier_1_equal_navy
+			}
+		}
+		else_if = { 
+			limit = {
+				has_idea = JAP_naval_faction_tier_2_lesser_1
+			}
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_2_lesser_1
+				add_idea = JAP_naval_faction_tier_1_lesser_2
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_3_greater_1
+				add_idea = JAP_army_faction_tier_3_greater_2
+			}
+		}
+		else_if = { 
+			limit = {
+				has_idea = JAP_naval_faction_tier_2_lesser_2
+			}
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_2_lesser_2
+				add_idea = JAP_naval_faction_tier_1_lesser_3
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_4_greater_2
+				add_idea = JAP_army_faction_tier_4_greater_3
+			}
+		}
+
+	}
+	
+	ELSE = {
+		swap_ideas = {
+			remove_idea = JAP_naval_faction_tier_2
+			add_idea = JAP_naval_faction_tier_1
+		}
+	}
+
+	
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_naval_faction_goes_down_from_tier_3_to_tier_2 = {
+
+	subtract_from_variable = { JAP_num_of_influential_imperial_factions = 1 } 
+
+	IF = {
+		limit = {
+			NOT = {
+				always = no # BN_MISSING_FOCUS: JAP_end_the_interservice_rivalry
+			}
+		}
+		
+		if = { 
+			limit = {
+				has_idea = JAP_naval_faction_tier_3_equal_army
+			}
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_3_equal_army
+				add_idea = JAP_naval_faction_tier_2_lesser_1
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_3_equal_navy
+				add_idea = JAP_army_faction_tier_3_greater_1
+			}
+		}
+		else_if = { 
+			limit = {
+				has_idea = JAP_naval_faction_tier_3_greater_1
+			}
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_3_greater_1
+				add_idea = JAP_naval_faction_tier_2_equal_army
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_2_lesser_1
+				add_idea = JAP_army_faction_tier_2_equal_navy
+			}
+		}
+		else_if = { 
+			limit = {
+				has_idea = JAP_naval_faction_tier_3_greater_2
+			}
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_3_greater_2
+				add_idea = JAP_naval_faction_tier_2_greater_1
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_1_lesser_2
+				add_idea = JAP_army_faction_tier_2_lesser_1
+			}
+		}	
+		else_if = { 
+			limit = {
+				has_idea = JAP_naval_faction_tier_3_lesser_1
+			}
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_3_lesser_1
+				add_idea = JAP_naval_faction_tier_2_lesser_2
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_4_greater_1
+				add_idea = JAP_army_faction_tier_4_greater_2
+			}
+		}
+
+	}
+	
+	ELSE = {
+		swap_ideas = {
+			remove_idea = JAP_naval_faction_tier_3
+			add_idea = JAP_naval_faction_tier_2
+		}
+	}
+
+	
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_naval_faction_goes_down_from_tier_4_to_tier_3 = {
+	
+	JAP_add_influential_imperial_faction = yes
+
+	IF = {
+		limit = {
+			NOT = {
+				always = no # BN_MISSING_FOCUS: JAP_end_the_interservice_rivalry
+			}
+		}
+
+		if = {
+			limit = {
+				has_idea = JAP_naval_faction_tier_4_greater_3
+			}
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_4_greater_3
+				add_idea = JAP_naval_faction_tier_3_greater_2
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_1_lesser_3
+				add_idea = JAP_army_faction_tier_1_lesser_2
+			}
+		}
+		if = {
+			limit = {
+				has_idea = JAP_naval_faction_tier_4_greater_2
+			}
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_4_greater_2
+				add_idea = JAP_naval_faction_tier_3_greater_1
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_2_lesser_2
+				add_idea = JAP_army_faction_tier_2_lesser_1
+			}
+		}
+		if = {
+			limit = {
+				has_idea = JAP_naval_faction_tier_4_greater_1
+			}
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_4_greater_1
+				add_idea = JAP_naval_faction_tier_3_equal_army
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_3_lesser_1
+				add_idea = JAP_army_faction_tier_3_equal_navy
+			}
+		}
+		
+	}
+	
+	ELSE = {
+		swap_ideas = {
+			remove_idea = JAP_naval_faction_tier_4
+			add_idea = JAP_naval_faction_tier_3
+		}
+	}
+
+	
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_naval_faction_goes_up_from_tier_1_to_tier_2 = {
+
+	IF = {
+		limit = {
+			NOT = {
+				always = no # BN_MISSING_FOCUS: JAP_end_the_interservice_rivalry
+			}
+		}
+		
+		if = { 
+			limit = {
+				has_idea = JAP_naval_faction_tier_1_equal_army
+			}
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_1_equal_army
+				add_idea = JAP_naval_faction_tier_2_greater_1
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_1_equal_navy
+				add_idea = JAP_army_faction_tier_1_lesser_1
+			}
+		}
+		else_if = { 
+			limit = {
+				has_idea = JAP_naval_faction_tier_1_lesser_1
+			}
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_1_lesser_1
+				add_idea = JAP_naval_faction_tier_2_equal_army
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_2_greater_1
+				add_idea = JAP_army_faction_tier_2_equal_navy
+			}
+		}
+		else_if = { 
+			limit = {
+				has_idea = JAP_naval_faction_tier_1_lesser_2
+			}
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_1_lesser_2
+				add_idea = JAP_naval_faction_tier_2_lesser_1
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_3_greater_2
+				add_idea = JAP_army_faction_tier_3_greater_1
+			}
+		}
+		else_if = { 
+			limit = {
+				has_idea = JAP_naval_faction_tier_1_lesser_3
+			}
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_1_lesser_3
+				add_idea = JAP_naval_faction_tier_1_lesser_2
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_4_greater_3
+				add_idea = JAP_army_faction_tier_3_greater_2
+			}
+		}
+
+	}
+	
+	ELSE = {
+		swap_ideas = {
+			remove_idea = JAP_naval_faction_tier_1 
+			add_idea = JAP_naval_faction_tier_2
+		}
+	}
+
+	
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_naval_faction_goes_up_from_tier_2_to_tier_3 = {
+	
+	JAP_add_influential_imperial_faction = yes
+
+	IF = {
+		limit = {
+			NOT = {
+				always = no # BN_MISSING_FOCUS: JAP_end_the_interservice_rivalry
+			}
+		}
+
+		if = { 
+			limit = {
+				has_idea = JAP_naval_faction_tier_2_equal_army
+			}
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_2_equal_army
+				add_idea = JAP_naval_faction_tier_3_greater_1
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_2_equal_navy
+				add_idea = JAP_army_faction_tier_2_lesser_1
+			}
+		}
+		else_if = { 
+			limit = {
+				has_idea = JAP_naval_faction_tier_2_greater_1
+			}
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_2_greater_1
+				add_idea = JAP_naval_faction_tier_3_greater_2
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_2_lesser_1
+				add_idea = JAP_army_faction_tier_2_lesser_2
+			}
+		}
+		else_if = { 
+			limit = {
+				has_idea = JAP_naval_faction_tier_2_lesser_1
+			}
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_2_lesser_1
+				add_idea = JAP_naval_faction_tier_3_equal_army
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_3_greater_1
+				add_idea = JAP_army_faction_tier_3_equal_navy
+			}
+		}
+		else_if = { 
+			limit = {
+				has_idea = JAP_naval_faction_tier_2_lesser_2
+			}
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_2_lesser_2
+				add_idea = JAP_naval_faction_tier_3_lesser_1
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_4_greater_2
+				add_idea = JAP_army_faction_tier_4_greater_1
+			}
+		}
+		
+	}
+	
+	ELSE = {
+		swap_ideas = {
+			remove_idea = JAP_naval_faction_tier_2 
+			add_idea = JAP_naval_faction_tier_3
+		}
+	}
+	
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_naval_faction_goes_up_from_tier_3_to_tier_4 = {
+
+	subtract_from_variable = { JAP_num_of_influential_imperial_factions = 1 } 
+
+	IF = {
+		limit = {
+			NOT = {
+				always = no # BN_MISSING_FOCUS: JAP_end_the_interservice_rivalry
+			}
+		}
+		
+		if = { 
+			limit = {
+				has_idea = JAP_naval_faction_tier_3_equal_army
+			}
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_3_equal_army
+				add_idea = JAP_naval_faction_tier_4_greater_1
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_3_equal_navy
+				add_idea = JAP_army_faction_tier_3_lesser_1
+			}
+		}
+		else_if = { 
+			limit = {
+				has_idea = JAP_naval_faction_tier_3_greater_1
+			}
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_3_greater_1
+				add_idea = JAP_naval_faction_tier_4_greater_2
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_2_lesser_1
+				add_idea = JAP_army_faction_tier_2_lesser_2
+			}
+		}
+		else_if = { 
+			limit = {
+				has_idea = JAP_naval_faction_tier_3_greater_2
+			}
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_3_greater_2
+				add_idea = JAP_naval_faction_tier_4_greater_3
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_1_lesser_2
+				add_idea = JAP_army_faction_tier_1_lesser_3
+			}
+		}
+		else_if = { 
+			limit = {
+				has_idea = JAP_naval_faction_tier_3_lesser_1
+			}
+			
+			JAP_add_influential_imperial_faction = yes
+
+			
+			set_variable = { JAP_army_faction_influence_level = JAP_tier_3_to_tier_4_small_gate } 
+			
+			swap_ideas = {
+				remove_idea = JAP_naval_faction_tier_3_lesser_1
+				add_idea = JAP_naval_faction_tier_4_greater_1
+			}
+			custom_effect_tooltip = JAP_interservice_rivalry_effects
+			swap_ideas = {
+				remove_idea = JAP_army_faction_tier_4_greater_1
+				add_idea = JAP_army_faction_tier_3_lesser_1
+			}
+		}
+		if = { 
+			limit = {
+				OR = {
+					has_idea = JAP_zaibatsu_faction_tier_4
+					has_idea = JAP_government_faction_tier_4
+				}
+			}
+
+			add_to_variable = { JAP_num_of_influential_imperial_factions = 1 }
+			if = { 
+				limit = {
+					check_variable = { JAP_num_of_influential_imperial_factions > 2 }
+				}
+				hidden_effect = { set_country_flag = JAP_pending_imperial_influence_decision } 
+				country_event = { id = SEA_imperial_influence_events.1 hours = 1 }
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+
+			if = {
+				limit = {
+					has_idea = JAP_zaibatsu_faction_tier_4
+				}
+				set_variable = { JAP_zaibatsu_faction_influence_level = JAP_tier_3_to_tier_4_small_gate } 
+				swap_ideas = {
+					remove_idea = JAP_zaibatsu_faction_tier_4
+					add_idea = JAP_zaibatsu_faction_tier_3
+				}
+			}
+			if = {
+				limit = {
+					has_idea = JAP_government_faction_tier_4
+				}
+				set_variable = { JAP_government_faction_influence_level = JAP_tier_3_to_tier_4_small_gate } 
+				swap_ideas = {
+					remove_idea = JAP_government_faction_tier_4
+					add_idea = JAP_government_faction_tier_3
+				}
+			}
+		}
+
+	}
+	
+	ELSE = {
+
+		swap_ideas = {
+			remove_idea = JAP_naval_faction_tier_3 
+			add_idea = JAP_naval_faction_tier_4
+		}
+
+		if = { 
+			limit = {
+				OR = {
+					has_idea = JAP_zaibatsu_faction_tier_4
+					has_idea = JAP_government_faction_tier_4
+					has_idea = JAP_army_faction_tier_4
+				}
+			}
+
+			JAP_add_influential_imperial_faction = yes
+
+			if = {
+				limit = {
+					has_idea = JAP_zaibatsu_faction_tier_4
+				}
+				set_variable = { JAP_zaibatsu_faction_influence_level = JAP_tier_3_to_tier_4_small_gate } 
+				swap_ideas = {
+					remove_idea = JAP_zaibatsu_faction_tier_4
+					add_idea = JAP_zaibatsu_faction_tier_3
+				}
+			}
+			if = {
+				limit = {
+					has_idea = JAP_government_faction_tier_4
+				}
+				set_variable = { JAP_government_faction_influence_level = JAP_tier_3_to_tier_4_small_gate } 
+				swap_ideas = {
+					remove_idea = JAP_government_faction_tier_4
+					add_idea = JAP_government_faction_tier_3
+				}
+			}
+			if = {
+				limit = {
+					has_idea = JAP_army_faction_tier_4
+				}
+				set_variable = { JAP_army_faction_influence_level = JAP_tier_3_to_tier_4_small_gate } 
+				swap_ideas = {
+					remove_idea = JAP_army_faction_tier_4
+					add_idea = JAP_army_faction_tier_3
+				}
+			}
+
+		}
+
+	}
+
+	
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_zaibatsu_faction_goes_down_from_tier_2_to_tier_1 = {
+	swap_ideas = {
+		remove_idea = JAP_zaibatsu_faction_tier_2
+		add_idea = JAP_zaibatsu_faction_tier_1
+	}
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_zaibatsu_faction_goes_down_from_tier_3_to_tier_2 = {
+
+	subtract_from_variable = { JAP_num_of_influential_imperial_factions = 1 } 
+
+	swap_ideas = {
+		remove_idea = JAP_zaibatsu_faction_tier_3
+		add_idea = JAP_zaibatsu_faction_tier_2
+	}
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_zaibatsu_faction_goes_down_from_tier_4_to_tier_3 = {
+	
+	JAP_add_influential_imperial_faction = yes
+
+	swap_ideas = {
+		remove_idea = JAP_zaibatsu_faction_tier_4
+		add_idea = JAP_zaibatsu_faction_tier_3
+	}
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_zaibatsu_faction_goes_up_from_tier_1_to_tier_2 = {
+	swap_ideas = {
+		remove_idea = JAP_zaibatsu_faction_tier_1
+		add_idea = JAP_zaibatsu_faction_tier_2
+	}
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_zaibatsu_faction_goes_up_from_tier_2_to_tier_3 = {
+	
+	JAP_add_influential_imperial_faction = yes
+
+	swap_ideas = {
+		remove_idea = JAP_zaibatsu_faction_tier_2
+		add_idea = JAP_zaibatsu_faction_tier_3
+	}
+}
+
+# from vanilla JAP_scripted_effects.txt
+JAP_zaibatsu_faction_goes_up_from_tier_3_to_tier_4 = {
+
+	subtract_from_variable = { JAP_num_of_influential_imperial_factions = 1 } 
+
+	swap_ideas = {
+		remove_idea = JAP_zaibatsu_faction_tier_3
+		add_idea = JAP_zaibatsu_faction_tier_4
+	}
+
+	IF = {
+		limit = {
+			NOT = {
+				always = no # BN_MISSING_FOCUS: JAP_end_the_interservice_rivalry
+			}
+		}
+
+		if = { 
+			limit = {
+				OR = {
+					has_idea = JAP_government_faction_tier_4
+					JAP_army_faction_is_tier_4 = yes
+					JAP_naval_faction_is_tier_4 = yes
+				}
+			}
+
+			JAP_add_influential_imperial_faction = yes
+
+			
+			if = {
+				limit = {
+					has_idea = JAP_government_faction_tier_4
+				}
+				set_variable = { JAP_government_faction_influence_level = JAP_tier_3_to_tier_4_small_gate } 
+				swap_ideas = {
+					remove_idea = JAP_government_faction_tier_4
+					add_idea = JAP_government_faction_tier_3
+				}
+			}
+			else_if = {
+				limit = {
+					JAP_army_faction_is_tier_4 = yes
+				}
+				set_variable = { JAP_army_faction_influence_level = JAP_tier_3_to_tier_4_small_gate } 
+				if = {
+					limit = {
+						has_idea = JAP_army_faction_tier_4_greater_3
+					}
+					swap_ideas = {
+						remove_idea = JAP_army_faction_tier_4_greater_3
+						add_idea = JAP_army_faction_tier_3_greater_2
+					}
+					custom_effect_tooltip = JAP_interservice_rivalry_effects
+					swap_ideas = {
+						remove_idea = JAP_naval_faction_tier_1_lesser_3
+						add_idea = JAP_naval_faction_tier_1_lesser_2
+					}
+				}
+				else_if = {
+					limit = {
+						has_idea = JAP_army_faction_tier_4_greater_2
+					}
+					swap_ideas = {
+						remove_idea = JAP_army_faction_tier_4_greater_2
+						add_idea = JAP_army_faction_tier_3_greater_1
+					}
+					custom_effect_tooltip = JAP_interservice_rivalry_effects
+					swap_ideas = {
+						remove_idea = JAP_naval_faction_tier_2_lesser_2
+						add_idea = JAP_naval_faction_tier_2_lesser_1
+					}
+				}
+				else_if = {
+					limit = {
+						has_idea = JAP_army_faction_tier_4_greater_1
+					}
+					swap_ideas = {
+						remove_idea = JAP_army_faction_tier_4_greater_1
+						add_idea = JAP_army_faction_tier_3_equal_navy
+					}
+					custom_effect_tooltip = JAP_interservice_rivalry_effects
+					swap_ideas = {
+						remove_idea = JAP_naval_faction_tier_3_lesser_1
+						add_idea = JAP_naval_faction_tier_3_equal_army
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					JAP_naval_faction_is_tier_4 = yes
+				}
+				set_variable = { JAP_naval_faction_influence_level = JAP_tier_3_to_tier_4_small_gate } 
+				if = {
+					limit = {
+						has_idea = JAP_naval_faction_tier_4_greater_3
+					}
+					swap_ideas = {
+						remove_idea = JAP_naval_faction_tier_4_greater_3
+						add_idea = JAP_naval_faction_tier_3_greater_2
+					}
+					custom_effect_tooltip = JAP_interservice_rivalry_effects
+					swap_ideas = {
+						remove_idea = JAP_army_faction_tier_1_lesser_3
+						add_idea = JAP_army_faction_tier_1_lesser_2
+					}
+				}
+				if = {
+					limit = {
+						has_idea = JAP_naval_faction_tier_4_greater_2
+					}
+					swap_ideas = {
+						remove_idea = JAP_naval_faction_tier_4_greater_2
+						add_idea = JAP_naval_faction_tier_3_greater_1
+					}
+					custom_effect_tooltip = JAP_interservice_rivalry_effects
+					swap_ideas = {
+						remove_idea = JAP_army_faction_tier_2_lesser_2
+						add_idea = JAP_army_faction_tier_2_lesser_1
+					}
+				}
+				if = {
+					limit = {
+						has_idea = JAP_naval_faction_tier_4_greater_1
+					}
+					swap_ideas = {
+						remove_idea = JAP_naval_faction_tier_4_greater_1
+						add_idea = JAP_naval_faction_tier_3_equal_army
+					}
+					custom_effect_tooltip = JAP_interservice_rivalry_effects
+					swap_ideas = {
+						remove_idea = JAP_army_faction_tier_3_lesser_1
+						add_idea = JAP_army_faction_tier_3_equal_navy
+					}
+				}
+			}
+		}
+
+	}
+	
+	ELSE = {
+		if = { 
+			limit = {
+				OR = {
+					has_idea = JAP_government_faction_tier_4
+					JAP_army_faction_is_tier_4 = yes
+					JAP_naval_faction_is_tier_4 = yes
+				}
+			}
+
+			JAP_add_influential_imperial_faction = yes
+
+			
+			if = {
+				limit = {
+					has_idea = JAP_government_faction_tier_4
+				}
+				set_variable = { JAP_government_faction_influence_level = JAP_tier_3_to_tier_4_small_gate } 
+				swap_ideas = {
+					remove_idea = JAP_government_faction_tier_4
+					add_idea = JAP_government_faction_tier_3
+				}
+			}
+			else_if = {
+				limit = {
+					JAP_army_faction_is_tier_4 = yes
+				}
+				set_variable = { JAP_army_faction_influence_level = JAP_tier_3_to_tier_4_small_gate } 
+				if = {
+					limit = {
+						has_idea = JAP_army_faction_tier_4
+					}
+					swap_ideas = {
+						remove_idea = JAP_army_faction_tier_4
+						add_idea = JAP_army_faction_tier_3
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					JAP_naval_faction_is_tier_4 = yes
+				}
+				set_variable = { JAP_naval_faction_influence_level = JAP_tier_3_to_tier_4_small_gate } 
+				if = {
+					limit = {
+						has_idea = JAP_naval_faction_tier_4
+					}
+					swap_ideas = {
+						remove_idea = JAP_naval_faction_tier_4
+						add_idea = JAP_naval_faction_tier_3
+					}
+				}
+			}
+		}
+	}
+	
+
+}
+
+# from vanilla NOR_scripted_effects.txt
+NOR_character_flag_setup_for_cw = {
+	
+
+	NOR_johan_nygaardsvold = {
+		set_character_flag = NOR_anti_fascist
+		set_character_flag = NOR_anti_communist
+	}
+
+	NOR_martin_tranmael = {
+		set_character_flag = NOR_anti_fascist
+		set_character_flag = NOR_anti_communist
+	}
+
+	NOR_johan_h_andresen = {
+		set_character_flag = NOR_anti_communist
+	}
+
+	NOR_adam_egede_nissen = {
+		set_character_flag = NOR_anti_fascist
+		set_character_flag = NOR_anti_trostky
+	}
+
+	NOR_olav_scheflo = {
+		set_character_flag = NOR_anti_stalin
+		set_character_flag = NOR_anti_fascist
+	}
+	
+	NOR_peder_anker_wedel_jarlsberg = {
+		set_character_flag = NOR_anti_fascist
+		set_character_flag = NOR_anti_communist
+	}
+	
+	NOR_queen_mathilde_i = {
+		set_character_flag = NOR_anti_fascist
+	}
+	
+	NOR_king_haakon_vii = {
+		set_character_flag = NOR_anti_fascist
+	}
+	
+	NOR_prince_olav = {
+		set_character_flag = NOR_anti_fascist
+	}
+	
+	NOR_vidkun_quisling = {
+		set_character_flag = NOR_anti_communist
+		set_character_flag = NOR_anti_democratic
+	}
+	
+	NOR_josef_terboven = {
+		set_character_flag = NOR_anti_communist
+		set_character_flag = NOR_anti_democratic
+	}
+
+	NOR_jonas_lie = {
+		set_character_flag = NOR_anti_communist
+		set_character_flag = NOR_anti_democratic	
+	}
+
+	
+
+	NOR_axel_aubert = {
+		set_character_flag = NOR_anti_communist
+	}
+
+	NOR_johan_ludwig_mowinckel ={
+		set_character_flag = NOR_anti_communist
+	}
+
+	NOR_peder_furubotn = {
+		set_character_flag = NOR_anti_fascist
+		set_character_flag = NOR_anti_trostky	
+	}
+
+	NOR_jeanette_olsen = {
+		set_character_flag = NOR_anti_fascist
+		set_character_flag = NOR_anti_stalin
+	}
+
+	NOR_lev_trotsky ={
+		set_character_flag = NOR_anti_fascist
+		set_character_flag = NOR_anti_stalin
+	}
+
+	NOR_sverre_riisnaes ={
+		set_character_flag = NOR_anti_communist
+		set_character_flag = NOR_anti_democratic
+	}
+
+	NOR_birger_meidell ={
+		set_character_flag = NOR_anti_communist
+		set_character_flag = NOR_anti_democratic
+	}
+
+	NOR_ragnar_skancke ={
+		set_character_flag = NOR_anti_communist
+	}
+
+	NOR_joakim_lehmkuhl ={
+		set_character_flag = NOR_anti_communist
+	}
+
+	NOR_hans_ystgaard ={
+		set_character_flag = NOR_anti_fascist
+	}
+	NOR_johan_ludwig_mowinckel = {
+		set_character_flag = NOR_anti_fascist
+		set_character_flag = NOR_anti_communist
+	}
+
+	
+
+	NOR_carl_gustav_fleischer = {
+		set_character_flag = NOR_anti_fascist	
+		set_character_flag = NOR_anti_stalin	
+	}
+
+	NOR_wilhelm_von_tangen_hansteen = {
+		set_character_flag = NOR_anti_trostky
+		set_character_flag = NOR_anti_fascist				
+	}
+	
+	NOR_jacob_ager_laurantzon = {
+		set_character_flag = NOR_anti_communist
+	}
+	
+	NOR_carsten_tank_nielsen = {
+		set_character_flag = NOR_anti_communist
+		set_character_flag = NOR_anti_fascist		
+	}
+	
+
+	NOR_skule_storheil = {
+		set_character_flag = NOR_anti_communist
+		set_character_flag = NOR_anti_fascist		
+	}
+	
+	NOR_birger_ljungberg = {
+		set_character_flag = NOR_anti_communist
+		set_character_flag = NOR_anti_fascist
+	}
+
+	
+	
+	NOR_tryggve_gran = {
+		set_character_flag = NOR_anti_communist
+	}
+
+	NOR_birger_eriksen = {
+		set_character_flag = NOR_anti_fascist	
+	}
+		
+	NOR_konrad_sundlo = {
+		set_character_flag = NOR_anti_communist
+	}
+		
+	NOR_otto_ruge = {
+		
+		set_character_flag = NOR_anti_fascist	
+	}
+		
+	NOR_rasmus_hatledal = {
+		set_character_flag = NOR_anti_communist
+		set_character_flag = NOR_anti_fascist	
+	}
+		
+	NOR_bjorn_christophersen = {
+		set_character_flag = NOR_anti_communist
+		set_character_flag = NOR_anti_fascist	
+	}
+		
+	NOR_kristian_laake = {
+		set_character_flag = NOR_anti_communist
+		set_character_flag = NOR_anti_fascist	
+	}
+		
+	NOR_hjalmar_riiser_larsen = {
+		set_character_flag = NOR_anti_communist
+	}
+		
+	NOR_adolf_indrebo = {
+		set_character_flag = NOR_anti_fascist	
+	}
+		
+	NOR_halvdan_koht = {
+		set_character_flag = NOR_anti_fascist	
+	}
+		
+	NOR_trygve_halvdan_lie = {
+		set_character_flag = NOR_anti_fascist	
+	}
+	set_country_flag = NOR_sorted_characters
+}
+
+# from vanilla PHI_scripted_effects.txt
+PHI_cobalt_sea_achievement = {
+	if = {
+		limit = {
+			has_dlc = "No Compromise, No Surrender"
+			is_ironman = yes 
+			tag = PHI
+		}
+		set_global_flag = achievement_PHI_cobalt_sea_flag
+	}
+}
+
+# from vanilla 00_scripted_effects.txt
+SF_PARA_combat_effect = { 
+	every_state_division = {
+		limit = { 
+			OWNER = { has_war_with = FROM }
+		}
+		set_unit_organization = 0.50
+	}
+	set_state_flag = {
+		flag = para_drop_effect
+		days = 30
+	}
+}
+
+# from vanilla 00_scripted_effects.txt
+SF_PARA_sabotage_effect = { 
+	damage_building = {
+		type = infrastructure
+		damage = 2
+	}
+	damage_building = {
+		type = industrial_complex
+		damage = 1
+	}
+	damage_building = {
+		type = arms_factory
+		damage = 1
+	}
+	set_state_flag = {
+		flag = para_drop_effect
+		days = 30
+	}
+}
+
+# from vanilla 00_scripted_effects.txt
+SF_marine_demoliton_effect = { 
+	damage_building = {
+		type = radar_station
+		damage = 1
+	}
+	damage_building = {
+		type = naval_base
+		damage = 1
+	}
+	damage_building = {
+		type = dockyard
+		damage = 1
+	}
+	damage_building = {
+		type = nuclear_reactor
+		damage = 1
+	}
+	damage_building = {
+		type = rocket_site
+		damage = 1
+	}
+	damage_building = {
+		type = fuel_silo
+		damage = 1
+	}
+	set_state_flag = {
+		flag = marines_commando_effect
+		days = 30
+	}
+}
+
+# from vanilla SIA_scripted_effects.txt
+SIA_raid_destroy_all_indochina_ports = {
+	for_each_scope_loop = {
+		array = SIA.indochina_states
+		if = {
+			limit = {
+				NOT = { is_controlled_by = SIA }
+			}
+			if = {
+				limit = { naval_base > 0 }
+				damage_building = { type = naval_base damage = 20 }
+			}
+		}
+	}
+}
+
+# from vanilla SP_scripted_effects.txt
+SP_create_variant_based_on_country_armored_engineer = {
+	if = {
+		limit = {
+			original_tag = GER
+		}
+		create_equipment_variant = {
+			name = "Brückenleger I"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 2
+				tank_engine_upgrade = 0
+				tank_armor_upgrade = 1
+				tank_gun_upgrade = 1
+			}
+			icon = "GFX_GER_armored_support_vehicle_crossing_medium"
+			model = GER_armored_engineer_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = ITA
+		}
+		create_equipment_variant = {
+			name = "L3 Passerella"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 2
+				tank_engine_upgrade = 1
+				tank_armor_upgrade = 0
+				tank_gun_upgrade = 1
+			}
+			icon = "GFX_ITA_armored_support_vehicle_crossing_medium"
+			model = ITA_armored_engineer_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = SOV
+		}
+		create_equipment_variant = {
+			name = "IT-28"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 1
+				tank_engine_upgrade = 0
+				tank_armor_upgrade = 2
+				tank_gun_upgrade = 1
+			}
+			icon = "GFX_SOV_armored_support_vehicle_crossing_medium"
+			model = SOV_armored_engineer_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = ENG
+		}
+		create_equipment_variant = {
+			name = "Churchill AVRE Bridgelayer"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 0
+				tank_engine_upgrade = 0
+				tank_armor_upgrade = 2
+				tank_gun_upgrade = 2
+			}
+			icon = "GFX_ENG_armored_support_vehicle_crossing_medium"
+			model = ENG_armored_engineer_entity
+		}
+	}
+	else = { 
+		create_equipment_variant = {
+			name = "Bridge Layer Vehicle"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 1
+				tank_engine_upgrade = 1
+				tank_armor_upgrade = 1
+				tank_gun_upgrade = 1
+			}
+			icon = "GFX_armored_support_vehicle_crossing_medium" 
+			model = armored_engineer_entity
+		}
+	}
+}
+
+# from vanilla SP_scripted_effects.txt
+SP_create_variant_based_on_country_armored_maintenance = {
+	if = {
+		limit = {
+			original_tag = GER
+		}
+		create_equipment_variant = {
+			name = "Bergepanzer IV"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 1
+				tank_engine_upgrade = 2
+				tank_armor_upgrade = 2
+				tank_gun_upgrade = 0
+			}
+			icon = "GFX_GER_armored_support_vehicle_recovery_medium"
+			model = GER_armored_maintenance_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = JAP
+		}
+		create_equipment_variant = {
+			name = "Sōkō Sagyō Ki"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 0
+				tank_engine_upgrade = 1
+				tank_armor_upgrade = 2
+				tank_gun_upgrade = 2
+			}
+			icon = "GFX_JAP_armored_support_vehicle_recovery_medium"
+			model = JAP_armored_maintenance_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = SOV
+		}
+		create_equipment_variant = {
+			name = "T-34-T"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 3
+				tank_engine_upgrade = 1
+				tank_armor_upgrade = 1
+				tank_gun_upgrade = 0
+			}
+			icon = "GFX_SOV_armored_support_vehicle_recovery_medium"
+			model = SOV_armored_maintenance_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = ENG
+		}
+		create_equipment_variant = {
+			name = "Churchill ARV"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 0
+				tank_engine_upgrade = 1
+				tank_armor_upgrade = 2
+				tank_gun_upgrade = 2
+			}
+			icon = "GFX_ENG_armored_support_vehicle_recovery_1_medium"
+			model = ENG_armored_maintenance_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = USA
+		}
+		create_equipment_variant = {
+			name = "M31 ARV"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 1
+				tank_engine_upgrade = 0
+				tank_armor_upgrade = 1
+				tank_gun_upgrade = 3
+			}
+			icon = "GFX_USA_armored_support_vehicle_recovery_medium"
+			model = USA_armored_maintenance_entity
+		}
+	}
+	else = { 
+		create_equipment_variant = {
+			name = "Armored Recovery Vehicle"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 2
+				tank_engine_upgrade = 1
+				tank_armor_upgrade = 1
+				tank_gun_upgrade = 1
+			}
+			icon = "GFX_armored_support_vehicle_recovery_1_medium" 
+			model = armored_maintenance_entity
+		}
+	}
+}
+
+# from vanilla SP_scripted_effects.txt
+SP_create_variant_based_on_country_armored_signal = {
+	if = {
+		limit = {
+			original_tag = GER
+		}
+		create_equipment_variant = {
+			name = "Panzerbefehlswagen"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 0
+				tank_engine_upgrade = 1
+				tank_armor_upgrade = 2
+				tank_gun_upgrade = 3
+			}
+			icon = "GFX_GER_armored_support_vehicle_command_medium"
+			model = GER_armored_signal_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = ITA
+		}
+		create_equipment_variant = {
+			name = "M41 Carro Comando"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 2
+				tank_engine_upgrade = 2
+				tank_armor_upgrade = 1
+				tank_gun_upgrade = 1
+			}
+			icon = "GFX_ITA_armored_support_vehicle_command_medium"
+			model = ITA_armored_signal_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = JAP
+		}
+		create_equipment_variant = {
+			name = "Type 97 Shi-Ki"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 1
+				tank_engine_upgrade = 2
+				tank_armor_upgrade = 2
+				tank_gun_upgrade = 1
+			}
+			icon = "GFX_JAP_armored_support_vehicle_command_medium"
+			model = JAP_armored_signal_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = SOV
+		}
+		create_equipment_variant = {
+			name = "BT-7K"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 2
+				tank_engine_upgrade = 2
+				tank_armor_upgrade = 1
+				tank_gun_upgrade = 1
+			}
+			icon = "GFX_SOV_armored_support_vehicle_command_medium"
+			model = SOV_armored_signal_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = ENG
+		}
+		create_equipment_variant = {
+			name = "Cromwell Command Tank"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 0
+				tank_engine_upgrade = 2
+				tank_armor_upgrade = 2
+				tank_gun_upgrade = 2
+			}
+			icon = "GFX_ENG_armored_support_vehicle_command_medium"
+			model = ENG_armored_signal_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = FRA
+		}
+		create_equipment_variant = {
+			name = "AMC35 TSF"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 1
+				tank_engine_upgrade = 2
+				tank_armor_upgrade = 2
+				tank_gun_upgrade = 1
+			}
+			icon = "GFX_FRA_armored_support_vehicle_command_medium"
+			model = FRA_armored_signal_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = USA
+		}
+		create_equipment_variant = {
+			name = "M4 Sherman Command Tank"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 2
+				tank_engine_upgrade = 1
+				tank_armor_upgrade = 1
+				tank_gun_upgrade = 2
+			}
+			icon = "GFX_USA_armored_support_vehicle_command_medium"
+			model = USA_armored_signal_entity
+		}
+	}
+	else = { 
+		create_equipment_variant = {
+			name = "Command Vehicle"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			upgrades = {
+				tank_reliability_upgrade = 1
+				tank_engine_upgrade = 1
+				tank_armor_upgrade = 2
+				tank_gun_upgrade = 2
+			}
+			icon = "GFX_armored_support_vehicle_command_medium"
+			model = armored_signal_entity
+		}
+	}
+}
+
+# from vanilla SP_scripted_effects.txt
+SP_create_variant_based_on_country_assault_engineer = {
+	if = {
+		limit = {
+			original_tag = GER
+		}
+		create_equipment_variant = {
+			name = "Minenräumer mit Pz.Kpfw.Antrieb"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			mark_older_equipment_obsolete = yes
+			upgrades = {
+				tank_reliability_upgrade = 1
+				tank_engine_upgrade = 1
+				tank_armor_upgrade = 1
+				tank_gun_upgrade = 0
+			}
+			icon = "GFX_GER_armored_support_vehicle_medium"
+			model = GER_assault_engineer_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = JAP
+		}
+		create_equipment_variant = {
+			name = "Type 97 Chi-Yu"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			mark_older_equipment_obsolete = yes
+			upgrades = {
+				tank_reliability_upgrade = 0
+				tank_engine_upgrade = 1
+				tank_armor_upgrade = 1
+				tank_gun_upgrade = 1
+			}
+			icon = "GFX_JAP_armored_support_vehicle_medium"
+			model = JAP_assault_engineer_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = SOV
+		}
+		create_equipment_variant = {
+			name = "PT-34"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			mark_older_equipment_obsolete = yes
+			upgrades = {
+				tank_reliability_upgrade = 1
+				tank_engine_upgrade = 1
+				tank_armor_upgrade = 0
+				tank_gun_upgrade = 1
+			}
+			icon = "GFX_SOV_armored_support_vehicle_medium"
+			model = SOV_assault_engineer_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = ENG
+		}
+		create_equipment_variant = {
+			name = "Sherman Crab"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			mark_older_equipment_obsolete = yes
+			upgrades = {
+				tank_reliability_upgrade = 1
+				tank_engine_upgrade = 1
+				tank_armor_upgrade = 0
+				tank_gun_upgrade = 1
+			}
+			icon = "GFX_ENG_armored_support_vehicle_medium"
+			model = ENG_assault_engineer_entity
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = USA
+		}
+		create_equipment_variant = {
+			name = "Sherman T1E3"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			mark_older_equipment_obsolete = yes
+			upgrades = {
+				tank_reliability_upgrade = 1
+				tank_engine_upgrade = 0
+				tank_armor_upgrade = 1
+				tank_gun_upgrade = 1
+			}
+			icon = "GFX_USA_armored_support_vehicle_medium"
+			model = USA_assault_engineer_entity
+		}
+	}
+	else = { 
+		create_equipment_variant = {
+			name = "Mine-Clearing Vehicle"
+			type = armored_support_vehicle_1
+			parent_version = 0
+			mark_older_equipment_obsolete = yes
+			upgrades = {
+				tank_reliability_upgrade = 1
+				tank_engine_upgrade = 0
+				tank_armor_upgrade = 1
+				tank_gun_upgrade = 1
+			}
+			icon = "GFX_armored_support_vehicle_medium" 
+			model = assault_engineer_entity
+		}
+	}
+}
+
+# from vanilla SP_scripted_effects.txt
+SP_create_variant_based_on_country_improved_small_airframe_rocket_engine = {
+	if = {
+		limit = {
+			original_tag = GER
+		}
+		create_equipment_variant = {
+			name = "Me 163 Komet"
+			type = small_plane_airframe_2
+			allow_without_tech = no
+		 	design_team = mio:GER_messerschmitt_organization
+			modules = {
+			 	fixed_main_weapon_slot = aircraft_cannon_1_2x
+			 	fixed_auxiliary_weapon_slot_1 = empty
+			 	engine_type_slot = rocket_engine_1
+			 	special_type_slot_1 = empty
+			 	special_type_slot_2 = empty
+			}
+			icon = "GFX_GER_rocket_plane_1_medium"
+			model = "GER_rocket_plane_1_entity"
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = JAP
+			}
+			if = {
+				limit = {
+					has_tech = aa_cannon_1
+					always = no # BN_MISSING_FOCUS: JAP_develop_new_fighters
+				}
+				create_equipment_variant = {
+			 		name = "J8M1"
+			 		type = small_plane_airframe_2
+			 		allow_without_tech = no
+			 		design_team = mio:JAP_mitsubishi_organization
+			 		modules = {
+			 			fixed_main_weapon_slot = aircraft_cannon_1_2x
+			 			fixed_auxiliary_weapon_slot_1 = empty
+			 			engine_type_slot = rocket_engine_1
+			 			special_type_slot_1 = empty
+			 			special_type_slot_2 = empty
+			 		}
+			 		icon = "GFX_GER_rocket_plane_1_medium"
+			 		model = "GER_rocket_plane_1_entity"
+				}				
+			}
+			else_if = {
+				limit = {
+					always = no # BN_MISSING_FOCUS: JAP_develop_new_fighters
+				}
+				create_equipment_variant = {
+					name = "J8M2"
+					type = small_plane_airframe_2
+					allow_without_tech = no
+					design_team = mio:JAP_mitsubishi_organization
+					modules = {
+					 	fixed_main_weapon_slot = aircraft_cannon_1_1x
+					 	fixed_auxiliary_weapon_slot_1 = empty
+					 	engine_type_slot = rocket_engine_1
+					 	special_type_slot_1 = empty
+					 	special_type_slot_2 = empty
+					}
+				 	icon = "GFX_GER_rocket_plane_1_medium"
+				 	model = "GER_rocket_plane_1_entity"
+				}		
+			}
+			else = {
+				create_equipment_variant = {
+					name = "MXY8"
+					type = small_plane_airframe_2
+					allow_without_tech = no
+					modules = {
+					 	fixed_main_weapon_slot = light_mg_4x
+					 	fixed_auxiliary_weapon_slot_1 = light_mg_4x
+					 	engine_type_slot = rocket_engine_1
+					 	special_type_slot_1 = empty
+					 	special_type_slot_2 = empty
+					}
+					icon = "GFX_GER_rocket_plane_1_medium"
+					model = "GER_rocket_plane_1_entity"
+				}		
+			}						
+	}
+
+	
+	else = { 
+		if = {
+			limit = {
+				has_tech = aa_lmg
+			}
+			create_equipment_variant = {
+			 	name = "Rocket Interceptor"
+			 	type = small_plane_airframe_2
+				allow_without_tech = no
+				modules = {
+			 		fixed_main_weapon_slot = light_mg_4x
+			 		fixed_auxiliary_weapon_slot_1 = light_mg_4x
+			 		engine_type_slot = rocket_engine_1
+			 		special_type_slot_1 = empty
+			 		special_type_slot_2 = empty
+				}
+				icon = "GFX_light_plane_1_medium"
+			}		
+		}
+		else = { 
+			create_equipment_variant = {
+				name = "Rocket Interceptor"
+				type = small_plane_airframe_2
+				allow_without_tech = no
+				modules = {
+		 			fixed_main_weapon_slot = light_mg_2x
+		 			fixed_auxiliary_weapon_slot_1 = light_mg_2x
+		 			engine_type_slot = rocket_engine_1
+		 			special_type_slot_1 = empty
+		 			special_type_slot_2 = empty
+				}
+				icon = "GFX_light_plane_1_medium"
+			}		
+		}
+	}
+}
+
+# from vanilla SP_scripted_effects.txt
+SP_create_variant_of_habakkuk_for_production_line = {
+	if = {
+		limit = {
+			original_tag = USA
+		}
+		if = {
+			limit = {
+				has_tech = antiair2
+				has_tech = cavity_magnatron
+				has_tech = improved_heavy_armor_scheme
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:USA_newport_news_shipbuilding_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_3
+					fixed_ship_radar_slot = ship_radar_2
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_2
+					fixed_ship_armor_slot = ship_armor_cruiser_4
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				has_tech = antiair2
+				has_tech = improved_heavy_armor_scheme
+				is_special_project_completed = sp:sp_air_radar
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:USA_newport_news_shipbuilding_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_3
+					fixed_ship_radar_slot = ship_radar_1
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_2
+					fixed_ship_armor_slot = ship_armor_cruiser_4
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}		
+		else_if = {
+			limit = {
+				has_tech = antiair2
+				has_tech = cavity_magnatron
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:USA_newport_news_shipbuilding_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_3
+					fixed_ship_radar_slot = ship_radar_2
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_2
+					fixed_ship_armor_slot = ship_armor_cruiser_3
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}
+		else_if = {
+			limit = {
+				has_tech = antiair2
+				has_tech = improved_heavy_armor_scheme
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:USA_newport_news_shipbuilding_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_3
+					fixed_ship_radar_slot = empty
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_2
+					fixed_ship_armor_slot = ship_armor_cruiser_4
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}
+		else_if = {
+			limit = {
+				has_tech = cavity_magnatron
+				has_tech = improved_heavy_armor_scheme
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:USA_newport_news_shipbuilding_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_2
+					fixed_ship_radar_slot = ship_radar_2
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_2
+					fixed_ship_armor_slot = ship_armor_cruiser_4
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}
+		else_if = {
+			limit = {
+				has_tech = cavity_magnatron
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:USA_newport_news_shipbuilding_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_2
+					fixed_ship_radar_slot = ship_radar_2
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_2
+					fixed_ship_armor_slot = ship_armor_cruiser_3
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}
+		else_if = {
+			limit = {
+				is_special_project_completed = sp:sp_air_radar
+				has_tech = antiair2
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:USA_newport_news_shipbuilding_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_3
+					fixed_ship_radar_slot = ship_radar_1
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_2
+					fixed_ship_armor_slot = ship_armor_cruiser_3
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}		
+		else_if = {
+			limit = {
+				has_tech = antiair2
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:USA_newport_news_shipbuilding_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_3
+					fixed_ship_radar_slot = empty
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_2
+					fixed_ship_armor_slot = ship_armor_cruiser_3
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}
+		else_if = {
+			limit = {
+				is_special_project_completed = sp:sp_air_radar
+				has_tech = improved_heavy_armor_scheme
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:USA_newport_news_shipbuilding_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_2
+					fixed_ship_radar_slot = ship_radar_1
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_2
+					fixed_ship_armor_slot = ship_armor_cruiser_4
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}		
+		else_if = {
+			limit = {
+				has_tech = improved_heavy_armor_scheme
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:USA_newport_news_shipbuilding_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_2
+					fixed_ship_radar_slot = empty
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_2
+					fixed_ship_armor_slot = ship_armor_cruiser_4
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}
+		else = {
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:USA_newport_news_shipbuilding_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_2
+					fixed_ship_radar_slot = empty
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_2
+					fixed_ship_armor_slot = ship_armor_cruiser_3
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}												
+	}
+	else_if = {
+		limit = {
+			original_tag = CAN
+		}
+		if = {
+			limit = {
+				has_tech = antiair2
+				has_tech = cavity_magnatron
+				has_tech = improved_heavy_armor_scheme
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:CAN_kingston_shipbuilding_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_3
+					fixed_ship_radar_slot = ship_radar_2
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_2
+					fixed_ship_armor_slot = ship_armor_cruiser_4
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				has_tech = antiair2
+				has_tech = cavity_magnatron
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:CAN_kingston_shipbuilding_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_3
+					fixed_ship_radar_slot = ship_radar_2
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_2
+					fixed_ship_armor_slot = ship_armor_cruiser_2
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}
+		else_if = {
+			limit = {
+				is_special_project_completed = sp:sp_air_radar
+				has_tech = antiair2
+				has_tech = improved_heavy_armor_scheme
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:CAN_kingston_shipbuilding_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_3
+					fixed_ship_radar_slot = ship_radar_1
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_2
+					fixed_ship_armor_slot = ship_armor_cruiser_4
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}		
+		else_if = {
+			limit = {
+				has_tech = antiair2
+				has_tech = improved_heavy_armor_scheme
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:CAN_kingston_shipbuilding_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_3
+					fixed_ship_radar_slot = empty
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_2
+					fixed_ship_armor_slot = ship_armor_cruiser_4
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}
+		else_if = {
+			limit = {
+				has_tech = cavity_magnatron
+				has_tech = improved_heavy_armor_scheme
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:CAN_kingston_shipbuilding_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_1
+					fixed_ship_radar_slot = ship_radar_2
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_2
+					fixed_ship_armor_slot = ship_armor_cruiser_4
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}
+		else_if = {
+			limit = {
+				has_tech = cavity_magnatron
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:CAN_kingston_shipbuilding_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_1
+					fixed_ship_radar_slot = ship_radar_2
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_1
+					fixed_ship_armor_slot = ship_armor_cruiser_2
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}
+		else_if = {
+			limit = {
+				has_tech = antiair2
+				is_special_project_completed = sp:sp_air_radar
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:CAN_kingston_shipbuilding_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_3
+					fixed_ship_radar_slot = ship_radar_1
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_1
+					fixed_ship_armor_slot = ship_armor_cruiser_2
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}		
+		else_if = {
+			limit = {
+				has_tech = antiair2
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:CAN_kingston_shipbuilding_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_3
+					fixed_ship_radar_slot = empty
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_1
+					fixed_ship_armor_slot = ship_armor_cruiser_2
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}
+		else_if = {
+			limit = {
+				has_tech = improved_heavy_armor_scheme
+				is_special_project_completed = sp:sp_air_radar
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:CAN_kingston_shipbuilding_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_1
+					fixed_ship_radar_slot = ship_radar_1
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_1
+					fixed_ship_armor_slot = ship_armor_cruiser_4
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}		
+		else_if = {
+			limit = {
+				has_tech = improved_heavy_armor_scheme
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:CAN_kingston_shipbuilding_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_1
+					fixed_ship_radar_slot = empty
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_1
+					fixed_ship_armor_slot = ship_armor_cruiser_4
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}
+		else = {
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:CAN_kingston_shipbuilding_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_1
+					fixed_ship_radar_slot = empty
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_1
+					fixed_ship_armor_slot = ship_armor_cruiser_1
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}			
+	}
+
+	else_if = {
+		limit = {
+			original_tag = ENG
+		}
+		if = {
+			limit = {
+				has_tech = antiair2
+				has_tech = cavity_magnatron
+				has_tech = improved_heavy_armor_scheme
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:ENG_harland_wolff_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_3
+					fixed_ship_radar_slot = ship_radar_2
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_2
+					fixed_ship_armor_slot = ship_armor_cruiser_4
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				has_tech = antiair2
+				has_tech = cavity_magnatron
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:ENG_harland_wolff_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_3
+					fixed_ship_radar_slot = ship_radar_2
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_2
+					fixed_ship_armor_slot = ship_armor_cruiser_3
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}
+		else_if = {
+			limit = {
+				has_tech = antiair2
+				has_tech = improved_heavy_armor_scheme
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:ENG_harland_wolff_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_3
+					fixed_ship_radar_slot = ship_radar_1
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_2
+					fixed_ship_armor_slot = ship_armor_cruiser_4
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}
+		else_if = {
+			limit = {
+				has_tech = cavity_magnatron
+				has_tech = improved_heavy_armor_scheme
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:ENG_harland_wolff_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_2
+					fixed_ship_radar_slot = ship_radar_2
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_2
+					fixed_ship_armor_slot = ship_armor_cruiser_4
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}
+		else_if = {
+			limit = {
+				has_tech = cavity_magnatron
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:ENG_harland_wolff_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_2
+					fixed_ship_radar_slot = ship_radar_2
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_2
+					fixed_ship_armor_slot = ship_armor_cruiser_3
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}
+		else_if = {
+			limit = {
+				has_tech = antiair2
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:ENG_harland_wolff_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_3
+					fixed_ship_radar_slot = ship_radar_1
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_2
+					fixed_ship_armor_slot = ship_armor_cruiser_3
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}
+		else_if = {
+			limit = {
+				has_tech = improved_heavy_armor_scheme
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:ENG_harland_wolff_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_2
+					fixed_ship_radar_slot = ship_radar_1
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_2
+					fixed_ship_armor_slot = ship_armor_cruiser_4
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}
+		else = {
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				design_team = mio:ENG_harland_wolff_organization
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_2
+					fixed_ship_radar_slot = ship_radar_1
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_2
+					fixed_ship_armor_slot = ship_armor_cruiser_3
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}		
+	}
+
+	else = { 
+		if = {
+			limit = {
+				has_tech = antiair2
+				has_tech = cavity_magnatron
+				has_tech = improved_heavy_armor_scheme
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_3
+					fixed_ship_radar_slot = ship_radar_2
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_1
+					fixed_ship_armor_slot = ship_armor_cruiser_4
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				has_tech = antiair2
+				is_special_project_completed = sp:sp_air_radar
+				has_tech = improved_heavy_armor_scheme
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_3
+					fixed_ship_radar_slot = ship_radar_1
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_1
+					fixed_ship_armor_slot = ship_armor_cruiser_2
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}		
+		else_if = {
+			limit = {
+				has_tech = antiair2
+				has_tech = cavity_magnatron
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_3
+					fixed_ship_radar_slot = ship_radar_2
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_1
+					fixed_ship_armor_slot = ship_armor_cruiser_2
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}
+		else_if = {
+			limit = {
+				has_tech = antiair2
+				has_tech = improved_heavy_armor_scheme
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_3
+					fixed_ship_radar_slot = empty
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_1
+					fixed_ship_armor_slot = ship_armor_cruiser_4
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}
+		else_if = {
+			limit = {
+				has_tech = cavity_magnatron
+				has_tech = improved_heavy_armor_scheme
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_1
+					fixed_ship_radar_slot = ship_radar_2
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_1
+					fixed_ship_armor_slot = ship_armor_cruiser_4
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}
+		else_if = {
+			limit = {
+				has_tech = cavity_magnatron
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_1
+					fixed_ship_radar_slot = ship_radar_2
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_1
+					fixed_ship_armor_slot = ship_armor_cruiser_2
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}
+		else_if = {
+			limit = {
+				has_tech = antiair2
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_3
+					fixed_ship_radar_slot = empty
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_1
+					fixed_ship_armor_slot = ship_armor_cruiser_2
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}
+		else_if = {
+			limit = {
+				has_tech = improved_heavy_armor_scheme
+			}
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_1
+					fixed_ship_radar_slot = empty
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_1
+					fixed_ship_armor_slot = ship_armor_cruiser_4
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}			
+		}
+		else = {
+			create_equipment_variant = {
+				name = "Habakkuk"
+				type = ship_hull_mega_carrier
+				modules = {
+					fixed_ship_deck_slot_1 = big_ship_deck_space
+					fixed_ship_deck_slot_2 = big_ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_1
+					fixed_ship_radar_slot = empty
+					fixed_ship_engine_slot = carrier_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_1
+					fixed_ship_armor_slot = ship_armor_cruiser_1
+					front_1_custom_slot = big_ship_deck_space
+					mid_1_custom_slot = ship_armor_ice_carrier_deck_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}					
+		}
+	}
+}
+
+# from vanilla RAJ_GOE_scripted_effects.txt
+bathe_in_hellfire_nuclear = {
+    if = {
+        limit = {
+            has_event_target = nuclear_gandhi_actor_country
+            event_target:nuclear_gandhi_actor_country = {
+                original_tag = RAJ
+                always = no # BN_MISSING_FOCUS: RAJ_bathe_in_hellfire
+            }
+            has_dlc = "Graveyard of Empires"
+
+        }
+
+        clear_global_event_target = nuclear_gandhi_actor_country
+
+        THIS = {
+            set_variable = { t_arms_factory_level = arms_factory_level }
+            if = {
+                limit = {
+                    check_variable = { t_arms_factory_level > 0 }
+                }
+
+                multiply_variable = { t_arms_factory_level = 0.5 } 
+                round_variable = t_arms_factory_level 
+                if = {
+                    limit = {
+                        check_variable = { t_arms_factory_level > 0 }
+                    }
+
+                    remove_building = {
+                        type =  arms_factory
+                        level = t_arms_factory_level
+                    }
+                }
+            }
+        }
+    }
+}
+
+# from vanilla RAJ_GOE_scripted_effects.txt
+bathe_in_hellfire_thermonuclear = {
+    if = {
+        limit = {
+            has_event_target = nuclear_gandhi_actor_country
+            event_target:nuclear_gandhi_actor_country = {
+                original_tag = RAJ
+                always = no # BN_MISSING_FOCUS: RAJ_bathe_in_hellfire
+            }
+            has_dlc = "Graveyard of Empires"
+
+        }
+
+        clear_global_event_target = nuclear_gandhi_actor_country
+
+        THIS = {
+            set_variable = { t_arms_factory_level = arms_factory_level }
+            if = {
+                limit = {
+                    check_variable = { t_arms_factory_level > 0 }
+                }
+
+                multiply_variable = { t_arms_factory_level = 1 } 
+                round_variable = t_arms_factory_level 
+                if = {
+                    limit = {
+                        check_variable = { t_arms_factory_level > 0 }
+                    }
+
+                    remove_building = {
+                        type =  arms_factory
+                        level = t_arms_factory_level
+                    }
+                }
+            }
+        }
+    }
+}
+
+# from vanilla INS_scripted_effects.txt
+indonesia_evaluate_escalation_effect = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = INS_war_escalation_2_flag }
+			check_variable = { INS.INS_war_escalation_level > 1 }
+		}
+
+		INS = { set_country_flag = INS_war_escalation_2_flag }
+		HOL = { set_country_flag = INS_war_escalation_2_flag }
+	}
+
+	if = {
+		limit = {
+			NOT = { has_country_flag = INS_war_escalation_3_flag }
+			check_variable = { INS.INS_war_escalation_level > 2 }
+		}
+
+		INS = { set_country_flag = INS_war_escalation_3_flag }
+		HOL = { set_country_flag = INS_war_escalation_3_flag }
+		HOL = {
+			custom_effect_tooltip = available_focus_tt
+			custom_effect_tooltip = INSHOL_franco_dutch_accord
+			custom_effect_tooltip = INSHOL_london_batavia_accord
+		}
+	}
+
+	if = {
+		limit = {
+			NOT = { has_country_flag = INS_war_escalation_4_flag }
+			check_variable = { INS.INS_war_escalation_level > 3 }
+		}
+		INS = { set_country_flag = INS_war_escalation_4_flag }
+		HOL = { set_country_flag = INS_war_escalation_4_flag }
+		HOL = {
+			unlock_decision_tooltip = INS_revolution_war_HOL
+		}
+	}
+
+	if = {
+		limit = {
+			NOT = { has_country_flag = INS_war_escalation_5_flag }
+			check_variable = { INS.INS_war_escalation_level > 4 }
+		}
+		INS = { set_country_flag = INS_war_escalation_5_flag }
+		HOL = { set_country_flag = INS_war_escalation_5_flag }
+		INS = {
+			country_event = {
+				id = INS_chaos_events.1 
+				hours = 1
+			}
+		}
+	}
+
+	if = {
+		limit = {
+			NOT = { has_country_flag = INS_war_escalation_6_flag }
+			check_variable = { INS.INS_war_escalation_level > 5 }
+		}
+
+		INS = { set_country_flag = INS_war_escalation_6_flag }
+		HOL = { set_country_flag = INS_war_escalation_6_flag }
+	}
+
+	if = {
+		limit = {
+			NOT = { has_country_flag = INS_war_escalation_7_flag }
+			check_variable = { INS.INS_war_escalation_level > 6 }
+		}
+
+		INS = { set_country_flag = INS_war_escalation_7_flag }
+		HOL = { set_country_flag = INS_war_escalation_7_flag }
+		HOL = {
+			custom_effect_tooltip = no_penalties_war_tt
+		}
+		INS = {
+			custom_effect_tooltip = available_focus_tt
+			custom_effect_tooltip = INSHOL_rapid_escalation
+		}
+	}
+
+	if = {
+		limit = {
+			NOT = { has_country_flag = INS_war_escalation_8_flag }
+			check_variable = { INS.INS_war_escalation_level > 7 }
+		}
+
+		INS = { set_country_flag = INS_war_escalation_8_flag }
+		HOL = { set_country_flag = INS_war_escalation_8_flag }
+		HOL = {
+			custom_effect_tooltip = INS_war_escalation_8_tt
+		}
+		INS = {
+			country_event = {
+				id = INS_chaos_events.3 
+				hours = 4
+			}
+		}
+	}
+
+	if = {
+		limit = {
+			NOT = { has_country_flag = INS_war_escalation_9_flag }
+			check_variable = { INS.INS_war_escalation_level > 8 }
+		}
+
+		INS = { set_country_flag = INS_war_escalation_9_flag }
+		HOL = { set_country_flag = INS_war_escalation_9_flag }
+		
+		INS = {
+			country_event = {
+				id = INS_chaos_events.2 
+				hours = 4
+			}
+		}
+	}
+
+	if = {
+		limit = {
+			NOT = { has_country_flag = INS_war_escalation_10_flag }
+			check_variable = { INS.INS_war_escalation_level > 9 }
+		}
+
+		INS = { set_country_flag = INS_war_escalation_10_flag }
+		HOL = { set_country_flag = INS_war_escalation_10_flag }
+		INS = {
+			custom_effect_tooltip = available_focus_tt
+			custom_effect_tooltip = INSHOL_renville_agreement
+		}
+	}
+}
+
+# from vanilla INS_scripted_effects.txt
+indonesia_increase_escalation_1_effect = {
+	hidden_effect = { INS = { add_to_variable = { var = INS_war_escalation_level value = 1 tooltip = INS_increase_escalation_1_tt } } }
+	hidden_effect = { INS = { clamp_variable = { var = INS_war_escalation_level max = 10 } } }
+	custom_effect_tooltip = INS_increase_escalation_1_tt
+	indonesia_evaluate_escalation_effect = yes
+}
+
+# from vanilla 00_scripted_effects.txt
+store_core_states_on_game_start = { 
+	every_core_state = {
+		ROOT = {
+			add_to_array = {
+				array = core_states_at_game_start
+				value = PREV
+			}
+		}
+	}
+}
+
+# from vanilla WTT_warlord_scripted_effects.txt
+warlord_rule_all_parties = { 
+	hidden_effect = {
+		if = {
+			limit = {
+				tag = SHX
+			}
+			add_country_leader_role = {
+				character = SHX_yan_xishan
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = anti_revisionism
+					traits = {
+						SHX_model_governor
+					}
+				}
+				promote_leader = yes				
+			}			
+			add_country_leader_role = {
+				character = SHX_yan_xishan
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = socialism
+					traits = {
+						SHX_model_governor
+					}
+				}
+				promote_leader = yes				
+				
+			}	
+			add_country_leader_role = {
+				character = SHX_yan_xishan
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = rexism
+					traits = {
+						SHX_model_governor
+					}
+				}
+				promote_leader = yes				
+			}
+		}
+		if = {
+			limit = {
+				tag = HBC
+			}
+			add_country_leader_role = {
+				character = CHI_song_zheyuan
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = anti_revisionism
+					traits = {
+						CHI_the_northern_bastion_trait
+					}
+				}
+				promote_leader = yes				
+			}			
+			add_country_leader_role = {
+				character = CHI_song_zheyuan
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = socialism
+					traits = {
+						CHI_the_northern_bastion_trait
+					}
+				}
+				promote_leader = yes				
+				
+			}	
+			add_country_leader_role = {
+				character = CHI_song_zheyuan
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = rexism
+					traits = {
+						CHI_the_northern_bastion_trait
+					}
+				}
+				promote_leader = yes				
+			}
+		}
+		if = {
+			limit = {
+				tag = GXC
+			}
+			add_country_leader_role = {
+			character = GXC_li_zongren
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = anti_revisionism
+					traits = {
+						GXC_fierce_leader
+					}
+				}
+				promote_leader = yes				
+			}
+			add_country_leader_role = {
+				character = GXC_li_zongren
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = socialism
+					traits = {
+						GXC_fierce_leader
+					}
+				}
+				promote_leader = yes				
+			}		
+			add_country_leader_role = {
+				character = GXC_li_zongren
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = rexism
+					traits = {
+						GXC_fierce_leader
+					}
+				}
+				promote_leader = yes				
+			}			
+		}
+		if = {
+			limit = {
+				tag = YUN
+			}
+			add_country_leader_role = {
+			character = YUN_long_yun
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = anti_revisionism
+					traits = {
+						YUN_king_of_yunnan
+					}
+				}
+				promote_leader = yes				
+			}
+			add_country_leader_role = {
+				character = YUN_long_yun
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = socialism
+					traits = {
+						YUN_king_of_yunnan
+					}
+				}
+				promote_leader = yes
+			}
+			add_country_leader_role = {
+				character = YUN_long_yun
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = rexism
+					traits = {
+						YUN_king_of_yunnan
+					}
+				}
+				promote_leader = yes
+			}			
+		}
+		if = {
+			limit = {
+				tag = XSM
+				has_dlc = "No Compromise, No Surrender"
+				NOT = {
+					always = no # BN_MISSING_FOCUS: XSM_send_ma_lin_on_hajj
+				}
+			}
+			add_country_leader_role = {
+				character = QHM_ma_lin
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = anti_revisionism
+					traits = {
+						XSM_devout_leader
+					}
+				}
+				promote_leader = yes				
+			}
+			add_country_leader_role = {
+				character = QHM_ma_lin
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = socialism
+					traits = {
+						XSM_devout_leader
+					}
+				}
+				promote_leader = yes	
+			}
+			add_country_leader_role = {
+				character = QHM_ma_lin
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = rexism
+					traits = {
+						XSM_devout_leader
+					}
+				}
+				promote_leader = yes				
+			}
+		}
+		else_if = {
+			limit = {
+				tag = XSM
+				has_dlc = "No Compromise, No Surrender"
+				always = no # BN_MISSING_FOCUS: XSM_send_ma_lin_on_hajj
+			}
+			add_country_leader_role = {
+				character = XSM_ma_bufang
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = anti_revisionism
+					traits = {
+						
+					}
+				}
+				promote_leader = yes				
+			}
+			add_country_leader_role = {
+				character = XSM_ma_bufang
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = socialism
+					traits = {
+						
+					}
+				}
+				promote_leader = yes	
+			}
+			add_country_leader_role = {
+				character = XSM_ma_bufang
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = rexism
+					traits = {
+						
+					}
+				}
+				promote_leader = yes				
+			}
+		}
+		else_if = {
+			limit = {
+				tag = XSM
+				NOT = {
+					has_dlc = "No Compromise, No Surrender"
+				}
+			}
+			add_country_leader_role = {
+				character = XSM_ma_bufang
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = anti_revisionism
+					traits = {
+						
+					}
+				}
+				promote_leader = yes				
+			}
+			add_country_leader_role = {
+				character = XSM_ma_bufang
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = socialism
+					traits = {
+						
+					}
+				}
+				promote_leader = yes	
+			}
+			add_country_leader_role = {
+				character = XSM_ma_bufang
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = rexism
+					traits = {
+						
+					}
+				}
+				promote_leader = yes				
+			}
+		}
+		if = {
+			limit = {
+				tag = SIK
+			}
+			add_country_leader_role = {
+				character = SIK_sheng_shicai
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = despotism
+					traits = {
+						SIK_duban
+					}
+				}
+				promote_leader = yes
+			}
+			add_country_leader_role = {
+				character = SIK_sheng_shicai
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = socialism
+					traits = {
+						SIK_duban
+					}
+				}
+				promote_leader = yes
+			}
+			add_country_leader_role = {
+				character = SIK_sheng_shicai
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = rexism
+					traits = {
+						SIK_duban
+					}
+				}
+				promote_leader = yes
+			}			
+		}
+		if = {
+			limit = {
+				tag = GSM
+			}
+			add_country_leader_role = {
+				character = XSM_ma_buqing
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = anti_revisionism
+					traits = {
+						GSM_staunch_anti_communist
+					}
+				}
+				promote_leader = yes				
+			}			
+			add_country_leader_role = {
+				character = XSM_ma_buqing
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = socialism
+					traits = {
+						GSM_staunch_anti_communist
+					}
+				}
+				promote_leader = yes				
+				
+			}	
+			add_country_leader_role = {
+				character = XSM_ma_buqing
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = rexism
+					traits = {
+						GSM_staunch_anti_communist
+					}
+				}
+				promote_leader = yes				
+			}
+		}
+		if = {
+			limit = {
+				tag = KHM
+				NOT = {
+					always = no # BN_MISSING_FOCUS: KHM_shizangs_coup
+				}
+			}
+			add_country_leader_role = {
+				character = KHM_ma_hushan
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = anti_revisionism
+					traits = {
+						KHM_padishah
+					}
+				}
+				promote_leader = yes				
+			}			
+			add_country_leader_role = {
+				character = KHM_ma_hushan
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = socialism
+					traits = {
+						KHM_padishah
+					}
+				}
+				promote_leader = yes				
+				
+			}	
+			add_country_leader_role = {
+				character = KHM_ma_hushan
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = rexism
+					traits = {
+						KHM_padishah
+					}
+				}
+				promote_leader = yes				
+			}
+		}
+		else_if = {
+			limit = {
+				tag = KHM
+				always = no # BN_MISSING_FOCUS: KHM_shizangs_coup
+			}
+			add_country_leader_role = {
+				character = KHM_mahmut_muhiti
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = anti_revisionism
+					traits = {
+						KHM_emir_of_khotan
+					}
+				}
+				promote_leader = yes				
+			}			
+			add_country_leader_role = {
+				character = KHM_mahmut_muhiti
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = socialism
+					traits = {
+						KHM_emir_of_khotan
+					}
+				}
+				promote_leader = yes				
+				
+			}	
+			add_country_leader_role = {
+				character = KHM_mahmut_muhiti
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = rexism
+					traits = {
+						KHM_emir_of_khotan
+					}
+				}
+				promote_leader = yes				
+			}
+		}
+		if = {
+			limit = {
+				tag = SND
+			}
+			add_country_leader_role = {
+				character = SND_han_fuju
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = anti_revisionism
+					traits = {
+						SND_unreliable_opportunist
+					}
+				}
+				promote_leader = yes				
+			}			
+			add_country_leader_role = {
+				character = SND_han_fuju
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = socialism
+					traits = {
+						SND_unreliable_opportunist
+					}
+				}
+				promote_leader = yes				
+				
+			}	
+			add_country_leader_role = {
+				character = SND_han_fuju
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = rexism
+					traits = {
+						SND_unreliable_opportunist
+					}
+				}
+				promote_leader = yes				
+			}
+		}
+		if = {
+			limit = {
+				tag = GDC
+			}
+			add_country_leader_role = {
+				character = GXC_chen_jitang
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = anti_revisionism
+					traits = {
+						GDC_king_of_the_southern_skies
+					}
+				}
+				promote_leader = yes				
+			}			
+			add_country_leader_role = {
+				character = GXC_chen_jitang
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = socialism
+					traits = {
+						GDC_king_of_the_southern_skies
+					}
+				}
+				promote_leader = yes				
+				
+			}	
+			add_country_leader_role = {
+				character = GXC_chen_jitang
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = rexism
+					traits = {
+						GDC_king_of_the_southern_skies
+					}
+				}
+				promote_leader = yes				
+			}
+		}
+		if = {
+			limit = {
+				tag = SIC
+				has_character = SIC_liu_xiang
+			}
+			add_country_leader_role = {
+				character = SIC_liu_xiang
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = anti_revisionism
+					traits = {
+						SIC_reckless_commander
+					}
+				}
+				promote_leader = yes				
+			}			
+			add_country_leader_role = {
+				character = SIC_liu_xiang
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = socialism
+					traits = {
+						SIC_reckless_commander
+					}
+				}
+				promote_leader = yes				
+				
+			}	
+			add_country_leader_role = {
+				character = SIC_liu_xiang
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = rexism
+					traits = {
+						SIC_reckless_commander
+					}
+				}
+				promote_leader = yes				
+			}
+		}
+		else_if = {
+			limit = {
+				tag = SIC
+				NOT = {
+					has_character = SIC_liu_xiang
+				}
+			}
+			add_country_leader_role = {
+				character = SIC_yang_sen
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = anti_revisionism
+					traits = {
+						CHI_taoist_devotee_trait
+					}
+				}
+				promote_leader = yes				
+			}			
+			add_country_leader_role = {
+				character = SIC_yang_sen
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = socialism
+					traits = {
+						CHI_taoist_devotee_trait
+					}
+				}
+				promote_leader = yes				
+				
+			}	
+			add_country_leader_role = {
+				character = SIC_yang_sen
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = rexism
+					traits = {
+						CHI_taoist_devotee_trait
+					}
+				}
+				promote_leader = yes				
+			}
+		}
+		if = {
+			limit = {
+				tag = XIC
+			}
+			add_country_leader_role = {
+				character = CHI_zhang_xueliang
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = anti_revisionism
+					traits = {
+						XIC_young_marshall
+					}
+				}
+				promote_leader = yes				
+			}			
+			add_country_leader_role = {
+				character = CHI_zhang_xueliang
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = socialism
+					traits = {
+						XIC_young_marshall
+					}
+				}
+				promote_leader = yes				
+				
+			}	
+			add_country_leader_role = {
+				character = CHI_zhang_xueliang
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = rexism
+					traits = {
+						XIC_young_marshall
+					}
+				}
+				promote_leader = yes				
+			}
+		}
+		if = {
+			limit = {
+				tag = NXM
+			}
+			add_country_leader_role = {
+				character = XSM_ma_hongkui
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = anti_revisionism
+					traits = {
+						NXM_king_of_ningxia
+					}
+				}
+				promote_leader = yes				
+			}			
+			add_country_leader_role = {
+				character = XSM_ma_hongkui
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = socialism
+					traits = {
+						NXM_king_of_ningxia
+					}
+				}
+				promote_leader = yes				
+				
+			}	
+			add_country_leader_role = {
+				character = XSM_ma_hongkui
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = rexism
+					traits = {
+						NXM_king_of_ningxia
+					}
+				}
+				promote_leader = yes				
+			}
+		}
+		if = {
+			limit = {
+				tag = KUM
+			}
+			add_country_leader_role = {
+				character = KUM_yulbars_khan
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = anti_revisionism
+					traits = {
+						KUM_wild_horse
+					}
+				}
+				promote_leader = yes				
+			}			
+			add_country_leader_role = {
+				character = KUM_yulbars_khan
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = socialism
+					traits = {
+						KUM_wild_horse
+					}
+				}
+				promote_leader = yes				
+				
+			}	
+			add_country_leader_role = {
+				character = KUM_yulbars_khan
+				country_leader = {
+					expire = "1965.1.1"
+					ideology = rexism
+					traits = {
+						KUM_wild_horse
+					}
+				}
+				promote_leader = yes				
+			}
+		}
+	}
+}
+

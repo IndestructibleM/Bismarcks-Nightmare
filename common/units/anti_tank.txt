@@ -1,6 +1,7 @@
 sub_units = {
 
 	anti_tank = {
+		regimental = no # BN: added from vanilla 1.19
 		abbreviation = "AT"
 		sprite = anti_tank
 		map_icon_category = infantry

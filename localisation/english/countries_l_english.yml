@@ -3123,6 +3123,9 @@
     SHL_liberalism:0 "Free State of Schleswig-Holstein"
     SHL_liberalism_DEF:0 "the Free State of Schleswig-Holstein"
     SHL_liberalism_ADJ:0 "Schleswig-Holsteiner"
+    SHL_conservative:0 "Free State of Schleswig-Holstein"
+    SHL_conservative_DEF:0 "the Free State of Schleswig-Holstein"
+    SHL_conservative_ADJ:0 "Schleswig-Holsteiner"
 
    #FASCISM
 

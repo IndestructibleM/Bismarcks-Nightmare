@@ -88,7 +88,7 @@ characters={
 			}		
 		}
 		country_leader={
-			ideology=socialism
+			ideology=democratic_socialism
 			traits={  }
 		}
 	}

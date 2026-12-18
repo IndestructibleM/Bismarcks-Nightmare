@@ -8,7 +8,7 @@ characters = {
 			}
 		}
 		country_leader = {
-			ideology=despotism
+			ideology=oligarchism
 			traits = { conservative_nationalist_lar }
 			expire = "1965.1.1.1"
 			id = -1
@@ -121,7 +121,7 @@ characters = {
 					has_dlc = "La Resistance"
 				}
 				available = {
-					has_completed_focus = POR_allow_free_elections
+					always = no # BN_MISSING_FOCUS: POR_allow_free_elections
 				}
 				name = "POR_jose_manuel_sarmento_de_beires"
 				
@@ -174,7 +174,7 @@ characters = {
 				has_dlc = "La Resistance"
 			}
 			available = {
-				has_completed_focus = POR_estado_novo
+				always = no # BN_MISSING_FOCUS: POR_estado_novo
 			}
 			traits = {
 				army_chief_reform_2
@@ -280,8 +280,8 @@ characters = {
 				available = {
 					NOT = {
 						or = {
-							has_completed_focus = POR_popular_front
-							has_completed_focus = POR_strengthen_the_regime
+							always = no # BN_MISSING_FOCUS: POR_popular_front
+							always = no # BN_MISSING_FOCUS: POR_strengthen_the_regime
 						}
 					}
 				}
@@ -392,7 +392,7 @@ characters = {
 					has_dlc = "La Resistance"
 				}
 				available = {
-					has_completed_focus = POR_colonial_army 
+					always = no # BN_MISSING_FOCUS: POR_colonial_army
 				}
 				name = POR_francisco_craveiro_lopes 
 				traits = {
@@ -465,7 +465,7 @@ characters = {
 				}
 			}
 			country_leader = {
-				ideology=liberalism
+				ideology=conservatism
 				traits = { democratic_reformer }
 				expire = "1965.1.1.1"
 				id = -1
@@ -500,7 +500,7 @@ characters = {
 				}
 			}
 			country_leader = {
-				ideology=liberalism
+				ideology=conservatism
 				expire = "1965.1.1.1"
 				id = -1
 			}
@@ -822,7 +822,7 @@ characters = {
 					has_dlc = "La Resistance"
 				}
 				available = {
-					has_completed_focus = POR_allow_free_elections 
+					always = no # BN_MISSING_FOCUS: POR_allow_free_elections
 				}
 				name = POR_jaime_cortesao 
 				traits = {
@@ -849,7 +849,7 @@ characters = {
 			}
 			available = {
 				NOT = {
-					has_completed_focus = POR_estado_novo 
+					always = no # BN_MISSING_FOCUS: POR_estado_novo
 				}
 				if = {
 					limit = {
@@ -908,7 +908,7 @@ characters = {
 				has_dlc = "La Resistance"
 			}
 			available = {
-					has_completed_focus = POR_allow_free_elections 
+					always = no # BN_MISSING_FOCUS: POR_allow_free_elections
 				
 			}
 			traits = {
@@ -935,7 +935,7 @@ characters = {
 				has_dlc = "La Resistance"
 			}
 			available = {
-				has_completed_focus = POR_reorganization_of_the_communist_party 
+				always = no # BN_MISSING_FOCUS: POR_reorganization_of_the_communist_party
 			}
 			traits = {
 				financial_expert 
@@ -961,7 +961,7 @@ characters = {
 				has_dlc = "La Resistance"
 			}
 			available = {
-				has_completed_focus = POR_national_syndicalism 
+				always = no # BN_MISSING_FOCUS: POR_national_syndicalism
 			}
 			traits = {
 				national_integralist 
@@ -994,7 +994,7 @@ characters = {
 				has_dlc = "La Resistance"
 			}
 			available = {
-				has_completed_focus = POR_popular_front 
+				always = no # BN_MISSING_FOCUS: POR_popular_front
 			}
 			traits = {
 				liberal_journalist 
@@ -1015,8 +1015,8 @@ characters = {
 			}
 			available = {
 				OR = {
-					has_completed_focus = POR_appease_monarchists 
-					has_completed_focus = POR_a_royal_wedding 
+					always = no # BN_MISSING_FOCUS: POR_appease_monarchists
+					always = no # BN_MISSING_FOCUS: POR_a_royal_wedding
 				}
 			}
 			traits = {
@@ -1128,7 +1128,7 @@ characters = {
 				has_dlc = "La Resistance"
 			}
 			available = {
-				has_completed_focus = POR_concordat_with_the_holy_see 
+				always = no # BN_MISSING_FOCUS: POR_concordat_with_the_holy_see
 			}
 			traits = {
 				appeaser 
@@ -1155,7 +1155,7 @@ characters = {
 			}
 			available = {
 				NOT = {
-					has_completed_focus = POR_popular_front 
+					always = no # BN_MISSING_FOCUS: POR_popular_front
 				}
 			}
 			traits = {
@@ -1183,8 +1183,8 @@ characters = {
 			}
 			available = {
 				OR = {
-					has_completed_focus = POR_appease_monarchists 
-					has_completed_focus = POR_a_royal_wedding 
+					always = no # BN_MISSING_FOCUS: POR_appease_monarchists
+					always = no # BN_MISSING_FOCUS: POR_a_royal_wedding
 				}
 			}
 			traits = {
@@ -1273,7 +1273,7 @@ characters = {
 					has_dlc = "La Resistance"
 				}
 				available = {
-					has_completed_focus = POR_national_syndicalism 
+					always = no # BN_MISSING_FOCUS: POR_national_syndicalism
 				}
 				traits = {
 					fascist_demagogue 
@@ -1306,7 +1306,7 @@ characters = {
 			}
 			available = {
 				NOT = {
-					has_completed_focus = POR_popular_front 
+					always = no # BN_MISSING_FOCUS: POR_popular_front
 				}
 			}
 			traits = {

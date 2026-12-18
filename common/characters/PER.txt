@@ -7,7 +7,7 @@ characters={
 			}
 		}
 		country_leader={
-			ideology=despotism
+			ideology=oligarchism
 			expire="1965.1.1.1"
 			id=-1
 		}
@@ -51,7 +51,7 @@ characters={
 			}
 		}
 		country_leader={
-			ideology=socialism
+			ideology=democratic_socialism
 			traits={ financial_expert }
 			expire="1953.1.1.12"
 			id=-1

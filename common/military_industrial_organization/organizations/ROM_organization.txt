@@ -18,7 +18,7 @@ ROM_leonidas_works_organization = {
 		has_dlc = "Death or Dishonor"
 	}
 	available = {
-		FROM = { has_completed_focus = ROM_mobile_tank_destroyers }
+		FROM = { always = no } # BN_MISSING_FOCUS: ROM_mobile_tank_destroyers
 	}
 	initial_trait = {
 		name = ROM_mio_trait_mobile_tank_destroyers
@@ -61,7 +61,7 @@ ROM_galati_shipyard_organization = {
 		has_dlc = "Death or Dishonor"
 	}
 	available = {
-		FROM = { has_completed_focus = ROM_coastal_defense_navy }
+		FROM = { always = no } # BN_MISSING_FOCUS: ROM_coastal_defense_navy
 	}
 	initial_trait = {
 		name = ROM_mio_trait_coastal_defense_production
@@ -84,7 +84,7 @@ ROM_Braila_organization = {
 		has_dlc = "Death or Dishonor"
 	}
 	available = {
-		FROM = { has_completed_focus = ROM_black_sea_dominance }
+		FROM = { always = no } # BN_MISSING_FOCUS: ROM_black_sea_dominance
 	}
 }
 
@@ -109,7 +109,7 @@ ROM_iar_organization = {
 			limit = {
 				has_dlc = "Death or Dishonor"
 			}
-			FROM = { has_completed_focus = ROM_invest_in_the_iar }
+			FROM = { always = no } # BN_MISSING_FOCUS: ROM_invest_in_the_iar
 		}
 	}
 
@@ -126,7 +126,7 @@ ROM_iar_organization = {
 		}
 
 		available = {
-			FROM = { has_completed_focus = ROM_invest_in_the_iar }
+			FROM = { always = no } # BN_MISSING_FOCUS: ROM_invest_in_the_iar
 		}
 
 		equipment_bonus = {

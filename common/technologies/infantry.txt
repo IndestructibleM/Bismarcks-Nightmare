@@ -716,7 +716,7 @@ technologies = {
 			modifier = { #Sokolov Raid prep
 				factor = 20
 				tag = GER
-				has_completed_focus = GER_anschluss
+				always = no # BN_MISSING_FOCUS: GER_anschluss
 				CZE = { 
 					is_ai = no
 				}
@@ -725,7 +725,7 @@ technologies = {
 			modifier = {
 				factor = 5
 				tag = GER
-				has_completed_focus = GER_fallschirmjager
+				always = no # BN_MISSING_FOCUS: GER_fallschirmjager
 			}
 		}
 	}

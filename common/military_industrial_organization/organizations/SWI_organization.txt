@@ -61,7 +61,7 @@ SWI_eidgenossische_FW_organization = {
 		has_dlc = "By Blood Alone"
 	}
 	available = {
-		owner = { has_completed_focus = SWI_swiss_airplane_designs }
+		owner = { always = no } # BN_MISSING_FOCUS: SWI_swiss_airplane_designs
 	}
 }
 

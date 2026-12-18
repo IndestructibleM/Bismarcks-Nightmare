@@ -1,0 +1,1501 @@
+﻿# Scripted triggers restored from vanilla HoI4 (1.19).
+# The mod uses replace_path on this folder but still calls these.
+
+# from vanilla CHI_scripted_triggers.txt
+CHI_greater_game_states = {
+	OR = {
+		region = 136 
+		region = 268 
+		region = 270 
+		region = 267 
+		region = 269 
+		region = 162 
+		region = 251 
+	}
+}
+
+# from vanilla CHI_scripted_triggers.txt
+CHI_northern_mandate_states = {
+	OR = {
+		region = 149 
+		region = 256 
+		region = 148 
+		region = 266 
+		region = 259 
+		region = 260 
+		region = 262 
+		region = 87 
+		region = 258 
+		region = 257 
+		region = 147 
+	}
+}
+
+# from vanilla CHI_scripted_triggers.txt
+CHI_southern_mandate_states = {
+	OR = {
+		region = 142 
+		region = 228 
+		region = 292 
+		region = 229 
+		region = 294 
+		region = 295 
+		region = 188 
+		region = 160 
+		region = 187 
+		region = 159 
+		region = 158 
+		region = 93 
+		region = 293 
+		region = 141 
+		region = 146 
+	}
+}
+
+# from vanilla FRA_scripted_triggers.txt
+FRA_is_indochina_state = {
+	OR = {
+		state = 286 
+		state = 670 
+		state = 671 
+		state = 741 
+		state = 1017 
+		state = 1066 
+		state = 1067 
+		state = 1068 
+		state = 1069 
+	}
+}
+
+# from vanilla GER_scripted_triggers.txt
+GER_is_RK_south_urals_state = {
+	OR = {
+		state = 401 
+		state = 251 
+		state = 652 
+		state = 582 
+		state = 651 
+		state = 249 
+		state = 256 
+		state = 833 
+		state = 399 
+	}
+}
+
+# from vanilla GER_scripted_triggers.txt
+GER_is_RK_west_yenisei_state = {
+	OR = {
+		state = 569 
+		state = 570 
+		state = 571 
+		state = 403 
+		state = 572 
+		state = 653 
+		state = 580 
+		state = 577 
+		state = 578 
+		state = 579 
+		state = 824 
+	}
+}
+
+# from vanilla HUN_scripted_triggers.txt
+HABSBURG_is_a_habsburg_viable_nation = {
+	OR = {
+		original_tag = HUN
+		AND = {
+			original_tag = AUS
+			OR = {
+				always = no # BN_MISSING_FOCUS: AUS_demand_hungarian_submission
+				always = no # BN_MISSING_FOCUS: AUS_the_danubian_federation
+				is_subject_of = HUN
+				AND = {
+					is_in_faction_with = HUN
+					HUN = { 
+						is_faction_leader = yes
+						always = no # BN_MISSING_FOCUS: wuw_HUN_a_danubian_federation
+					}	
+				}
+			}
+		}
+		original_tag = CZE
+		original_tag = SLO
+		original_tag = TRA
+		original_tag = CRO
+		original_tag = LBV
+		original_tag = SIL
+		original_tag = MNT
+		original_tag = BOS
+		original_tag = SLV
+		original_tag = HRZ
+		original_tag = ALB
+	}
+}
+
+# from vanilla postwar_scripted_triggers.txt
+IRQ_PER_should_seek_independence = {
+	OR = {
+		original_tag = IRQ
+		original_tag = PER
+	}
+	is_subject = yes
+	is_post_ww2_era = yes
+}
+
+# from vanilla JAP_scripted_triggers.txt
+JAP_army_faction_is_not_dominant = {
+	custom_trigger_tooltip = {
+		tooltip = JAP_army_faction_is_not_dominant_tt
+		NOT = {
+			has_idea = JAP_army_faction_tier_4_greater_1
+			has_idea = JAP_army_faction_tier_4_greater_2
+			has_idea = JAP_army_faction_tier_4_greater_3
+			has_idea = JAP_army_faction_tier_4
+		}
+	}
+}
+
+# from vanilla JAP_scripted_triggers.txt
+JAP_army_faction_is_not_subdued = {
+	custom_trigger_tooltip = {
+		tooltip = JAP_army_faction_is_not_subdued_tt
+		NOT = {
+			has_idea = JAP_army_faction_tier_1_equal_navy
+			has_idea = JAP_army_faction_tier_1_lesser_1
+			has_idea = JAP_army_faction_tier_1_lesser_2
+			has_idea = JAP_army_faction_tier_1_lesser_3 
+			has_idea = JAP_army_faction_tier_1
+		}
+	}
+}
+
+# from vanilla JAP_scripted_triggers.txt
+JAP_army_faction_is_tier_1 = {
+	OR = {
+		has_idea = JAP_army_faction_tier_1_equal_navy
+		has_idea = JAP_army_faction_tier_1_lesser_1
+		has_idea = JAP_army_faction_tier_1_lesser_2
+		has_idea = JAP_army_faction_tier_1_lesser_3 
+		has_idea = JAP_army_faction_tier_1
+	}
+}
+
+# from vanilla JAP_scripted_triggers.txt
+JAP_army_faction_is_tier_2 = {
+	OR = {
+		has_idea = JAP_army_faction_tier_2_equal_navy
+		has_idea = JAP_army_faction_tier_2_greater_1
+		has_idea = JAP_army_faction_tier_2_lesser_1
+		has_idea = JAP_army_faction_tier_2_lesser_2
+		has_idea = JAP_army_faction_tier_2
+	}
+}
+
+# from vanilla JAP_scripted_triggers.txt
+JAP_army_faction_is_tier_3 = {
+	OR = {
+		has_idea = JAP_army_faction_tier_3_equal_navy
+		has_idea = JAP_army_faction_tier_3_greater_1
+		has_idea = JAP_army_faction_tier_3_greater_2
+		has_idea = JAP_army_faction_tier_3_lesser_1
+		has_idea = JAP_army_faction_tier_3
+	}
+}
+
+# from vanilla JAP_scripted_triggers.txt
+JAP_army_faction_is_tier_4 = {
+	OR = {
+		has_idea = JAP_army_faction_tier_4_greater_1
+		has_idea = JAP_army_faction_tier_4_greater_2
+		has_idea = JAP_army_faction_tier_4_greater_3
+		has_idea = JAP_army_faction_tier_4
+	}
+}
+
+# from vanilla JAP_scripted_triggers.txt
+JAP_naval_faction_is_not_dominant = {
+	custom_trigger_tooltip = {
+		tooltip = JAP_naval_faction_is_not_dominant_tt
+		NOT = {
+			has_idea = JAP_naval_faction_tier_4_greater_1
+			has_idea = JAP_naval_faction_tier_4_greater_2
+			has_idea = JAP_naval_faction_tier_4_greater_3
+			has_idea = JAP_naval_faction_tier_4
+		}
+	}
+}
+
+# from vanilla JAP_scripted_triggers.txt
+JAP_naval_faction_is_not_subdued = {
+	custom_trigger_tooltip = {
+		tooltip = JAP_naval_faction_is_not_subdued_tt
+		NOT = {
+			has_idea = JAP_naval_faction_tier_1_equal_army
+			has_idea = JAP_naval_faction_tier_1_lesser_1
+			has_idea = JAP_naval_faction_tier_1_lesser_2
+			has_idea = JAP_naval_faction_tier_1_lesser_3 
+			has_idea = JAP_naval_faction_tier_1
+		}
+	}
+}
+
+# from vanilla JAP_scripted_triggers.txt
+JAP_naval_faction_is_tier_1 = {
+	OR = {
+		has_idea = JAP_naval_faction_tier_1_equal_army
+		has_idea = JAP_naval_faction_tier_1_lesser_1
+		has_idea = JAP_naval_faction_tier_1_lesser_2
+		has_idea = JAP_naval_faction_tier_1_lesser_3 
+		has_idea = JAP_naval_faction_tier_1
+	}
+}
+
+# from vanilla JAP_scripted_triggers.txt
+JAP_naval_faction_is_tier_2 = {
+	OR = {
+		has_idea = JAP_naval_faction_tier_2_equal_army
+		has_idea = JAP_naval_faction_tier_2_greater_1
+		has_idea = JAP_naval_faction_tier_2_lesser_1
+		has_idea = JAP_naval_faction_tier_2_lesser_2
+		has_idea = JAP_naval_faction_tier_2
+	}
+}
+
+# from vanilla JAP_scripted_triggers.txt
+JAP_naval_faction_is_tier_3 = {
+	OR = {
+		has_idea = JAP_naval_faction_tier_3_equal_army
+		has_idea = JAP_naval_faction_tier_3_greater_1
+		has_idea = JAP_naval_faction_tier_3_greater_2
+		has_idea = JAP_naval_faction_tier_3_lesser_1
+		has_idea = JAP_naval_faction_tier_3
+	}
+}
+
+# from vanilla JAP_scripted_triggers.txt
+JAP_naval_faction_is_tier_4 = {
+	OR = {
+		has_idea = JAP_naval_faction_tier_4_greater_1
+		has_idea = JAP_naval_faction_tier_4_greater_2
+		has_idea = JAP_naval_faction_tier_4_greater_3
+		has_idea = JAP_naval_faction_tier_4
+	}
+}
+
+# from vanilla NOR_scripted_triggers.txt
+NOR_char_cw_conservative = {
+	has_government = liberalism 
+	NOT = { always = no } # BN_MISSING_FOCUS: NOR_continue_nygaardsvold_government
+}
+
+# from vanilla NOR_scripted_triggers.txt
+NOR_char_cw_democratic = { 
+	has_government = liberalism 
+}
+
+# from vanilla NOR_scripted_triggers.txt
+NOR_char_cw_fascist = { 
+	has_government = ultranationalism
+}
+
+# from vanilla NOR_scripted_triggers.txt
+NOR_char_cw_labor_only = { 
+	has_government = liberalism
+	NOT = { always = no } # BN_MISSING_FOCUS: NOR_vote_of_no_confidence
+}
+
+# from vanilla NOR_scripted_triggers.txt
+NOR_char_cw_loyalist = { 
+	OR = {
+		has_government = despotism
+		has_government = liberalism 	
+	}
+}
+
+# from vanilla NOR_scripted_triggers.txt
+NOR_char_cw_stalinist = { 
+	has_government = communism
+	has_country_flag = NOR_going_stalinist	
+}
+
+# from vanilla NOR_scripted_triggers.txt
+NOR_char_cw_trotskyist = { 
+	has_government = communism
+	OR = {
+		has_country_flag = NOR_going_against_stalin
+		has_country_flag = NOR_trotsky_embraced
+	}
+}
+
+# from vanilla 00_scripted_triggers.txt
+NOR_trotsky_not_in_mex = {
+	NOT = { 
+		has_global_flag = AAT_trotsky_in_mexico 
+		has_global_flag = flag_trotsky_dead
+		has_global_flag = flag_trotsky_has_returned_to_ussr_from_mexico
+	} 
+}
+
+# from vanilla PHI_scripted_triggers.txt
+PHI_SEA = { 
+	original_tag = PHI
+	has_dlc = "No Compromise, No Surrender"
+}
+
+# from vanilla POL_scripted_triggers.txt
+POL_is_valid_to_boost_monarchy = {
+
+	ROOT = {
+		is_subject = no
+		has_government = despotism
+	}
+	OR = {
+		always = no # BN_MISSING_FOCUS: POL_support_monarchism_in_LIT
+		always = no # BN_MISSING_FOCUS: POL_support_monarchy_in_CZE
+		always = no # BN_MISSING_FOCUS: POL_internal_romanian_support
+		always = no # BN_MISSING_FOCUS: LIT_support_monarchism_in_POL
+	}
+	if = {
+		limit = {
+			always = no # BN_MISSING_FOCUS: POL_support_monarchism_in_LIT
+		}
+		NOT = { has_country_flag = attempted_royal_takeover_in_LIT }
+		LIT = { NOT = { always = no } } # BN_MISSING_FOCUS: LIT_a_king_for_our_people
+		FROM = {
+			original_tag = LIT
+		}
+	}
+	if = {
+		limit = {
+			always = no # BN_MISSING_FOCUS: POL_support_monarchy_in_CZE
+		}
+		NOT = { has_country_flag = attempted_royal_takeover_in_CZE }			
+		FROM = {
+			original_tag = CZE
+		}
+	}
+	if = {
+		limit = {
+			always = no # BN_MISSING_FOCUS: POL_internal_romanian_support
+		}
+		NOT = { has_country_flag = attempted_royal_takeover_in_ROM }
+		FROM = {
+			original_tag = ROM
+		}
+	}
+	if = {
+		limit = {
+			always = no # BN_MISSING_FOCUS: LIT_support_monarchism_in_POL
+		}
+		NOT = { has_country_flag = attempted_royal_takeover_in_POL }
+		POL = { NOT = { has_country_flag = achievement_POL_elected_monarch } } 
+		FROM = {
+			original_tag = POL
+		}
+	}
+	NOT = {
+		FROM = {
+			has_country_flag = POL_banned_monarchy_flag
+		}
+	}
+	NOT = {
+		FROM = {
+			is_subject_of = ROOT
+		}
+	}
+}
+
+# from vanilla SOV_scripted_triggers.txt
+SOV_advisor_is_aligned_centre = {
+	original_tag = SOV
+	NOT = { tag = SOV }
+	any_country = {
+		original_tag = SOV 
+		NOT = { always = no } # BN_MISSING_FOCUS: SOV_gain_support_from_party_members
+	}
+}
+
+# from vanilla SOV_scripted_triggers.txt
+SOV_character_can_be_purged = {
+	NOT = { has_character_flag = SOV_safe_from_purge_flag }
+	NOT = { has_character_flag = SOV_exiled_flag }
+	NOT = { has_character_flag = SOV_character_purged_flag }
+}
+
+# from vanilla SOV_scripted_triggers.txt
+SOV_is_exiles = {
+	
+		
+		SOV = { always = no } # BN_MISSING_FOCUS: SOV_beaten_but_not_defeated
+	
+}
+
+# from vanilla SOV_scripted_triggers.txt
+SOV_is_left_opposition = {
+	
+		
+		SOV = { always = no } # BN_MISSING_FOCUS: SOV_the_left_opposition
+	
+}
+
+# from vanilla SOV_scripted_triggers.txt
+SOV_is_major_not_original_sov = {
+	is_major = yes
+	hidden_trigger = {
+		NOT = { original_tag = SOV }
+	}
+}
+
+# from vanilla SOV_scripted_triggers.txt
+SOV_is_opposition = {
+	custom_trigger_tooltip = {
+		tooltip = SOV_is_opposition_tt
+		OR = {
+			SOV_is_left_opposition = yes 
+			SOV_is_right_opposition = yes 
+			SOV_is_exiles = yes 
+		}
+	}
+}
+
+# from vanilla SOV_scripted_triggers.txt
+SOV_is_opposition_state = {
+	custom_trigger_tooltip = {
+		tooltip = SOV_is_opposition_state_tt
+		OR = {
+			AND = {
+				has_state_flag = SOV_left_opposition_state
+				SOV = { SOV_is_left_opposition = yes }
+			}
+			AND = {
+				has_state_flag = SOV_right_opposition_state
+				SOV = { SOV_is_right_opposition = yes }
+			}
+			AND = {
+				has_state_flag = SOV_exiles_state
+				SOV = { SOV_is_exiles = yes }
+			}
+		}
+	}
+}
+
+# from vanilla SOV_scripted_triggers.txt
+SOV_is_right_opposition = {
+	
+		
+		SOV = { always = no } # BN_MISSING_FOCUS: SOV_the_right_opposition
+	
+}
+
+# from vanilla SOV_scripted_triggers.txt
+SOV_is_soviet_republic_tag_lax = {
+	OR = {
+		tag = BLR
+		tag = UKR
+		tag = KAZ
+		tag = GEO
+		tag = ARM
+		tag = AZR
+		tag = UZB
+		tag = TMS
+		tag = KYR
+		tag = TAJ
+		tag = TAN
+
+		tag = DON 
+		tag = KUB 
+		tag = BUK 
+		tag = ALT 
+		tag = KAL 
+		tag = KAR 
+		tag = CRI 
+		tag = TAT 
+		tag = CIN 
+		tag = DAG 
+		tag = BYA 
+		tag = CKK 
+		tag = FER 
+		tag = YAK 
+		tag = VLA 
+		tag = KKP 
+		tag = YAM 
+		tag = TAY 
+		tag = OVO 
+		tag = NEN 
+		tag = KOM 
+		tag = ABK 
+		tag = KBK 
+		tag = NOA 
+		tag = VGE 
+		tag = BSK 
+		tag = KHI 
+		tag = UDM 
+		tag = CHU 
+		tag = MEL 
+
+		tag = EST
+		tag = LAT
+		tag = LIT
+		tag = POL
+		tag = FIN
+		tag = MON
+	}
+}
+
+# from vanilla SOV_scripted_triggers.txt
+SOV_is_soviet_republic_tag_strict = {
+	OR = {
+		tag = BLR
+		tag = UKR
+		tag = KAZ
+		tag = GEO
+		tag = ARM
+		tag = AZR
+		tag = UZB
+		tag = TMS
+		tag = KYR
+		tag = TAJ
+		tag = TAN
+
+		tag = DON 
+		tag = KUB 
+		tag = BUK 
+		tag = ALT 
+		tag = KAL 
+		tag = KAR 
+		tag = CRI 
+		tag = TAT 
+		tag = CIN 
+		tag = DAG 
+		tag = BYA 
+		tag = CKK 
+		tag = FER 
+		tag = YAK 
+		tag = VLA 
+		tag = KKP 
+		tag = YAM 
+		tag = TAY 
+		tag = OVO 
+		tag = NEN 
+		tag = KOM 
+		tag = ABK 
+		tag = KBK 
+		tag = NOA 
+		tag = VGE 
+		tag = BSK 
+		tag = KHI 
+		tag = UDM 
+		tag = CHU 
+		tag = MEL 
+	}
+}
+
+# from vanilla SOV_scripted_triggers.txt
+SOV_is_threated_by_japan = {
+	NOT = { is_in_faction_with = ROOT }
+	OR = {
+		tag = JAP
+		is_in_faction_with = JAP
+		is_subject_of = JAP
+	}
+}
+
+# from vanilla SOV_scripted_triggers.txt
+SOV_is_valid_academy_of_sciences_target = {
+	OR = {
+		AND = {
+			SOV_is_soviet_republic_tag_strict = yes
+			has_government = communism
+			is_in_faction_with = ROOT
+		}
+		AND = {
+			SOV_is_soviet_republic_tag_lax = yes
+			has_government = communism
+			is_subject_of = ROOT
+		}
+	}
+}
+
+# from vanilla SOV_scripted_triggers.txt
+SOV_paranoia_is_high_level = {
+	custom_trigger_tooltip = {
+		tooltip = SOV_paranoia_is_high_level_tt
+		check_variable = { SOV_paranoia = SOV_paranoia_higher_threshold compare = greater_than_or_equals }
+	}
+}
+
+# from vanilla SOV_scripted_triggers.txt
+SOV_paranoia_is_medium_level = {
+	custom_trigger_tooltip = {
+		tooltip = SOV_paranoia_is_medium_level_tt
+		AND = {
+			check_variable = { SOV_paranoia = SOV_paranoia_lower_threshold compare = greater_than_or_equals }
+			check_variable = { SOV_paranoia = SOV_paranoia_higher_threshold compare = less_than }
+		}
+	}
+}
+
+# from vanilla SOV_scripted_triggers.txt
+SOV_soviet_civil_war_not_started = {
+	custom_trigger_tooltip = { 
+		tooltip = SOV_soviet_civil_war_not_started_tt
+		NOT = { has_global_flag = SOV_soviet_civil_war } 
+		NOT = { has_global_flag = SOV_soviet_civil_war_over } 
+		NOT = { has_country_flag = SOV_civil_war_triggered_flag } 
+	}
+}
+
+# from vanilla SOV_scripted_triggers.txt
+SOV_we_want_to_send_ultimatums = {
+	OR = {
+		always = no # BN_MISSING_FOCUS: SOV_claims_in_baltic
+		focus_progress = {
+			focus = SOV_claims_in_baltic
+			progress > 0.01
+		}
+	}
+	any_other_country = {
+		OR = {
+			original_tag = LIT
+			original_tag = LAT
+			original_tag = EST
+		}
+		NOT = { has_country_flag = SOV_ultimatum_sent_flag }
+	}
+}
+
+# from vanilla SPR_scripted_triggers.txt
+SPR_scw_in_progress = {
+	has_global_flag = spanish_civil_war
+	NOT = { has_global_flag = scw_over }
+}
+
+# from vanilla SWE_scripted_triggers.txt
+SWE_rapid_mob_manpower_law_trigger = {
+	if = {
+		limit = {
+			hidden_trigger = { 
+				original_tag = SWE
+				has_dlc = "Arms Against Tyranny"
+			}
+		}
+
+		always = no # BN_MISSING_FOCUS: SWE_rapid_mobilization
+	}
+	else = {
+		hidden_trigger = { always = no }  
+	}
+}
+
+# from vanilla SWE_scripted_triggers.txt
+SWE_the_cross_we_bear_am_i_occupied_by_fascists_or_communists = {
+	controller = {
+		OR = {
+			has_government = ultranationalism
+			has_government = communism
+			
+			AND = {
+				is_subject = yes
+				OVERLORD = {
+					OR = {
+						has_government = ultranationalism
+						has_government = communism
+					}
+				}
+			}
+		}
+	}
+}
+
+# from vanilla SWI_scripted_triggers.txt
+SWI_AI_is_dem_allied = {
+	OR = {		
+		has_game_rule = {
+			rule = SWI_AI_BEHAVIOR
+			option = SWI_ALLIED_DEMOCRATIC
+		}
+		has_country_flag = SWI_AI_RANDOM_ALLIED_DEMOCRATIC
+	}
+}
+
+# from vanilla SWI_scripted_triggers.txt
+SWI_AI_is_dem_exp = {
+	OR = {		
+		has_game_rule = {
+			rule = SWI_AI_BEHAVIOR
+			option = SWI_EXPANSIONIST_DEMOCRATIC
+		}
+		has_country_flag = SWI_AI_RANDOM_EXPANSIONIST_DEMOCRATIC
+	}
+}
+
+# from vanilla SWI_scripted_triggers.txt
+SWI_AI_is_fascist = {
+	OR = {		
+		has_game_rule = {
+			rule = SWI_AI_BEHAVIOR
+			option = SWI_FASCIST
+		}
+		has_country_flag = SWI_AI_RANDOM_FASCIST
+	}	
+}
+
+# from vanilla SWI_scripted_triggers.txt
+SWI_AI_is_imperial = {
+	OR = {		
+		has_game_rule = {
+			rule = SWI_AI_BEHAVIOR
+			option = SWI_IMPERIAL
+		}
+		has_country_flag = SWI_AI_RANDOM_IMPERIAL
+	}	
+}
+
+# from vanilla SWI_scripted_triggers.txt
+SWI_bba = { 
+	AND = {
+		tag = SWI
+		original_tag = SWI
+		has_dlc = "By Blood Alone"
+	}
+}
+
+# from vanilla SWI_scripted_triggers.txt
+SWI_can_be_councilor = {	
+	if = {
+		limit = {
+			NOT = { has_country_flag = SWI_elected_centralized_president }
+		}
+		NOT = { has_character_flag = SWI_former_confederation_president }
+		NOT = { has_character_flag = SWI_current_confederation_president }
+		NOT = { has_character_flag = SWI_ousted_councilor }
+		OR = {
+			SWI_council_not_filled = yes
+			has_character_flag = SWI_councilor
+		}
+	}
+	else = {
+		hidden_trigger = { always = yes }
+	}	
+
+}
+
+# from vanilla SWI_scripted_triggers.txt
+SWI_council_not_filled = {
+	custom_trigger_tooltip = {
+		tooltip = SWI_council_not_filled_TT
+	}
+	hidden_trigger = {
+		SWI = {
+			NOT = { has_country_flag = SWI_councilor_recently_removed }
+			OR = {
+				NOT = { has_variable = SWI_councilor_1 }
+				NOT = { has_variable = SWI_councilor_2 }
+				NOT = { has_variable = SWI_councilor_3 }
+			}
+		}
+	}
+}
+
+# from vanilla SWI_scripted_triggers.txt
+SWI_councilor_is_communist_anarchist = {
+	has_trait = SWI_anarchist	
+}
+
+# from vanilla SWI_scripted_triggers.txt
+SWI_councilor_is_democratic_conservatism = {
+	OR = {
+		has_trait = SWI_democratic_capitalist
+		has_trait = SWI_cantonal_conservative
+		has_trait = SWI_conservative_democrat
+		has_trait = SWI_militaristic_democrat
+
+	}
+}
+
+# from vanilla SWI_scripted_triggers.txt
+SWI_councilor_is_democratic_liberalism = {
+	OR = {
+		has_trait = SWI_radical_democrat
+		has_trait = SWI_pragmatic_democrat
+		has_trait = SWI_diplomat
+		has_trait = SWI_humanitarian
+	}
+}
+
+# from vanilla SWI_scripted_triggers.txt
+SWI_councilor_is_democratic_socialism = {
+	has_trait = SWI_social_democrat
+}
+
+# from vanilla SWI_scripted_triggers.txt
+SWI_councilor_visible = {
+	OR = {
+		AND = {
+			has_dlc = "La Resistance"
+			NOT = { has_character_flag = SWI_former_confederation_president }
+			NOT = { has_character_flag = SWI_ousted_councilor }
+		}
+		AND = {
+			NOT = { has_dlc = "La Resistance" }
+			NOT = { has_trait = SWI_intelligence_officer }
+			NOT = { has_character_flag = SWI_former_confederation_president }
+			NOT = { has_character_flag = SWI_ousted_councilor }		
+		}
+	}
+}
+
+# from vanilla SWI_scripted_triggers.txt
+SWI_country_has_alpine_states = {
+	any_owned_state = {
+		is_alpine_state = yes
+	}
+}
+
+# from vanilla SWI_scripted_triggers.txt
+SWI_country_opinion_is_excellent = {
+	check_variable = {
+		var = THIS.opinion@SWI
+		value = SWI_excellent_opinion
+		compare = greater_than_or_equals
+	}	
+}
+
+# from vanilla SWI_scripted_triggers.txt
+SWI_country_opinion_is_good = {
+	check_variable = {
+		var = THIS.opinion@SWI
+		value = SWI_good_opinion
+		compare = greater_than_or_equals
+	}
+}
+
+# from vanilla SWI_scripted_triggers.txt
+SWI_dem_usa_valid_to_buy_planes = {
+	USA = { 
+		exists = yes
+		has_government = liberalism
+		NOT = { has_war_with = ROOT }
+	 }
+}
+
+# from vanilla SWI_scripted_triggers.txt
+SWI_fascist_germany_exists = { 
+	any_other_country = { 
+		SWI_is_fasc_ger = yes 
+	}
+}
+
+# from vanilla SWI_scripted_triggers.txt
+SWI_has_any_spirit_of_helvetia = { 
+	OR = {
+		has_idea = SWI_spirit_of_helvetia_passive_peace
+		has_idea = SWI_spirit_of_helvetia_passive_war
+		has_idea = SWI_spirit_of_helvetia_defensive_peace
+		has_idea = SWI_spirit_of_helvetia_defensive_war
+		has_idea = SWI_spirit_of_helvetia_aggressive_peace
+		has_idea = SWI_spirit_of_helvetia_aggressive_war
+	}
+}
+
+# from vanilla SWI_scripted_triggers.txt
+SWI_has_easy_fascist_neighbor_option = {
+	OR = {
+		GER = {
+			exists = yes 
+			has_government = ultranationalism 
+		}
+		ITA = {
+			exists = yes 
+			has_government = ultranationalism 
+		}
+		FRA = {
+			exists = yes 
+			has_government = ultranationalism 
+		}
+	}
+}
+
+# from vanilla SWI_scripted_triggers.txt
+SWI_is_at_war_with_neighbor = { 
+	is_faction_leader = yes  
+	any_other_country = {
+		is_major = yes 
+		is_neighbor_of = SWI 
+		has_war_with = PREV
+		
+	}
+}
+
+# from vanilla SWI_scripted_triggers.txt
+SWI_is_cantons_guy = { 
+	OR = {
+		has_trait = SWI_radical_democrat
+		has_trait = SWI_democratic_capitalist
+		has_trait = SWI_cantonal_conservative
+		has_trait = SWI_anarchist
+		has_trait = SWI_trade_unionist
+	}
+}
+
+# from vanilla SWI_scripted_triggers.txt
+SWI_is_council_guy = { 
+	OR = {
+		has_trait = SWI_fascist_appeaser
+		has_trait = SWI_fascist
+		has_trait = SWI_fascist_propagandist
+		has_trait = SWI_fascist_recruiter
+		has_trait = SWI_corporatist
+		has_trait = SWI_social_democrat
+		has_trait = SWI_socialist_pacifist
+		has_trait = SWI_pragmatic_democrat
+		has_trait = SWI_conservative_democrat
+		has_trait = SWI_militaristic_democrat
+		has_trait = SWI_militaristic_nationalist
+		has_trait = SWI_soviet_spy
+		has_trait = SWI_nationalistic_industrialist
+	}
+}
+
+# from vanilla SWI_scripted_triggers.txt
+SWI_is_country_to_balance = {
+	custom_trigger_tooltip = {
+		tooltip = SWI_country_to_balance_TT
+	}
+	hidden_trigger = {
+		NOT = { 
+			has_war_with = SWI
+			is_in_faction_with = SWI
+		}	
+		OR = {
+			AND = {
+				is_neighbor_of = SWI
+				OR = {
+					is_in_faction = no
+					is_faction_leader = yes 
+				}
+			}
+			AND = {
+ 				SWI_is_faction_leader_of_neighbor = yes 
+				NOT = { is_neighbor_of = SWI }
+			}
+			SWI_is_at_war_with_neighbor = yes 
+		}
+		is_major = yes
+	}
+}
+
+# from vanilla SWI_scripted_triggers.txt
+SWI_is_faction_leader_of_neighbor = {
+	is_faction_leader = yes 
+	any_allied_country = {
+		is_neighbor_of = SWI 
+	}
+}
+
+# from vanilla SWI_scripted_triggers.txt
+SWI_is_fasc_ger = {
+	original_tag = GER 
+	has_government = ultranationalism
+}
+
+# from vanilla SWI_scripted_triggers.txt
+SWI_is_historical_ai = { 
+	is_ai = yes 
+	OR = {
+		AND = {
+			is_historical_focus_on = yes 
+			has_game_rule = {
+				rule = SWI_AI_BEHAVIOR
+				option = DEFAULT
+			}
+		}
+		has_country_flag = SWI_AI_RANDOM_HISTORICAL
+		has_game_rule = {
+			rule = SWI_ai_behavior
+			option = HISTORICAL
+		}
+	}	
+}
+
+# from vanilla TUR_scripted_triggers.txt
+TUR_cannot_form_kurdish_collaboration_government = {
+	custom_trigger_tooltip = {
+		tooltip = TUR_cannot_form_kurdish_collaboration_government_tt
+		AND = {
+			FROM = { original_tag = KUR }
+			original_tag = TUR
+		}
+	}
+}
+
+# from vanilla TUR_scripted_triggers.txt
+TUR_is_fundamentalist_state = {
+	custom_trigger_tooltip = {
+		tooltip = TUR_is_fundamentalist_state_tt
+		OR = {
+			AND = {
+				state = 49
+				OR = {
+					has_dynamic_modifier = { modifier = islamist_opposition }
+					has_dynamic_modifier = { modifier = islamist_sedition }
+					has_dynamic_modifier = { modifier = islamist_insurgency }
+				}
+			}
+			AND = {
+				state = 347
+				OR = {
+					has_dynamic_modifier = { modifier = islamist_opposition }
+					has_dynamic_modifier = { modifier = islamist_sedition }
+					has_dynamic_modifier = { modifier = islamist_insurgency }
+				}
+			}
+			AND = {
+				state = 343
+				OR = {
+					has_dynamic_modifier = { modifier = islamist_opposition }
+					has_dynamic_modifier = { modifier = islamist_sedition }
+					has_dynamic_modifier = { modifier = islamist_insurgency }
+				}
+			}
+			AND = {
+				state = 346
+				OR = {
+					has_dynamic_modifier = { modifier = islamist_opposition }
+					has_dynamic_modifier = { modifier = islamist_sedition }
+					has_dynamic_modifier = { modifier = islamist_insurgency }
+				}
+			}
+			AND = {
+				state = 342
+				OR = {
+					has_dynamic_modifier = { modifier = islamist_opposition }
+					has_dynamic_modifier = { modifier = islamist_sedition }
+					has_dynamic_modifier = { modifier = islamist_insurgency }
+				}
+			}
+			AND = {
+				state = 798
+				OR = {
+					has_dynamic_modifier = { modifier = islamist_opposition }
+					has_dynamic_modifier = { modifier = islamist_sedition }
+					has_dynamic_modifier = { modifier = islamist_insurgency }
+				}
+			}
+			AND = {
+				state = 356
+				OR = {
+					has_dynamic_modifier = { modifier = islamist_opposition }
+					has_dynamic_modifier = { modifier = islamist_sedition }
+					has_dynamic_modifier = { modifier = islamist_insurgency }
+				}
+			}
+			AND = {
+				state = 348
+				OR = {
+					has_dynamic_modifier = { modifier = islamist_opposition }
+					has_dynamic_modifier = { modifier = islamist_sedition }
+					has_dynamic_modifier = { modifier = islamist_insurgency }
+				}
+			}
+			AND = {
+				state = 344
+				OR = {
+					has_dynamic_modifier = { modifier = islamist_opposition }
+					has_dynamic_modifier = { modifier = islamist_sedition }
+					has_dynamic_modifier = { modifier = islamist_insurgency }
+				}
+			}
+			AND = {
+				state = 349
+				OR = {
+					has_dynamic_modifier = { modifier = islamist_opposition }
+					has_dynamic_modifier = { modifier = islamist_sedition }
+					has_dynamic_modifier = { modifier = islamist_insurgency }
+				}
+			}
+			AND = {
+				state = 355
+				OR = {
+					has_dynamic_modifier = { modifier = islamist_opposition }
+					has_dynamic_modifier = { modifier = islamist_sedition }
+					has_dynamic_modifier = { modifier = islamist_insurgency }
+				}
+			}
+			AND = {
+				state = 345
+				OR = {
+					has_dynamic_modifier = { modifier = islamist_opposition }
+					has_dynamic_modifier = { modifier = islamist_sedition }
+					has_dynamic_modifier = { modifier = islamist_insurgency }
+				}
+			}
+		}
+	}
+}
+
+# from vanilla TUR_scripted_triggers.txt
+TUR_is_kemalist_state = {
+	custom_trigger_tooltip = {
+		tooltip = TUR_is_kemalist_state_tt
+		OR = {
+			AND = {
+				state = 49
+				OR = {
+					has_dynamic_modifier = { modifier = kemalist_loyalties }
+					has_dynamic_modifier = { modifier = kemalist_schemers }
+				}
+			}
+			AND = {
+				state = 347
+				OR = {
+					has_dynamic_modifier = { modifier = kemalist_loyalties }
+					has_dynamic_modifier = { modifier = kemalist_schemers }
+				}
+			}
+			AND = {
+				state = 343
+				OR = {
+					has_dynamic_modifier = { modifier = kemalist_loyalties }
+					has_dynamic_modifier = { modifier = kemalist_schemers }
+				}
+			}
+			AND = {
+				state = 354
+				OR = {
+					has_dynamic_modifier = { modifier = kemalist_loyalties }
+					has_dynamic_modifier = { modifier = kemalist_schemers }
+				}
+			}
+			AND = {
+				state = 346
+				OR = {
+					has_dynamic_modifier = { modifier = kemalist_loyalties }
+					has_dynamic_modifier = { modifier = kemalist_schemers }
+				}
+			}
+			AND = {
+				state = 342
+				OR = {
+					has_dynamic_modifier = { modifier = kemalist_loyalties }
+					has_dynamic_modifier = { modifier = kemalist_schemers }
+				}
+			}
+			AND = {
+				state = 341
+				OR = {
+					has_dynamic_modifier = { modifier = kemalist_loyalties }
+					has_dynamic_modifier = { modifier = kemalist_schemers }
+				}
+			}
+			AND = {
+				state = 797
+				OR = {
+					has_dynamic_modifier = { modifier = kemalist_loyalties }
+					has_dynamic_modifier = { modifier = kemalist_schemers }
+				}
+			}
+			AND = {
+				state = 339
+				OR = {
+					has_dynamic_modifier = { modifier = kemalist_loyalties }
+					has_dynamic_modifier = { modifier = kemalist_schemers }
+				}
+			}
+			AND = {
+				state = 340
+				OR = {
+					has_dynamic_modifier = { modifier = kemalist_loyalties }
+					has_dynamic_modifier = { modifier = kemalist_schemers }
+				}
+			}
+		}
+	}
+}
+
+# from vanilla TUR_scripted_triggers.txt
+TUR_is_unaligned_state = {
+	custom_trigger_tooltip = {
+		tooltip = TUR_is_unaligned_state_tt
+		OR = {
+			AND = {
+				state = 49
+				has_state_flag = TUR_ideological_battleground_state
+			}
+			AND = {
+				state = 347
+				has_state_flag = TUR_ideological_battleground_state
+			}
+			AND = {
+				state = 343
+				has_state_flag = TUR_ideological_battleground_state
+			}
+			AND = {
+				state = 346
+				has_state_flag = TUR_ideological_battleground_state
+			}
+			AND = {
+				state = 342
+				has_state_flag = TUR_ideological_battleground_state
+			}
+		}
+	}
+}
+
+# from vanilla WTT_china_political_struggle_triggers.txt
+WTT_is_chinese_country = {
+	OR = {
+		original_tag = CHI
+		original_tag = PRC
+		original_tag = MAN
+		original_tag = MEN
+		WTT_is_chinese_warlord = yes 
+	}
+}
+
+# from vanilla WTT_china_political_struggle_triggers.txt
+WTT_is_chinese_warlord = {
+	OR = {
+		original_tag = GXC
+		original_tag = YUN
+		original_tag = XSM
+		original_tag = SIK
+		original_tag = SHX
+		original_tag = GDC
+		original_tag = XIC
+		original_tag = SND
+		original_tag = SIC
+		original_tag = KHM
+		original_tag = NXM
+		original_tag = GSM
+		original_tag = HBC
+	}
+}
+
+# from vanilla 00_scripted_triggers.txt
+can_unlock_second_track_of_sf_doctrine = {
+	if = {
+		limit = { check_variable = { sf_trees > 1 } }
+		custom_trigger_tooltip = {
+			tooltip = can_unlock_second_track_special_forces_doctrine_yes
+			check_variable = { sf_trees > 1 }
+		}
+	}
+	else = {
+		custom_trigger_tooltip = {
+			tooltip = can_unlock_second_track_special_forces_doctrine_no
+			always = no
+		}
+	}
+}
+
+# from vanilla 00_scripted_triggers.txt
+has_aat = {
+	has_dlc = "Arms Against Tyranny"
+}
+
+# from vanilla 00_scripted_triggers.txt
+has_hide_rule = {
+	has_game_rule = {
+		rule = obsolete_focus_branches_visibility
+		option = HIDE
+	}
+}
+
+# from vanilla 00_scripted_triggers.txt
+has_mtg = {
+	has_dlc = "Man the Guns"
+}
+
+# from vanilla CHI_scripted_triggers.txt
+is_chinese_warlord = {
+	OR = {		
+		original_tag = GXC
+		original_tag = YUN
+		original_tag = SHX
+		original_tag = XSM
+		original_tag = SIK
+		original_tag = GDC
+		original_tag = SND
+		original_tag = SIC
+		original_tag = NXM
+		original_tag = GSM
+		original_tag = XIC
+		original_tag = KHM
+		original_tag = KUM
+		original_tag = HBC
+	}
+}
+
+# from vanilla CHI_scripted_triggers.txt
+is_independent_china_or_warlord = { 
+	OR = {
+		original_tag = CHI
+		original_tag = PRC
+		original_tag = GXC
+		original_tag = YUN
+		original_tag = SHX
+		original_tag = XSM
+		original_tag = GDC
+		original_tag = SND
+		original_tag = SIC
+		original_tag = NXM
+		original_tag = GSM
+		original_tag = XIC
+		original_tag = KHM
+		original_tag = KUM
+		original_tag = RNG
+		original_tag = HBC
+	}
+	is_subject = no
+}
+
+# from vanilla CHI_scripted_triggers.txt
+is_literally_china = {
+	OR = {
+		original_tag = CHI
+		original_tag = PRC
+		original_tag = GXC
+		original_tag = YUN
+		original_tag = SHX
+		original_tag = XSM
+		original_tag = SIK
+		original_tag = GDC
+		original_tag = SND
+		original_tag = SIC
+		original_tag = NXM
+		original_tag = GSM
+		original_tag = XIC
+		original_tag = KHM
+		original_tag = KUM
+		original_tag = RNG
+		original_tag = HBC
+	}
+}
+
+# from vanilla postwar_scripted_triggers.txt
+is_post_ww2_era = {
+	OR = {
+		has_global_flag = germany_lost_the_war
+		date > 1946.1.1
+	}
+}
+
+# from vanilla RAJ_GOE_scripted_triggers.txt
+is_raj_or_raj_inheritor = {
+	OR = {
+		original_tag = RAJ
+		original_tag = BAN
+		original_tag = PAK
+	}
+}
+
+# from vanilla WTT_scripted_triggers.txt
+is_state_japan_wants = {
+	OR = {
+		state = 743 
+		state = 608 
+		state = 326 
+		state = 729 
+		state = 728 
+		state = 591 
+		state = 597 
+		state = 614 
+		state = 1038 
+	}
+}
+
+# from vanilla SWI_scripted_triggers.txt
+is_suitable_fascist_major = { 
+	is_major = yes
+	capital_scope = { is_on_continent = europe }
+	exists = yes
+	has_capitulated = no
+	has_government = ultranationalism
+	NOT = { has_war_with = ROOT }
+}
+
+# from vanilla 00_scripted_triggers.txt
+mio_original_country_available_with_opinion_subject_and_war_requirements_fulfilled = { 
+	has_opinion = {
+		target = ROOT
+		value > 49
+	}
+	OR = {
+		is_subject = no
+		is_subject_of = ROOT
+	}
+	has_capitulated = no
+	NOT = { has_war_with = ROOT }
+}
+
+# from vanilla 00_scripted_triggers.txt
+mio_original_country_exists_and_not_at_war_with_ROOT = { 
+	exists = yes
+	has_capitulated = no
+	NOT = { has_war_with = ROOT }
+}
+
+# from vanilla unit_medals_scripted_triggers.txt
+should_have_austrian_medals_trigger = {
+	original_tag = AUS
+}
+
+# from vanilla unit_medals_scripted_triggers.txt
+should_have_chilean_medals_trigger = {
+	original_tag = CHL
+}
+
+# from vanilla unit_medals_scripted_triggers.txt
+should_have_czechoslovak_medals_trigger = {
+	original_tag = CZE
+}
+
+# from vanilla unit_medals_scripted_triggers.txt
+should_have_danish_medals_trigger = {
+	original_tag = DEN
+}
+
+# from vanilla unit_medals_scripted_triggers.txt
+should_have_finnish_medals_trigger = {
+	original_tag = FIN
+}
+
+# from vanilla unit_medals_scripted_triggers.txt
+should_have_hungarian_medals_trigger = {
+	original_tag = HUN
+}
+
+# from vanilla unit_medals_scripted_triggers.txt
+should_have_norwegian_medals_trigger = {
+	original_tag = NOR
+}
+
+# from vanilla unit_medals_scripted_triggers.txt
+should_have_romanian_medals_trigger = {
+	original_tag = ROM
+}
+
+# from vanilla HUN_scripted_triggers.txt
+wuw_HUN_does_not_have_trianon = {
+	custom_trigger_tooltip = {
+	    tooltip = wuw_HUN_does_not_have_trianon_tt		
+	    NOT = {
+	    	OR = {
+	    		has_idea = HUN_treaty_of_triannon
+	    		has_idea = HUN_treaty_of_triannon_aat
+	    		has_idea = HUN_treaty_of_triannon_wuw
+	    		has_idea = HUN_treaty_of_triannon_aat_wuw
+	    		has_idea = HUN_treaty_of_triannon_2
+	    		has_idea = HUN_treaty_of_triannon_3
+	    		has_idea = HUN_treaty_of_triannon_wuw_no_army_exp_debuff
+	    		has_idea = HUN_treaty_of_triannon_aat_wuw_no_army_exp_debuff
+	    		has_idea = HUN_treaty_of_triannon_wuw_no_air_debuff
+	    		has_idea = HUN_treaty_of_triannon_aat_wuw_no_air_debuff
+	    		has_idea = HUN_treaty_of_triannon_wuw_no_air_or_army_debuff
+	    		has_idea = HUN_treaty_of_triannon_aat_wuw_no_air_or_army_debuff
+	    	}
+	    }
+	}
+}
+

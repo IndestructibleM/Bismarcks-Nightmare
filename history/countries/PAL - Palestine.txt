@@ -37,7 +37,7 @@ create_country_leader = {
 	name = "Ahmed Hilmi Pasha"
 	desc = ""
 	picture = GFX_portrait_Ahmed_Hilmi_Pasha
-	ideology = liberalism
+	ideology = conservatism
 	traits = {
 		#
 	}
@@ -57,7 +57,7 @@ create_country_leader = {
 	name = "Prince Henry"
 	desc = ""
 	picture = GFX_portrait_Prince_Henry
-	ideology = despotism
+	ideology = oligarchism
 	traits = {
 		#
 	}

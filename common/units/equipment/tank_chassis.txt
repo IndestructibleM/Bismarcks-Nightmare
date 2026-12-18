@@ -4,6 +4,9 @@ equipments = {
 	### tldr; If your gun requires a specific turret: define the turret slot first.
 
 	light_tank_chassis = {
+		scaled_by_reliability = {
+			max_strength = 0.5
+		} # BN: added from vanilla 1.19
 		year = 1922
 		is_archetype = yes
 		is_buildable = no
@@ -164,7 +167,12 @@ equipments = {
 		manpower = 2
 	}
 
-	light_tank_chassis_0 = { #also great war tank
+	light_tank_chassis_0 = {
+		module_add_stats_multiplier = {
+			soft_attack = -0.05
+			hard_attack = -0.05
+			air_attack = -0.05
+		} # BN: added from vanilla 1.19 #also great war tank
 		abbreviation = "lt0"
 		derived_variant_name = light_tank_equipment_0
 		visual_level = 0
@@ -195,6 +203,11 @@ equipments = {
 	}
 
 	light_tank_chassis_2 = {
+		module_add_stats_multiplier = {
+			soft_attack = 0.05
+			hard_attack = 0.05
+			air_attack = 0.05
+		} # BN: added from vanilla 1.19
 		abbreviation = "lt2"
 		derived_variant_name = light_tank_equipment_2
 		visual_level = 1
@@ -213,6 +226,11 @@ equipments = {
 	}
 
 	light_tank_chassis_3 = {
+		module_add_stats_multiplier = {
+			soft_attack = 0.1
+			hard_attack = 0.1
+			air_attack = 0.1
+		} # BN: added from vanilla 1.19
 		abbreviation = "lt3"
 		derived_variant_name = light_tank_equipment_3
 		visual_level = 2
@@ -231,6 +249,9 @@ equipments = {
 	}
 
 	medium_tank_chassis = {
+		scaled_by_reliability = {
+			max_strength = 0.5
+		} # BN: added from vanilla 1.19
 		year = 1922
 		is_archetype = yes
 		is_buildable = no
@@ -387,7 +408,12 @@ equipments = {
 
 		manpower = 2
 	}
-	medium_tank_chassis_0 = { #used for interwar tanks
+	medium_tank_chassis_0 = {
+		module_add_stats_multiplier = {
+			soft_attack = -0.05
+			hard_attack = -0.05
+			air_attack = -0.05
+		} # BN: added from vanilla 1.19 #used for interwar tanks
 		abbreviation = "mt0"
 		derived_variant_name = medium_tank_equipment_0
 		visual_level = 0
@@ -423,6 +449,11 @@ equipments = {
 		maximum_speed = 5
 	}
 	medium_tank_chassis_2 = {
+		module_add_stats_multiplier = {
+			soft_attack = 0.05
+			hard_attack = 0.05
+			air_attack = 0.05
+		} # BN: added from vanilla 1.19
 		abbreviation = "mt2"
 		derived_variant_name = medium_tank_equipment_2
 		visual_level = 1
@@ -440,6 +471,11 @@ equipments = {
 		}
 	}
 	medium_tank_chassis_3 = {
+		module_add_stats_multiplier = {
+			soft_attack = 0.1
+			hard_attack = 0.1
+			air_attack = 0.1
+		} # BN: added from vanilla 1.19
 		abbreviation = "mt3"
 		derived_variant_name = medium_tank_equipment_3
 		visual_level = 2
@@ -458,6 +494,9 @@ equipments = {
 	}
 
 	heavy_tank_chassis = {
+		scaled_by_reliability = {
+			max_strength = 0.5
+		} # BN: added from vanilla 1.19
 		year = 1922
 		is_archetype = yes
 		is_buildable = no
@@ -613,7 +652,12 @@ equipments = {
 		manpower = 2
 	}
 
-	heavy_tank_chassis_0 = { #interwar heavy tanks
+	heavy_tank_chassis_0 = {
+		module_add_stats_multiplier = {
+			soft_attack = -0.05
+			hard_attack = -0.05
+			air_attack = -0.05
+		} # BN: added from vanilla 1.19 #interwar heavy tanks
 		abbreviation = "hv0"
 		derived_variant_name = heavy_tank_equipment_0
 		visual_level = 0
@@ -646,6 +690,11 @@ equipments = {
 	}
 
 	heavy_tank_chassis_2 = {
+		module_add_stats_multiplier = {
+			soft_attack = 0.05
+			hard_attack = 0.05
+			air_attack = 0.05
+		} # BN: added from vanilla 1.19
 		abbreviation = "hv2"
 		derived_variant_name = heavy_tank_equipment_2
 		visual_level = 1
@@ -665,6 +714,11 @@ equipments = {
 	}
 
 	heavy_tank_chassis_3 = {
+		module_add_stats_multiplier = {
+			soft_attack = 0.1
+			hard_attack = 0.1
+			air_attack = 0.1
+		} # BN: added from vanilla 1.19
 		abbreviation = "hv3"
 		derived_variant_name = heavy_tank_equipment_3
 		visual_level = 2
@@ -684,6 +738,9 @@ equipments = {
 	}
 
 	modern_tank_chassis = {
+		scaled_by_reliability = {
+			max_strength = 0.5
+		} # BN: added from vanilla 1.19
 		year = 1948
 		is_archetype = yes
 		is_buildable = no
@@ -837,6 +894,11 @@ equipments = {
 	}
 
 	modern_tank_chassis_1 = {
+		module_add_stats_multiplier = {
+			soft_attack = 0.15
+			hard_attack = 0.15
+			air_attack = 0.15
+		} # BN: added from vanilla 1.19
 		abbreviation = "mbt0"
 		derived_variant_name = modern_tank_equipment_1
 		visual_level = 0
@@ -852,6 +914,9 @@ equipments = {
 	}
 
 	super_heavy_tank_chassis = {
+		scaled_by_reliability = {
+			max_strength = 0.5
+		} # BN: added from vanilla 1.19
 		year = 1948
 		is_archetype = yes
 		is_buildable = no
@@ -1020,6 +1085,9 @@ equipments = {
 	}
 
 	amphibious_tank_chassis = {
+		scaled_by_reliability = {
+			max_strength = 0.5
+		} # BN: added from vanilla 1.19
 		year = 1936
 		is_archetype = yes
 		is_buildable = no
@@ -1187,6 +1255,10 @@ equipments = {
 	###################################
 
 	land_cruiser_chassis = {
+		default_modules = {
+			#lc_main_armament_slot = lc_heavy_naval_guns
+			#lc_secondary_armament_slot = lc_medium_naval_guns
+		} # BN: added from vanilla 1.19
 		year = 1945
 		is_archetype = yes
 		is_buildable = no

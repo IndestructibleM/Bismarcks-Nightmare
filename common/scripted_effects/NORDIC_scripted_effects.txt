@@ -143,7 +143,7 @@ NORDIC_create_nordic_alliance = {
 NORDIC_add_to_nordic_alliance = {  
 	if = {
 		limit = {
-			NOT = { has_completed_focus = NORDIC_form_joint_alliance }
+			NOT = { always = no } # BN_MISSING_FOCUS: NORDIC_form_joint_alliance
 		}
 		complete_national_focus = NORDIC_form_joint_alliance
 	}

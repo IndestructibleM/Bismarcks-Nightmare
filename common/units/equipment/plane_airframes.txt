@@ -644,7 +644,14 @@ equipments = {
 		}
 	}
 
-	small_plane_airframe_5 = { #supersonic
+	small_plane_airframe_5 = {
+		default_modules = {
+			fixed_main_weapon_slot = empty
+			fixed_auxiliary_weapon_slot_1 = empty
+			engine_type_slot = jet_engine_axial_1x
+			special_type_slot_1 = empty
+			special_type_slot_2 = empty
+		} # BN: added from vanilla 1.19 #supersonic
 		abbreviation = "afs5"
 		derived_variant_name = jet_fighter_equipment_2 # We should use "jet" for this or any of the ones below, but this is good enough for now.
 		year = 1950

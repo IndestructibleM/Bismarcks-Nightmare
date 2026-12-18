@@ -19,7 +19,7 @@ SOV_war_with_fascism_FRA = {
 				focus = SOV_eradicate_western_fascism
 				progress > 0
 			}
-			has_completed_focus = SOV_eradicate_western_fascism
+			always = no # BN_MISSING_FOCUS: SOV_eradicate_western_fascism
 		}
 		FRA = { has_government = ultranationalism }
 	}
@@ -44,7 +44,7 @@ SOV_war_with_fascism_GER = {
 				focus = SOV_eradicate_western_fascism
 				progress > 0
 			}
-			has_completed_focus = SOV_eradicate_western_fascism
+			always = no # BN_MISSING_FOCUS: SOV_eradicate_western_fascism
 		}
 		GER = { has_government = ultranationalism }
 	}
@@ -69,7 +69,7 @@ SOV_war_with_fascism_ENG = {
 				focus = SOV_eradicate_western_fascism
 				progress > 0
 			}
-			has_completed_focus = SOV_eradicate_western_fascism
+			always = no # BN_MISSING_FOCUS: SOV_eradicate_western_fascism
 		}
 		ENG = { has_government = ultranationalism }
 	}
@@ -94,7 +94,7 @@ SOV_war_with_fascism_ITA = {
 				focus = SOV_eradicate_western_fascism
 				progress > 0
 			}
-			has_completed_focus = SOV_eradicate_western_fascism
+			always = no # BN_MISSING_FOCUS: SOV_eradicate_western_fascism
 		}
 		ITA = { has_government = ultranationalism }
 	}
@@ -117,7 +117,7 @@ SOV_JAP_dont_want_PER_join = {
 	}
 	enable = {
 		SOV = {
-			has_completed_focus = SOV_preemptive_invasion_of_iran
+			always = no # BN_MISSING_FOCUS: SOV_preemptive_invasion_of_iran
 			has_war_with = PER
 		}
 		any_other_country = {

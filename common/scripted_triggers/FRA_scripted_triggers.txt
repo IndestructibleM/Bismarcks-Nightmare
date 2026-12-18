@@ -145,8 +145,8 @@ USA_can_sell_weapons_trigger = {
 	NOT = { 
 		USA = {
 			AND = {
-				has_completed_focus = USA_neutrality_act 
-				NOT = { has_completed_focus = USA_lend_lease_act } #Can't sell weapons if US has declared despotism without passing Lend-Lease Act
+				always = no # BN_MISSING_FOCUS: USA_neutrality_act
+				NOT = { always = no } # BN_MISSING_FOCUS: USA_lend_lease_act #Can't sell weapons if US has declared despotism without passing Lend-Lease Act
 			}
 			has_war_with = FRA
 		}

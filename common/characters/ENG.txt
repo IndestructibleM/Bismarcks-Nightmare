@@ -14,7 +14,7 @@ characters={
 			idea_token = ENG_winston_churchill
 			available  = {
 				has_government  = despotism 
-				has_completed_focus  = ENG_the_kings_party 
+				always = no # BN_MISSING_FOCUS: ENG_the_kings_party
 				if  = {
 					limit  = {
 						has_dlc = "Man the Guns"
@@ -54,7 +54,7 @@ characters={
 			}
 		}
 		country_leader={
-			ideology=liberalism
+			ideology=conservatism
 			traits={ conservative_grandee }
 			expire="1938.1.1.1"
 			id=-1
@@ -76,7 +76,7 @@ characters={
 			idea_token = ENG_oswald_mosley
 			available  = {
 				has_government  = despotism 
-				has_completed_focus  = ENG_the_kings_party 
+				always = no # BN_MISSING_FOCUS: ENG_the_kings_party
 			}
 			allowed  = {
 				original_tag  = ENG
@@ -159,7 +159,7 @@ characters={
 			}
 		}
 		country_leader={
-			ideology=liberalism
+			ideology=conservatism
 			traits = { chamberlain_appeaser rearmer }
 			expire="1965.1.1.1"
 			id=-1
@@ -200,7 +200,7 @@ characters={
 			}
 			available = {
 				NOT = {
-					has_completed_focus = ENG_eliminate_the_upper_class
+					always = no # BN_MISSING_FOCUS: ENG_eliminate_the_upper_class
 				}
 			}
 			traits = {
@@ -243,7 +243,7 @@ characters={
 			}
 			available = {
 				NOT = {
-					has_completed_focus = ENG_eliminate_the_upper_class
+					always = no # BN_MISSING_FOCUS: ENG_eliminate_the_upper_class
 				}
 			}
 			
@@ -431,7 +431,7 @@ characters={
 			}
 			available = {
 				NOT = {
-					has_completed_focus = ENG_eliminate_the_upper_class
+					always = no # BN_MISSING_FOCUS: ENG_eliminate_the_upper_class
 				}
 			}
 			traits = {
@@ -569,7 +569,7 @@ characters={
 			}
 			available = {
 				NOT = {
-					has_completed_focus = ENG_eliminate_the_upper_class
+					always = no # BN_MISSING_FOCUS: ENG_eliminate_the_upper_class
 				}
 			}
 			traits = {
@@ -725,7 +725,7 @@ characters={
 			}
 			available = {
 				NOT = {
-					has_completed_focus = ENG_eliminate_the_upper_class
+					always = no # BN_MISSING_FOCUS: ENG_eliminate_the_upper_class
 				}
 			}
 			traits = {
@@ -1011,10 +1011,10 @@ characters={
 			idea_token = ENG_raymond_briggs
 			ledger = army
 			visible = {
-				has_completed_focus = ENG_eliminate_the_upper_class
+				always = no # BN_MISSING_FOCUS: ENG_eliminate_the_upper_class
 			}
 			available = {
-				has_completed_focus = ENG_eliminate_the_upper_class
+				always = no # BN_MISSING_FOCUS: ENG_eliminate_the_upper_class
 			}
 			allowed = {
 				original_tag = ENG
@@ -1042,7 +1042,7 @@ characters={
 			}
 			available = {
 				NOT = {
-					has_completed_focus = ENG_eliminate_the_upper_class
+					always = no # BN_MISSING_FOCUS: ENG_eliminate_the_upper_class
 				}
 			}
 			
@@ -1517,7 +1517,7 @@ characters={
 			}
 			available = {
 				NOT = {
-					has_completed_focus = ENG_eliminate_the_upper_class
+					always = no # BN_MISSING_FOCUS: ENG_eliminate_the_upper_class
 				}
 			}
 			traits = {
@@ -1566,7 +1566,7 @@ characters={
 			idea_token = ENG_david_stirling
 			ledger = army
 			available = {
-				has_completed_focus = ENG_special_air_service
+				always = no # BN_MISSING_FOCUS: ENG_special_air_service
 			}
 			allowed = {
 				original_tag = ENG
@@ -1606,7 +1606,7 @@ characters={
 						has_dlc = "Man the Guns"
 					}
 					NOT = {
-						has_completed_focus  = ENG_a_change_in_course 
+						always = no # BN_MISSING_FOCUS: ENG_a_change_in_course
 					}
 				}
 				if  = {
@@ -1694,7 +1694,7 @@ characters={
 						has_dlc = "Man the Guns"
 					}
 					NOT = {
-						has_completed_focus  = ENG_no_further_appeasement 
+						always = no # BN_MISSING_FOCUS: ENG_no_further_appeasement
 					}
 					has_government  = liberalism 
 				}
@@ -1908,7 +1908,7 @@ characters={
 			idea_token = ENG_david_lloyd_george
 			available  = {
 				has_government  = despotism 
-				has_completed_focus  = ENG_the_kings_party 
+				always = no # BN_MISSING_FOCUS: ENG_the_kings_party
 			}
 			allowed  = {
 				original_tag  = ENG
@@ -2203,7 +2203,7 @@ characters={
 			idea_token = ENG_corgis_1
 			available  = {
 				has_government  = despotism 
-				has_completed_focus  = ENG_the_kings_party 
+				always = no # BN_MISSING_FOCUS: ENG_the_kings_party
 				has_country_leader  = {
 					name = "Elizabeth II"
 					ruling_only  = yes 
@@ -2240,7 +2240,7 @@ characters={
 			idea_token = ENG_corgis_2
 			available  = {
 				has_government  = despotism 
-				has_completed_focus  = ENG_the_kings_party 
+				always = no # BN_MISSING_FOCUS: ENG_the_kings_party
 				has_country_leader  = {
 					name = "Elizabeth II"
 					ruling_only  = yes 
@@ -2277,7 +2277,7 @@ characters={
 			idea_token = ENG_corgis_3
 			available  = {
 				has_government  = despotism 
-				has_completed_focus  = ENG_the_kings_party 
+				always = no # BN_MISSING_FOCUS: ENG_the_kings_party
 				has_country_leader  = {
 					name = "Elizabeth II"
 					ruling_only  = yes 

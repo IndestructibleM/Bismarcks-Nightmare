@@ -18,8 +18,9 @@ set_technology = {
 #	naval_bomber1 = 1
 #	CAS1 = 1
 	transport = 1
-	trench_warfare = 1
+	#trench_warfare = 1 # BN: not a tech in 1.19
 }
+set_grand_doctrine = grand_battleplan
 
 set_convoys = 10
 

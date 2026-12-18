@@ -33,7 +33,7 @@ characters = {
 			logistics_skill=1
 			legacy_id=0
 			visible = {
-				has_completed_focus = ITA_capo_supremo
+				always = no # BN_MISSING_FOCUS: ITA_capo_supremo
 				has_government = ultranationalism
 			}
 		}
@@ -112,7 +112,7 @@ characters = {
 		}
 
 		country_leader = {
-			ideology = socialism
+			ideology = democratic_socialism
 			traits = { resistance_leader social_reformer }
 			expire = "1965.1.1.1"
 			id = -1
@@ -129,7 +129,7 @@ characters = {
 		}
 
 		country_leader = {
-			ideology = despotism
+			ideology = oligarchism
 			traits = { the_soldier_king staunch_constitutionalist }
 			expire = "1965.1.1.1"
 			id = -1
@@ -424,7 +424,7 @@ characters = {
 					limit = { has_dlc = "By Blood Alone" }
 					OR = {
 						NOT = { has_government = communism }
-						has_completed_focus = ITA_common_ground
+						always = no # BN_MISSING_FOCUS: ITA_common_ground
 					}
 				}
 			}
@@ -967,7 +967,7 @@ characters = {
 			planning_skill = 2
 			logistics_skill = 3
 			legacy_id = 0
-			visible = { has_completed_focus = ITA_comandante_diavolo }
+			visible = { always = no } # BN_MISSING_FOCUS: ITA_comandante_diavolo
 		}
 		
 		advisor = {
@@ -1008,7 +1008,7 @@ characters = {
 				base = 1.000
 			}
 			visible = {
-				has_completed_focus = ITA_comandante_diavolo
+				always = no # BN_MISSING_FOCUS: ITA_comandante_diavolo
 				ITA_has_rejected_monarchy = no
 			}
 		}
@@ -1032,7 +1032,7 @@ characters = {
 			logistics_skill = 2
 			legacy_id = 0
 			visible = {
-				has_completed_focus = ITA_army_leaders
+				always = no # BN_MISSING_FOCUS: ITA_army_leaders
 				NOT = { has_government = communism }
 			}
 		}
@@ -1055,7 +1055,7 @@ characters = {
 			planning_skill = 1
 			logistics_skill = 2
 			legacy_id = 0
-			visible = { has_completed_focus = ITA_strengthen_ascari_corps }
+			visible = { always = no } # BN_MISSING_FOCUS: ITA_strengthen_ascari_corps
 		}
 	}
 
@@ -1077,8 +1077,8 @@ characters = {
 			logistics_skill = 2
 			legacy_id = 0
 			visible = {
-				has_completed_focus = ITA_strengthen_ascari_corps
-				has_completed_focus = ITA_forza_navale_especiale
+				always = no # BN_MISSING_FOCUS: ITA_strengthen_ascari_corps
+				always = no # BN_MISSING_FOCUS: ITA_forza_navale_especiale
 			}
 		}
 	}
@@ -1100,7 +1100,7 @@ characters = {
 			planning_skill = 2
 			logistics_skill = 3
 			legacy_id = 0
-			visible = { ITA_government_is_really_fascist = yes has_completed_focus = ITA_decima_flottiglia_mas }
+			visible = { ITA_government_is_really_fascist = yes always = no } # BN_MISSING_FOCUS: ITA_decima_flottiglia_mas
 		}
 	}
 
@@ -1372,7 +1372,7 @@ characters = {
 			visible = {
 				tag = RSI
 				has_government = ultranationalism
-				has_completed_focus = ITA_supermarina #Maybe Escort focus? Or maybe available from start
+				always = no # BN_MISSING_FOCUS: ITA_supermarina #Maybe Escort focus? Or maybe available from start
 			} 
 		}
 	}
@@ -1630,7 +1630,7 @@ characters = {
 				ITA_is_italian_tag = yes
 			}
 			available = {
-				has_completed_focus = ITA_a_bandits_war
+				always = no # BN_MISSING_FOCUS: ITA_a_bandits_war
 			}
 			traits = {
 				blitzkrieg_theorist
@@ -1647,7 +1647,7 @@ characters = {
 			defense_skill = 1
 			planning_skill = 2
 			logistics_skill = 2
-			visible = { has_completed_focus = ITA_a_bandits_war }
+			visible = { always = no } # BN_MISSING_FOCUS: ITA_a_bandits_war
 		}
 	}
 
@@ -2010,8 +2010,8 @@ characters = {
 					has_government = ultranationalism
 					has_government = despotism
 				}
-				NOT = { has_completed_focus = ITA_disband_the_blackshirts }
-				has_completed_focus = ITA_army_leaders
+				NOT = { always = no } # BN_MISSING_FOCUS: ITA_disband_the_blackshirts
+				always = no # BN_MISSING_FOCUS: ITA_army_leaders
 			}
 			traits = {
 				army_logistics_2 # Blackshirt related trait instead?
@@ -2045,7 +2045,7 @@ characters = {
 				ITA_is_italian_tag = yes
 			}
 			available = {
-				has_completed_focus = ITA_foreign_affairs
+				always = no # BN_MISSING_FOCUS: ITA_foreign_affairs
 				NOT = {
 					has_country_leader_with_trait = mussolini_minister_of_foreign_affairs
 				}
@@ -2100,7 +2100,7 @@ characters = {
 				ITA_is_italian_tag = yes
 			}
 			available = {
-				has_completed_focus = ITA_believe_obey_fight
+				always = no # BN_MISSING_FOCUS: ITA_believe_obey_fight
 				NOT = {
 					has_country_leader_with_trait = mussolini_minister_of_justice
 				}
@@ -2159,7 +2159,7 @@ characters = {
 				ITA_is_italian_tag = yes
 			}
 			available = {
-				has_completed_focus = ITA_legge_bottai
+				always = no # BN_MISSING_FOCUS: ITA_legge_bottai
 				NOT = {
 					has_country_leader_with_trait = mussolini_minister_of_education
 				}
@@ -2210,7 +2210,7 @@ characters = {
 				ITA_is_italian_tag = yes
 			}
 			available = {
-				has_completed_focus = ITA_security_militias
+				always = no # BN_MISSING_FOCUS: ITA_security_militias
 				NOT = {
 					has_country_leader_with_trait = mussolini_minister_of_corporations
 				}
@@ -2491,7 +2491,7 @@ characters = {
 						limit = {
 							has_dlc = "By Blood Alone"
 						}
-						has_completed_focus = ITA_cooperate_with_moderates
+						always = no # BN_MISSING_FOCUS: ITA_cooperate_with_moderates
 					}
 				}
 			}
@@ -2528,7 +2528,7 @@ characters = {
 			}
 			available = {
 				has_government = ultranationalism
-				NOT = { has_completed_focus = ITA_pact_of_steel }
+				NOT = { always = no } # BN_MISSING_FOCUS: ITA_pact_of_steel
 			#	if = {
 			#		limit = {
 			#			has_dlc = "By Blood Alone"
@@ -2613,8 +2613,8 @@ characters = {
 					}
 					OR = {
 						has_government = ultranationalism
-						has_completed_focus = ITA_utilize_the_blackshirts
-						has_completed_focus = ITA_cooperate_with_moderates
+						always = no # BN_MISSING_FOCUS: ITA_utilize_the_blackshirts
+						always = no # BN_MISSING_FOCUS: ITA_cooperate_with_moderates
 					}
 				}
 				else = {
@@ -2813,9 +2813,9 @@ characters = {
 			legacy_id = 0
 			visible = {
 				OR = {
-					has_completed_focus = ITA_the_carabinieri
-					has_completed_focus = ITA_empower_the_carabinieri
-					has_completed_focus = ITA_expand_the_royal_guard
+					always = no # BN_MISSING_FOCUS: ITA_the_carabinieri
+					always = no # BN_MISSING_FOCUS: ITA_empower_the_carabinieri
+					always = no # BN_MISSING_FOCUS: ITA_expand_the_royal_guard
 				}
 			}
 		}
@@ -2841,9 +2841,9 @@ characters = {
 				OR = {
 					AND = {
 						has_government = liberalism
-						has_completed_focus = ITA_army_leaders
+						always = no # BN_MISSING_FOCUS: ITA_army_leaders
 					}
-					has_completed_focus = ITA_meritocracy
+					always = no # BN_MISSING_FOCUS: ITA_meritocracy
 				}
 			}
 			traits = {
@@ -2870,9 +2870,9 @@ characters = {
 							has_government = liberalism
 							has_government = despotism
 						}
-						has_completed_focus = ITA_army_leaders
+						always = no # BN_MISSING_FOCUS: ITA_army_leaders
 					}
-					has_completed_focus = ITA_meritocracy
+					always = no # BN_MISSING_FOCUS: ITA_meritocracy
 				}
 			}
 		}
@@ -2897,8 +2897,8 @@ characters = {
 			legacy_id = 0
 			visible = {
 				OR = {
-					has_completed_focus = ITA_italian_socialism
-					has_completed_focus = ITA_monarchia_d_italia
+					always = no # BN_MISSING_FOCUS: ITA_italian_socialism
+					always = no # BN_MISSING_FOCUS: ITA_monarchia_d_italia
 				}
 			}
 		}
@@ -2923,8 +2923,8 @@ characters = {
 			legacy_id = 0
 			visible = { 
 				OR = {
-					has_completed_focus = ITA_the_carabinieri
-					has_completed_focus = ITA_empower_the_carabinieri
+					always = no # BN_MISSING_FOCUS: ITA_the_carabinieri
+					always = no # BN_MISSING_FOCUS: ITA_empower_the_carabinieri
 				}
 			}
 		}
@@ -2946,10 +2946,10 @@ characters = {
 				has_dlc = "By Blood Alone"
 			}
 			visible = {
-				NOT = { has_completed_focus = ITA_pact_of_steel }
+				NOT = { always = no } # BN_MISSING_FOCUS: ITA_pact_of_steel
 			}
 			available = {
-				NOT = { has_completed_focus = ITA_pact_of_steel }
+				NOT = { always = no } # BN_MISSING_FOCUS: ITA_pact_of_steel
 			#	OR = {
 			#		has_completed_focus = ITA_meritocracy
 			#		has_completed_focus = ITA_bring_back_exiled_intellectuals
@@ -2985,10 +2985,10 @@ characters = {
 			}
 			available = {
 				OR = {
-					has_completed_focus = ITA_meritocracy
-					has_completed_focus = ITA_monarchia_d_italia
+					always = no # BN_MISSING_FOCUS: ITA_meritocracy
+					always = no # BN_MISSING_FOCUS: ITA_monarchia_d_italia
 					AND = {
-						has_completed_focus = ITA_common_ground
+						always = no # BN_MISSING_FOCUS: ITA_common_ground
 						has_government = liberalism
 					}
 				}
@@ -3027,8 +3027,8 @@ characters = {
 			}
 			available = {
 				OR = {
-					has_completed_focus = ITA_revoke_the_acerbo_law
-					has_completed_focus = ITA_common_ground
+					always = no # BN_MISSING_FOCUS: ITA_revoke_the_acerbo_law
+					always = no # BN_MISSING_FOCUS: ITA_common_ground
 				}
 			}
 			traits = {
@@ -3059,7 +3059,7 @@ characters = {
 				has_dlc = "By Blood Alone"
 			}
 			available = {
-				has_completed_focus = ITA_convene_the_grand_council
+				always = no # BN_MISSING_FOCUS: ITA_convene_the_grand_council
 			}
 			traits = {
 				staunch_monarchist
@@ -3095,8 +3095,8 @@ characters = {
 			}
 			available = {
 				OR = {
-					has_completed_focus = ITA_power_to_the_king
-					has_completed_focus = ITA_cooperate_with_moderates
+					always = no # BN_MISSING_FOCUS: ITA_power_to_the_king
+					always = no # BN_MISSING_FOCUS: ITA_cooperate_with_moderates
 				}
 			}
 			traits = {
@@ -3160,7 +3160,7 @@ characters = {
 		}
 
 		country_leader = {
-			ideology = liberalism
+			ideology = conservatism
 			traits = { moderate_reformist }
 			expire = "1965.1.1.1"
 			id = -1
@@ -3192,10 +3192,10 @@ characters = {
 			}
 			available = {
 				OR = {
-					has_completed_focus = ITA_revoke_the_acerbo_law
-					has_completed_focus = ITA_disband_the_blackshirts
+					always = no # BN_MISSING_FOCUS: ITA_revoke_the_acerbo_law
+					always = no # BN_MISSING_FOCUS: ITA_disband_the_blackshirts
 					AND = {
-						has_completed_focus = ITA_common_ground
+						always = no # BN_MISSING_FOCUS: ITA_common_ground
 						has_government = liberalism
 					}
 				}
@@ -3237,9 +3237,9 @@ characters = {
 			}
 			available = {
 				OR = {
-					has_completed_focus = ITA_christian_democracy
+					always = no # BN_MISSING_FOCUS: ITA_christian_democracy
 					AND = {
-						has_completed_focus = ITA_common_ground
+						always = no # BN_MISSING_FOCUS: ITA_common_ground
 						has_government = liberalism
 					}
 				}
@@ -3275,10 +3275,10 @@ characters = {
 			}
 			available = {
 				OR = {
-					has_completed_focus = ITA_cooperate_with_moderates
-					has_completed_focus = ITA_italian_socialism
+					always = no # BN_MISSING_FOCUS: ITA_cooperate_with_moderates
+					always = no # BN_MISSING_FOCUS: ITA_italian_socialism
 					AND = {
-						has_completed_focus = ITA_common_ground
+						always = no # BN_MISSING_FOCUS: ITA_common_ground
 						has_government = communism
 					}
 				}
@@ -3313,7 +3313,7 @@ characters = {
 				has_dlc = "By Blood Alone"
 			}
 			available = {
-				has_completed_focus = ITA_bring_back_exiled_intellectuals
+				always = no # BN_MISSING_FOCUS: ITA_bring_back_exiled_intellectuals
 			}
 			traits = {
 				captain_of_industry # Ministry of Public Works and later Ambassador to USA
@@ -3342,7 +3342,7 @@ characters = {
 			}
 			available = {
 				OR = {
-					has_completed_focus = ITA_defy_the_duce
+					always = no # BN_MISSING_FOCUS: ITA_defy_the_duce
 					ITA_is_in_liberation_war = yes
 				}
 			}
@@ -3387,7 +3387,7 @@ characters = {
 			legacy_id = 0
 			visible = {
 				OR = {
-					has_completed_focus = ITA_defy_the_duce
+					always = no # BN_MISSING_FOCUS: ITA_defy_the_duce
 					ITA_is_in_liberation_war = yes
 				}
 				OR = {
@@ -3417,7 +3417,7 @@ characters = {
 			legacy_id = 0
 			visible = {
 				OR = {
-					has_completed_focus = ITA_defy_the_duce
+					always = no # BN_MISSING_FOCUS: ITA_defy_the_duce
 					ITA_is_in_liberation_war = yes
 				}
 				OR = {
@@ -3449,7 +3449,7 @@ characters = {
 			logistics_skill = 2
 			legacy_id = 0
 			visible = {
-				has_completed_focus = ITA_gruppi_di_difesa_della_donna
+				always = no # BN_MISSING_FOCUS: ITA_gruppi_di_difesa_della_donna
 			}
 		}
 	}
@@ -3473,7 +3473,7 @@ characters = {
 			legacy_id = 0
 			visible = {
 				OR = {
-					has_completed_focus = ITA_defy_the_duce
+					always = no # BN_MISSING_FOCUS: ITA_defy_the_duce
 					ITA_is_in_liberation_war = yes
 				}
 				OR = {
@@ -3504,7 +3504,7 @@ characters = {
 				OR = {
 					has_government = communism
 					AND = {
-						has_completed_focus = ITA_common_ground
+						always = no # BN_MISSING_FOCUS: ITA_common_ground
 						has_government = liberalism
 					}
 				}
@@ -3529,7 +3529,7 @@ characters = {
 			legacy_id = 0
 			visible = {
 				OR = {
-					has_completed_focus = ITA_defy_the_duce
+					always = no # BN_MISSING_FOCUS: ITA_defy_the_duce
 					ITA_is_in_liberation_war = yes
 				}
 				OR = {
@@ -3601,10 +3601,10 @@ characters = {
 
 			available = {
 				OR = {
-					has_completed_focus = ITA_the_popular_front
+					always = no # BN_MISSING_FOCUS: ITA_the_popular_front
 					AND = {
 						has_government = liberalism
-						has_completed_focus = ITA_common_ground
+						always = no # BN_MISSING_FOCUS: ITA_common_ground
 					}
 				}
 			}
@@ -3661,11 +3661,11 @@ characters = {
 			}
 			available = {
 				OR = {
-					has_completed_focus = ITA_unite_the_opposition
-					has_completed_focus = ITA_defy_the_duce
+					always = no # BN_MISSING_FOCUS: ITA_unite_the_opposition
+					always = no # BN_MISSING_FOCUS: ITA_defy_the_duce
 				}
-				NOT = { has_completed_focus = ITA_culto_del_duce }
-				NOT = { has_completed_focus = ITA_convene_the_grand_council }
+				NOT = { always = no } # BN_MISSING_FOCUS: ITA_culto_del_duce
+				NOT = { always = no } # BN_MISSING_FOCUS: ITA_convene_the_grand_council
 				NOT = { 
 					has_country_leader = {
 						character = ITA_palmiro_togliatti
@@ -3717,11 +3717,11 @@ characters = {
 			}
 			available = {
 				OR = {
-					has_completed_focus = ITA_the_abyssinian_fiasco
-					has_completed_focus = ITA_defy_the_duce
+					always = no # BN_MISSING_FOCUS: ITA_the_abyssinian_fiasco
+					always = no # BN_MISSING_FOCUS: ITA_defy_the_duce
 				}
-				NOT = { has_completed_focus = ITA_culto_del_duce }
-				NOT = { has_completed_focus = ITA_convene_the_grand_council }
+				NOT = { always = no } # BN_MISSING_FOCUS: ITA_culto_del_duce
+				NOT = { always = no } # BN_MISSING_FOCUS: ITA_convene_the_grand_council
 				NOT = { 
 					has_country_leader = {
 						character = ITA_sandro_pertini
@@ -3761,10 +3761,10 @@ characters = {
 			}
 			available = {
 				OR = {
-					has_completed_focus = ITA_the_popular_front
+					always = no # BN_MISSING_FOCUS: ITA_the_popular_front
 					AND = {
 						has_government = liberalism
-						has_completed_focus = ITA_common_ground
+						always = no # BN_MISSING_FOCUS: ITA_common_ground
 					}
 				}
 			}
@@ -3795,10 +3795,10 @@ characters = {
 			}
 			available = {
 				OR = {
-					has_completed_focus = ITA_the_popular_front
+					always = no # BN_MISSING_FOCUS: ITA_the_popular_front
 					AND = {
 						has_government = liberalism
-						has_completed_focus = ITA_common_ground
+						always = no # BN_MISSING_FOCUS: ITA_common_ground
 					}
 				}
 			}
@@ -3828,7 +3828,7 @@ characters = {
 				has_dlc = "By Blood Alone"
 			}
 			available = {
-				has_completed_focus = ITA_the_popular_front
+				always = no # BN_MISSING_FOCUS: ITA_the_popular_front
 			}
 			traits = {
 				partisans_organizer
@@ -3857,8 +3857,8 @@ characters = {
 			}
 			available = {
 				OR = {
-					has_completed_focus = ITA_the_path_to_progress
-					has_completed_focus = ITA_bring_back_exiled_intellectuals
+					always = no # BN_MISSING_FOCUS: ITA_the_path_to_progress
+					always = no # BN_MISSING_FOCUS: ITA_bring_back_exiled_intellectuals
 				}
 			}
 			traits = {

@@ -196,8 +196,8 @@ if = { #########   By Blood Alone Stuff
 		set_variable = { SWI_councilor_3 = SWI_albert_meyer }
 		set_variable = { SWI_president_initiative_cooldown = 276 }
 		set_variable = { SWI_president_initiative_cost = 100 }
-		country_event = { id = BBA_SWI_annual_election.00 months = 12 } #Triggers the event for the yearly elections 
-		country_event = { id = BBA_switzerland.2 days = 75 }
+		#country_event = { id = BBA_SWI_annual_election.00 months = 12 } #Triggers the event for the yearly elections  # BN: event not defined in this mod
+		#country_event = { id = BBA_switzerland.2 days = 75 } # BN: event not defined in this mod
 		SWI_rudolf_minger = {
 			set_character_flag = SWI_current_confederation_president
 			SWI_make_character_confederation_president = yes
@@ -287,7 +287,7 @@ if = { #########   By Blood Alone Stuff
 		set_variable = { SWI_councilor_3 = SWI_enrico_celio }
 		set_variable = { SWI_president_initiative_cooldown = 276 }
 		set_variable = { SWI_president_initiative_cost = 100 }
-		country_event = { id = BBA_SWI_annual_election.00 months = 4 } #Triggers the event for the yearly elections 
+		#country_event = { id = BBA_SWI_annual_election.00 months = 4 } #Triggers the event for the yearly elections  # BN: event not defined in this mod
 		SWI_albert_meyer = {
 			set_character_flag = SWI_former_confederation_president
 		}
@@ -338,12 +338,12 @@ if = { #########   By Blood Alone Stuff
 		support_weapons = 1
 
 		#doctrines
-		air_superiority = 1
-		grand_battle_plan = 1
-		trench_warfare = 1
-		fleet_in_being = 1
-		battlefleet_concentration = 1
-		convoy_sailing = 1
+		#air_superiority = 1 # BN: not a tech in 1.19
+		#grand_battle_plan = 1 # BN: not a tech in 1.19
+		#trench_warfare = 1 # BN: not a tech in 1.19
+		#fleet_in_being = 1 # BN: not a tech in 1.19
+		#battlefleet_concentration = 1 # BN: not a tech in 1.19
+		#convoy_sailing = 1 # BN: not a tech in 1.19
 
 		#electronics
 		electronic_mechanical_engineering = 1
@@ -362,6 +362,9 @@ if = { #########   By Blood Alone Stuff
 		dispersed_industry2 = 1
 		fuel_refining = 1
 	}
+	set_grand_doctrine = grand_battleplan
+	set_grand_doctrine = new_fleet_in_being
+	set_grand_doctrine = new_strategic_destruction
 }
 
 set_politics = {

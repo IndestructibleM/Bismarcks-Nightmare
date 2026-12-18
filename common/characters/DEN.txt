@@ -21,7 +21,7 @@ characters={
 				}
 			}
 			country_leader = {
-				ideology = socialism
+				ideology = democratic_socialism
 				traits = { DEN_socialdemokrat }
 				expire = "1965.1.1.1"
 				id = -1
@@ -66,7 +66,7 @@ characters={
 				}
 			}
 			country_leader={
-				ideology=socialism
+				ideology=democratic_socialism
 				expire="1965.1.1.1"
 				id=-1
 			}
@@ -115,14 +115,14 @@ characters={
 									ruling_only = yes
 									character = DEN_frits_clausen
 								}
-								has_completed_focus = DEN_ask_for_support
+								always = no # BN_MISSING_FOCUS: DEN_ask_for_support
 							}
 							AND = {
 								has_country_leader = {
 									ruling_only = yes
 									character = DEN_cay_lembcke
 								}
-								has_completed_focus = DEN_seize_power
+								always = no # BN_MISSING_FOCUS: DEN_seize_power
 							}
 						}
 					}
@@ -284,14 +284,14 @@ characters={
 								ruling_only = yes
 								character = DEN_frits_clausen
 							}
-							has_completed_focus = DEN_ask_for_support
+							always = no # BN_MISSING_FOCUS: DEN_ask_for_support
 						}
 						AND = {
 							has_country_leader = {
 								ruling_only = yes
 								character = DEN_cay_lembcke
 							}
-							has_completed_focus = DEN_seize_power
+							always = no # BN_MISSING_FOCUS: DEN_seize_power
 						}
 					}
 				}
@@ -343,7 +343,7 @@ characters={
 			}
 		}
 		country_leader = {
-			ideology = despotism
+			ideology = oligarchism
 			traits = { DEN_the_king }
 			expire = "1965.1.1.1"
 			id = -1
@@ -602,7 +602,7 @@ characters={
 					#Already checked for DLC in the instance
 				}
 				available = {
-					has_completed_focus = DEN_sign_forsvarsforliget
+					always = no # BN_MISSING_FOCUS: DEN_sign_forsvarsforliget
 				}
 				traits = {
 					army_chief_drill_2
@@ -692,8 +692,8 @@ characters={
 				}
 				available = {
 					OR = {
-						has_completed_focus = DEN_haeren_reorganization
-						has_completed_focus = DEN_collaboration_government 
+						always = no # BN_MISSING_FOCUS: DEN_haeren_reorganization
+						always = no # BN_MISSING_FOCUS: DEN_collaboration_government
 					}
 				}
 				traits = {
@@ -798,7 +798,7 @@ characters={
 			legacy_id = -1
 			visible = { 
 				OR = {
-					has_completed_focus = DEN_strengthen_the_officer_corp
+					always = no # BN_MISSING_FOCUS: DEN_strengthen_the_officer_corp
 					AND = {
 						is_subject = yes
 						OVERLORD = {
@@ -807,7 +807,7 @@ characters={
 								has_government = despotism
 							}
 						}
-						has_completed_focus = DEN_contribute_to_the_war
+						always = no # BN_MISSING_FOCUS: DEN_contribute_to_the_war
 					}
 				}
 			}
@@ -849,7 +849,7 @@ characters={
 			planning_skill = 3
 			logistics_skill = 2
 			legacy_id = -1
-			visible = { has_completed_focus = DEN_seek_independence }
+			visible = { always = no } # BN_MISSING_FOCUS: DEN_seek_independence
 		}
 	}
 
@@ -913,7 +913,7 @@ characters={
 				legacy_id = -1
 				visible = { 
 					OR = {
-						has_completed_focus = DEN_strengthen_the_officer_corp
+						always = no # BN_MISSING_FOCUS: DEN_strengthen_the_officer_corp
 						AND = {
 							is_subject = yes
 							OVERLORD = {
@@ -922,7 +922,7 @@ characters={
 									has_government = despotism
 								}
 							}
-							has_completed_focus = DEN_contribute_to_the_war
+							always = no # BN_MISSING_FOCUS: DEN_contribute_to_the_war
 						}
 					}
 				}
@@ -1041,8 +1041,8 @@ characters={
 				}
 				available = {
 					OR = {
-						has_completed_focus = DEN_expand_ubadsvabnet
-						has_completed_focus = DEN_collaboration_government 
+						always = no # BN_MISSING_FOCUS: DEN_expand_ubadsvabnet
+						always = no # BN_MISSING_FOCUS: DEN_collaboration_government
 					}
 				}
 				traits = {
@@ -1278,7 +1278,7 @@ characters={
 				base = 1.000
 			}
 			available = { 
-				has_completed_focus = DEN_konge_og_faedreland 
+				always = no # BN_MISSING_FOCUS: DEN_konge_og_faedreland
 			}
 
 			visible = {
@@ -1319,7 +1319,7 @@ characters={
 				base = 1.000
 			}
 			available = { 
-				has_completed_focus = DEN_konge_og_faedreland 
+				always = no # BN_MISSING_FOCUS: DEN_konge_og_faedreland
 			}
 			visible = {
 				NOT = { has_character = DEN_christian_x }
@@ -1690,7 +1690,7 @@ characters={
 			}
 			available = {
 				is_subject = no
-				NOT = { has_completed_focus = DEN_start_the_rearmament }
+				NOT = { always = no } # BN_MISSING_FOCUS: DEN_start_the_rearmament
 				NOT = { DEN_christmas_moller = { is_hired_as_advisor = yes }}
 			}
 			traits = {
@@ -1744,7 +1744,7 @@ characters={
 			available = {
 				is_country_leader = no
 				NOT = { has_character_flag = DEN_political_agitator_flag }
-				NOT = { has_completed_focus = DEN_policy_of_disarmament }
+				NOT = { always = no } # BN_MISSING_FOCUS: DEN_policy_of_disarmament
 				NOT = { DEN_peter_rochegune_munch = { is_hired_as_advisor = yes }}
 			}
 			traits = {
@@ -2079,7 +2079,7 @@ characters={
 				has_dlc = "Arms Against Tyranny"
 			}
 			available = {
-				has_completed_focus = DEN_fortify_our_borders
+				always = no # BN_MISSING_FOCUS: DEN_fortify_our_borders
 			}
 			traits  = {
 				forsvarsminister 
@@ -2129,7 +2129,7 @@ characters={
 				has_dlc = "Arms Against Tyranny"
 			}
 			available = {
-				has_completed_focus = DEN_kanslergadeforliget
+				always = no # BN_MISSING_FOCUS: DEN_kanslergadeforliget
 			}
 			traits = {
 				welfare_architect 
@@ -2169,7 +2169,7 @@ characters={
 				has_dlc = "Arms Against Tyranny"
 			}
 			available = {
-				has_completed_focus = DEN_expand_institut_for_teoretisk_fysik
+				always = no # BN_MISSING_FOCUS: DEN_expand_institut_for_teoretisk_fysik
 			}
 			research_bonus = {
 				nuclear = 0.150
@@ -2224,7 +2224,7 @@ characters={
 			available = {
 				is_country_leader = no
 				OR = {
-					has_completed_focus = DEN_strengthen_the_officer_corp
+					always = no # BN_MISSING_FOCUS: DEN_strengthen_the_officer_corp
 					has_government = ultranationalism
 				}	
 				NOT = {
@@ -2268,7 +2268,7 @@ characters={
 				has_dlc = "La Resistance"
 			}
 			available = {
-				has_completed_focus = DEN_sikkerhedspolitiet
+				always = no # BN_MISSING_FOCUS: DEN_sikkerhedspolitiet
 			}
 			traits = {
 				head_of_intelligence	 

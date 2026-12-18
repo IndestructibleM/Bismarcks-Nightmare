@@ -147,8 +147,8 @@ COG_fn_hershal_organization = {
 	        available = {
 	            owner = {
 	            	OR = {
-	            		has_completed_focus = CONGO_modernize_force_publique
-	            		has_completed_focus = COG_standardize_military_production
+	            		always = no # BN_MISSING_FOCUS: CONGO_modernize_force_publique
+	            		always = no # BN_MISSING_FOCUS: COG_standardize_military_production
 	            	}
 	            }
 	        }	
@@ -209,7 +209,7 @@ COG_explosifs_congo_organization = {
 
 	available = {
 		FROM = {
-			has_completed_focus = COG_societe_africaine_dexplosifs_congo
+			always = no # BN_MISSING_FOCUS: COG_societe_africaine_dexplosifs_congo
 		}
 	}
 

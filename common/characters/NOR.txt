@@ -20,7 +20,7 @@ characters={
 			NOR_char_cw_democratic = yes
 		}
 		country_leader={
-			ideology=socialism
+			ideology=democratic_socialism
 			expire="1965.1.1.1"
 			id=-1
 		}
@@ -38,7 +38,7 @@ characters={
 			NOR_char_cw_democratic = yes
 		}
 		country_leader={
-			ideology=socialism
+			ideology=democratic_socialism
 			expire="1965.1.1.1"
 			id=-1
 		}
@@ -158,7 +158,7 @@ characters={
 			NOR_char_cw_loyalist = yes
 		}
 		country_leader={
-			ideology=despotism
+			ideology=oligarchism
 			expire="1965.1.1.1"
 			traits = { NOR_shrewd_regent }
 			id=-1
@@ -174,7 +174,7 @@ characters={
 			}
 			available = {
 				NOT = {
-					has_completed_focus = NOR_send_the_king_back_to_denmark
+					always = no # BN_MISSING_FOCUS: NOR_send_the_king_back_to_denmark
 				}
 			}
 			ai_will_do = {
@@ -197,7 +197,7 @@ characters={
 			NOR_char_cw_loyalist = yes
 		}		
 		country_leader={
-			ideology=despotism
+			ideology=oligarchism
 			expire="1965.1.1.1"
 			traits = { NOR_queen_of_norway }
 			id=-1
@@ -215,7 +215,7 @@ characters={
 			NOR_char_cw_loyalist = yes
 		}
 		country_leader={
-			ideology=despotism
+			ideology=oligarchism
 			expire="1965.1.1.1"
 			id=-1
 		}
@@ -230,8 +230,8 @@ characters={
 			
 			visible = {
 				OR = {
-					has_completed_focus = NOR_the_kingdom_of_norway
-					has_completed_focus = NOR_preparing_the_return_to_norway
+					always = no # BN_MISSING_FOCUS: NOR_the_kingdom_of_norway
+					always = no # BN_MISSING_FOCUS: NOR_preparing_the_return_to_norway
 				}
 				NOT = {
 					has_global_flag = NOR_the_norwegian_king_is_dead
@@ -255,7 +255,7 @@ characters={
 			NOR_char_cw_loyalist = yes
 		}
 		country_leader={
-			ideology=despotism
+			ideology=oligarchism
 			expire="1965.1.1.1"
 			id=-1
 		}
@@ -318,8 +318,8 @@ characters={
 			}
 			available = {				
 				NOT = {
-					has_completed_focus = NOR_get_rid_of_quisling 
-					has_completed_focus = NOR_arrest_quisling
+					always = no # BN_MISSING_FOCUS: NOR_get_rid_of_quisling
+					always = no # BN_MISSING_FOCUS: NOR_arrest_quisling
 				}
 				is_country_leader = no
 			}
@@ -342,7 +342,7 @@ characters={
 			}
 			available = {
 				has_government = ultranationalism 
-				NOT = { has_completed_focus = NOR_jonas_lie_coup }
+				NOT = { always = no } # BN_MISSING_FOCUS: NOR_jonas_lie_coup
 			}
 			traits = {
 				army_chief_reform_1
@@ -421,7 +421,7 @@ characters={
 			}
 			available = {
 				OR = {
-					has_completed_focus = NOR_squash_dissent
+					always = no # BN_MISSING_FOCUS: NOR_squash_dissent
 					has_government = ultranationalism 
 				}
 			}
@@ -435,7 +435,7 @@ characters={
 			}
 			available = {
 				has_government = ultranationalism 
-				NOT = { has_completed_focus = NOR_bring_back_quisling }
+				NOT = { always = no } # BN_MISSING_FOCUS: NOR_bring_back_quisling
 			}
 			traits = {
 				army_chief_drill_2
@@ -500,8 +500,8 @@ characters={
 			available = {
 				has_government = liberalism
 				OR = {
-					has_completed_focus = NOR_vote_of_no_confidence
-					has_completed_focus = NOR_continue_nygaardsvold_government
+					always = no # BN_MISSING_FOCUS: NOR_vote_of_no_confidence
+					always = no # BN_MISSING_FOCUS: NOR_continue_nygaardsvold_government
 				}
 			}
 			traits  = {
@@ -568,7 +568,7 @@ characters={
 				NOR_AAT = yes
 			}
 			available = {
-				has_completed_focus = NOR_prosecute_the_nkp
+				always = no # BN_MISSING_FOCUS: NOR_prosecute_the_nkp
 			}
 			traits  = {
 				NOR_radical_trade_unionist
@@ -609,7 +609,7 @@ characters={
 			}
 			available = {
 				has_country_flag = NOR_trotsky_embraced
-				NOT = { has_completed_focus = NOR_compromise_with_the_nkp } 
+				NOT = { always = no } # BN_MISSING_FOCUS: NOR_compromise_with_the_nkp
 				NOT = { has_government = ultranationalism } 
 				NOT = { has_government = despotism }
 				NOR_trotsky_not_in_sov = yes 
@@ -621,10 +621,10 @@ characters={
 		}
 		corps_commander={
 			visible = {
-				has_completed_focus = NOR_a_resurgent_labor_movement
+				always = no # BN_MISSING_FOCUS: NOR_a_resurgent_labor_movement
 				has_country_flag = NOR_trotsky_embraced
 				NOT = {	
-					has_completed_focus = NOR_compromise_with_the_nkp 
+					always = no # BN_MISSING_FOCUS: NOR_compromise_with_the_nkp
 				}
 			}
 			traits={  }
@@ -686,7 +686,7 @@ characters={
 			available = {
 				OR = {
 					has_government = ultranationalism 
-					has_completed_focus = NOR_nasjonal_samling
+					always = no # BN_MISSING_FOCUS: NOR_nasjonal_samling
 				}
 			}
 			traits  = {
@@ -745,7 +745,7 @@ characters={
 				NOR_AAT = yes
 			}
 			available = {
-				has_completed_focus = NOR_approach_the_fatherland_league 
+				always = no # BN_MISSING_FOCUS: NOR_approach_the_fatherland_league
 			}
 			traits  = {
 				NOR_conservative_businessman
@@ -1660,8 +1660,8 @@ characters={
 				available = {
 					has_government = liberalism
 					OR = {
-						has_completed_focus = NOR_vote_of_no_confidence
-						has_completed_focus = NOR_continue_nygaardsvold_government
+						always = no # BN_MISSING_FOCUS: NOR_vote_of_no_confidence
+						always = no # BN_MISSING_FOCUS: NOR_continue_nygaardsvold_government
 					}
 				}
 				traits  = {

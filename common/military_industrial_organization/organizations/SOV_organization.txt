@@ -97,7 +97,7 @@ SOV_morozov_design_bureau_organization = {
 			limit = {
 				FROM = { original_tag = NOR }
 			}
-			FROM = { has_completed_focus = NOR_invite_soviet_designers }
+			FROM = { always = no } # BN_MISSING_FOCUS: NOR_invite_soviet_designers
 		}
 	}
 
@@ -117,7 +117,7 @@ SOV_morozov_design_bureau_organization = {
 		available = { #Three FROM blocs to provide two different check marks in the UI
 
 			FROM = {
-				has_completed_focus = SOV_merge_tank_and_materiel_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_tank_and_materiel_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_174_flag }
@@ -152,7 +152,7 @@ SOV_morozov_design_bureau_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_tank_and_materiel_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_tank_and_materiel_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_112_flag }
@@ -187,7 +187,7 @@ SOV_morozov_design_bureau_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_tank_and_materiel_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_tank_and_materiel_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_ural_heavy_machine_building_plant_flag }
@@ -231,7 +231,7 @@ SOV_astrov_design_bureau_organization = {
 		available = { #Two FROM blocs to provide two different check marks in the UI
 
 			FROM = {
-				has_completed_focus = SOV_merge_tank_and_materiel_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_tank_and_materiel_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_174_flag }
@@ -266,7 +266,7 @@ SOV_astrov_design_bureau_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_tank_and_materiel_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_tank_and_materiel_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_112_flag }
@@ -301,7 +301,7 @@ SOV_astrov_design_bureau_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_tank_and_materiel_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_tank_and_materiel_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_ural_heavy_machine_building_plant_flag }
@@ -369,7 +369,7 @@ SOV_okmo_organization = {
 					is_subject_of = ENG
 				}
 				#is_in_faction_with = ENG
-				NOT = { has_completed_focus = BUL_nationalization }
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 		}
 	}
@@ -390,7 +390,7 @@ SOV_okmo_organization = {
 		available = { #Two FROM blocs to provide two different check marks in the UI
 
 			FROM = {
-				has_completed_focus = SOV_merge_tank_and_materiel_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_tank_and_materiel_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_174_flag }
@@ -425,7 +425,7 @@ SOV_okmo_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_tank_and_materiel_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_tank_and_materiel_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_112_flag }
@@ -460,7 +460,7 @@ SOV_okmo_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_tank_and_materiel_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_tank_and_materiel_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_ural_heavy_machine_building_plant_flag }
@@ -514,7 +514,7 @@ SOV_mytishchy_machine_building_plant_organization = {
 		available = { #Two FROM blocs to provide two different check marks in the UI
 
 			FROM = {
-				has_completed_focus = SOV_merge_tank_and_materiel_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_tank_and_materiel_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_174_flag }
@@ -549,7 +549,7 @@ SOV_mytishchy_machine_building_plant_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_tank_and_materiel_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_tank_and_materiel_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_112_flag }
@@ -584,7 +584,7 @@ SOV_mytishchy_machine_building_plant_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_tank_and_materiel_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_tank_and_materiel_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_ural_heavy_machine_building_plant_flag }
@@ -634,7 +634,7 @@ SOV_kirov_organization = {
 		available = { #Two FROM blocs to provide two different check marks in the UI
 
 			FROM = {
-				has_completed_focus = SOV_merge_tank_and_materiel_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_tank_and_materiel_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_174_flag }
@@ -669,7 +669,7 @@ SOV_kirov_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_tank_and_materiel_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_tank_and_materiel_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_112_flag }
@@ -704,7 +704,7 @@ SOV_kirov_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_tank_and_materiel_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_tank_and_materiel_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_ural_heavy_machine_building_plant_flag }
@@ -784,7 +784,7 @@ SOV_nevskoye_design_bureau_organization = {
 					is_subject_of = ENG
 				}
 				#is_in_faction_with = ENG
-				NOT = { has_completed_focus = BUL_nationalization }
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 		}
 	}
@@ -806,7 +806,7 @@ SOV_nevskoye_design_bureau_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_naval_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_naval_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_370_flag }
@@ -854,7 +854,7 @@ SOV_nevskoye_design_bureau_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_naval_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_naval_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_370_flag }
@@ -891,7 +891,7 @@ SOV_nevskoye_design_bureau_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_naval_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_naval_plants
 			}
 			#Only exists in this MIO
 		}
@@ -928,7 +928,7 @@ SOV_rubin_design_bureau_organization = {
 			limit = {
 				FROM = { original_tag = NOR }
 			}
-			FROM = { has_completed_focus = NOR_invite_soviet_designers }
+			FROM = { always = no } # BN_MISSING_FOCUS: NOR_invite_soviet_designers
 		}
 	}
 
@@ -949,7 +949,7 @@ SOV_rubin_design_bureau_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_naval_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_naval_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_370_flag }
@@ -997,7 +997,7 @@ SOV_rubin_design_bureau_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_naval_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_naval_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_370_flag }
@@ -1036,8 +1036,8 @@ SOV_rubin_design_bureau_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_naval_plants
-				has_completed_focus = SOV_surface_warfare
+				always = no # BN_MISSING_FOCUS: SOV_merge_naval_plants
+				always = no # BN_MISSING_FOCUS: SOV_surface_warfare
 			}
 			#Only exists in this MIO
 		}
@@ -1067,8 +1067,8 @@ SOV_rubin_design_bureau_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_naval_plants
-				has_completed_focus = SOV_submarine_warfare
+				always = no # BN_MISSING_FOCUS: SOV_merge_naval_plants
+				always = no # BN_MISSING_FOCUS: SOV_submarine_warfare
 			}
 			#Only exists in this MIO
 		}
@@ -1135,7 +1135,7 @@ SOV_black_sea_shipyard_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_naval_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_naval_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_mariupol_plant_flag }
@@ -1183,7 +1183,7 @@ SOV_black_sea_shipyard_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_naval_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_naval_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_mariupol_plant_flag }
@@ -1222,8 +1222,8 @@ SOV_black_sea_shipyard_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_naval_plants
-				has_completed_focus = SOV_surface_warfare
+				always = no # BN_MISSING_FOCUS: SOV_merge_naval_plants
+				always = no # BN_MISSING_FOCUS: SOV_surface_warfare
 			}
 			#Only exists in this MIO
 		}
@@ -1253,8 +1253,8 @@ SOV_black_sea_shipyard_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_naval_plants
-				has_completed_focus = SOV_submarine_warfare
+				always = no # BN_MISSING_FOCUS: SOV_merge_naval_plants
+				always = no # BN_MISSING_FOCUS: SOV_submarine_warfare
 			}
 			#Only exists in this MIO
 		}
@@ -1316,7 +1316,7 @@ SOV_sevastopol_marine_plant_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_naval_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_naval_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_mariupol_plant_flag }
@@ -1364,7 +1364,7 @@ SOV_sevastopol_marine_plant_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_naval_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_naval_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_mariupol_plant_flag }
@@ -1401,7 +1401,7 @@ SOV_sevastopol_marine_plant_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_naval_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_naval_plants
 			}
 			#Only exists in this MIO
 		}
@@ -1474,7 +1474,7 @@ SOV_mig_design_bureau_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_aircraft_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_aircraft_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_28_flag }
@@ -1509,7 +1509,7 @@ SOV_mig_design_bureau_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_aircraft_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_aircraft_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_150_flag }
@@ -1549,7 +1549,7 @@ SOV_mig_design_bureau_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_aircraft_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_aircraft_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_vef_plant_flag }
@@ -1625,7 +1625,7 @@ SOV_ilyushin_design_bureau_organization = {
 					is_subject_of = ENG
 				}
 				#is_in_faction_with = ENG
-				NOT = { has_completed_focus = BUL_nationalization }
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 		}
 	}
@@ -1646,7 +1646,7 @@ SOV_ilyushin_design_bureau_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_aircraft_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_aircraft_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_28_flag }
@@ -1681,7 +1681,7 @@ SOV_ilyushin_design_bureau_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_aircraft_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_aircraft_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_150_flag }
@@ -1721,7 +1721,7 @@ SOV_ilyushin_design_bureau_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_aircraft_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_aircraft_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_vef_plant_flag }
@@ -1773,7 +1773,7 @@ SOV_yakovlev_design_bureau_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_aircraft_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_aircraft_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_28_flag }
@@ -1808,7 +1808,7 @@ SOV_yakovlev_design_bureau_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_aircraft_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_aircraft_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_150_flag }
@@ -1848,7 +1848,7 @@ SOV_yakovlev_design_bureau_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_aircraft_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_aircraft_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_vef_plant_flag }
@@ -1963,7 +1963,7 @@ SOV_tupolev_design_bureau_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_aircraft_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_aircraft_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_28_flag }
@@ -1998,7 +1998,7 @@ SOV_tupolev_design_bureau_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_aircraft_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_aircraft_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_150_flag }
@@ -2038,7 +2038,7 @@ SOV_tupolev_design_bureau_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_aircraft_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_aircraft_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_vef_plant_flag }
@@ -2107,7 +2107,7 @@ SOV_grabin_design_bureau_organization = {
 		IF = {
 			limit = { FROM = { original_tag = GRE } }
 			FROM = {
-				has_completed_focus = GRE_appeal_to_the_soviet_union 
+				always = no # BN_MISSING_FOCUS: GRE_appeal_to_the_soviet_union
 			}
 		}
 	}
@@ -2128,7 +2128,7 @@ SOV_grabin_design_bureau_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_tank_and_materiel_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_tank_and_materiel_plants
 			}
 			#Only exists in this MIO
 		}
@@ -2154,7 +2154,7 @@ SOV_grabin_design_bureau_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_tank_and_materiel_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_tank_and_materiel_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_nkmz_plant_flag }
@@ -2189,7 +2189,7 @@ SOV_grabin_design_bureau_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_tank_and_materiel_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_tank_and_materiel_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_magnitogorsk_metallurgical_plant_flag }
@@ -2264,7 +2264,7 @@ SOV_tula_arms_plant_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_tank_and_materiel_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_tank_and_materiel_plants
 			}
 			#Only exists in this MIO
 		}
@@ -2290,7 +2290,7 @@ SOV_tula_arms_plant_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_tank_and_materiel_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_tank_and_materiel_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_nkmz_plant_flag }
@@ -2325,7 +2325,7 @@ SOV_tula_arms_plant_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_tank_and_materiel_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_tank_and_materiel_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_magnitogorsk_metallurgical_plant_flag }
@@ -2391,14 +2391,14 @@ SOV_gaz_organization = {
 					is_subject_of = ENG
 				}
 				#is_in_faction_with = ENG
-				NOT = { has_completed_focus = BUL_nationalization }
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 		}
 		ELSE_IF = {
 			limit = {
 				FROM = { original_tag = NOR }
 			}
-			FROM = { has_completed_focus = NOR_invite_soviet_designers }
+			FROM = { always = no } # BN_MISSING_FOCUS: NOR_invite_soviet_designers
 		}
 	}
 
@@ -2418,7 +2418,7 @@ SOV_gaz_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_tank_and_materiel_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_tank_and_materiel_plants
 			}
 			#Only exists in this MIO
 		}
@@ -2444,7 +2444,7 @@ SOV_gaz_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_tank_and_materiel_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_tank_and_materiel_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_nkmz_plant_flag }
@@ -2479,7 +2479,7 @@ SOV_gaz_organization = {
 		available = {
 
 			FROM = {
-				has_completed_focus = SOV_merge_tank_and_materiel_plants
+				always = no # BN_MISSING_FOCUS: SOV_merge_tank_and_materiel_plants
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_magnitogorsk_metallurgical_plant_flag }

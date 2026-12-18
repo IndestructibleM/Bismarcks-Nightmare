@@ -54,7 +54,7 @@ characters={
 				}
 			}
 			country_leader={
-				ideology=despotism
+				ideology=oligarchism
 				expire="1965.1.1.1"
 				id=-1
 			}
@@ -111,7 +111,7 @@ characters={
 				}
 			}
 			country_leader = {
-				ideology = despotism
+				ideology = oligarchism
 				expire="1965.1.1.1"
 				traits = { 
 					arkhigos
@@ -972,7 +972,7 @@ characters={
 		}
 
 		country_leader={
-			ideology=liberalism
+			ideology=conservatism
 			traits={ ethnarch }
 			expire="1965.1.1.1"
 			id=-1
@@ -1286,7 +1286,7 @@ characters={
 			available = {
 				OR = {
 					has_government = ultranationalism 
-					has_completed_focus = GRE_recruit_the_fascists 
+					always = no # BN_MISSING_FOCUS: GRE_recruit_the_fascists
 				}
 			}
 			traits = {
@@ -1532,7 +1532,7 @@ characters={
 				has_dlc = "Battle for the Bosporus"
 			}
 			available = {
-				has_completed_focus = GRE_fiscal_responsibility 
+				always = no # BN_MISSING_FOCUS: GRE_fiscal_responsibility
 				NOT = {
 					OR = {
 						has_government = communism 

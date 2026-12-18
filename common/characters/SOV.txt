@@ -40,7 +40,7 @@ characters = {
 			}
 		}
 		country_leader = {
-			ideology = despotism
+			ideology = oligarchism
 			expire = "1953.3.1.1"
 			id = -1
 		}
@@ -56,7 +56,7 @@ characters = {
 			}
 		}
 		country_leader = {
-			ideology = despotism
+			ideology = oligarchism
 			expire = "1953.3.1.1"
 			id = -1
 			traits = {
@@ -72,7 +72,7 @@ characters = {
 			}
 		}
 		country_leader = {
-			ideology = despotism
+			ideology = oligarchism
 			expire = "1953.3.1.1"
 			id = -1
 		}
@@ -89,7 +89,7 @@ characters = {
 			}
 		}
 		country_leader = {
-			ideology = despotism
+			ideology = oligarchism
 			expire = "1953.3.1.1"
 			id = -1
 			traits = {
@@ -103,15 +103,15 @@ characters = {
 				original_tag = SOV
 			}
 			visible = {
-				has_completed_focus = SOV_beaten_but_not_defeated
+				always = no # BN_MISSING_FOCUS: SOV_beaten_but_not_defeated
 				NOT = {
-					has_completed_focus = SOV_the_third_rome
+					always = no # BN_MISSING_FOCUS: SOV_the_third_rome
 				}
 			}
 			available = {
-				has_completed_focus = SOV_the_hands_do
+				always = no # BN_MISSING_FOCUS: SOV_the_hands_do
 				NOT = {
-					has_completed_focus = SOV_the_third_rome
+					always = no # BN_MISSING_FOCUS: SOV_the_third_rome
 				}
 			}
 			traits = {
@@ -139,7 +139,7 @@ characters = {
 			}
 		}
 		country_leader = {
-			ideology = despotism
+			ideology = oligarchism
 			expire = "1953.3.1.1"
 			id = -1
 			traits = {
@@ -187,7 +187,7 @@ characters = {
 				original_tag = SOV
 			}
 			available = {
-				has_completed_focus = SOV_positive_heroism
+				always = no # BN_MISSING_FOCUS: SOV_positive_heroism
 				if = {
 					limit = {
 						has_character_flag = SOV_exiled_flag
@@ -239,7 +239,7 @@ characters = {
 				}
 			}
 			available = {
-				has_completed_focus = SOV_positive_heroism
+				always = no # BN_MISSING_FOCUS: SOV_positive_heroism
 				if = {
 					limit = {
 						has_character_flag = SOV_exiled_flag
@@ -1807,7 +1807,7 @@ characters = {
 			legacy_id = 0
 			visible = {
 				NOT = { has_character_flag = SOV_exiled_flag }
-				has_completed_focus = SOV_organization_of_the_partisans
+				always = no # BN_MISSING_FOCUS: SOV_organization_of_the_partisans
 			}
 		}
 	}
@@ -1831,7 +1831,7 @@ characters = {
 			legacy_id = 0
 			visible = {
 				NOT = { has_character_flag = SOV_exiled_flag }
-				has_completed_focus = SOV_organization_of_the_partisans
+				always = no # BN_MISSING_FOCUS: SOV_organization_of_the_partisans
 			}
 		}
 	}
@@ -1855,7 +1855,7 @@ characters = {
 			legacy_id = 0
 			visible = {
 				NOT = { has_character_flag = SOV_exiled_flag }
-				has_completed_focus = SOV_restore_cossack_units
+				always = no # BN_MISSING_FOCUS: SOV_restore_cossack_units
 			}
 		}
 	}
@@ -1879,7 +1879,7 @@ characters = {
 			legacy_id = 0
 			visible = {
 				NOT = { has_character_flag = SOV_exiled_flag }
-				has_completed_focus = SOV_the_glory_of_the_red_army
+				always = no # BN_MISSING_FOCUS: SOV_the_glory_of_the_red_army
 			}
 		}
 	}
@@ -1930,7 +1930,7 @@ characters = {
 			logistics_skill = 1
 			visible = {
 				NOT = { has_character_flag = SOV_exiled_flag }
-				ROOT = { has_completed_focus = SOV_beaten_but_not_defeated }
+				ROOT = { always = no } # BN_MISSING_FOCUS: SOV_beaten_but_not_defeated
 			}
 		}
 	}
@@ -1954,7 +1954,7 @@ characters = {
 			logistics_skill = 1
 			visible = {
 				NOT = { has_character_flag = SOV_exiled_flag }
-				ROOT = { has_completed_focus = SOV_beaten_but_not_defeated }
+				ROOT = { always = no } # BN_MISSING_FOCUS: SOV_beaten_but_not_defeated
 			}
 		}
 	}
@@ -1976,7 +1976,7 @@ characters = {
 			logistics_skill = 3
 			visible = {
 				NOT = { has_character_flag = SOV_exiled_flag }
-				ROOT = { has_completed_focus = SOV_beaten_but_not_defeated }
+				ROOT = { always = no } # BN_MISSING_FOCUS: SOV_beaten_but_not_defeated
 			}
 		}
 	}
@@ -1998,7 +1998,7 @@ characters = {
 			logistics_skill = 1
 			visible = {
 				NOT = { has_character_flag = SOV_exiled_flag }
-				ROOT = { has_completed_focus = SOV_beaten_but_not_defeated }
+				ROOT = { always = no } # BN_MISSING_FOCUS: SOV_beaten_but_not_defeated
 			}
 		}
 	}
@@ -2020,7 +2020,7 @@ characters = {
 			logistics_skill = 2
 			visible = {
 				NOT = { has_character_flag = SOV_exiled_flag }
-				ROOT = { has_completed_focus = SOV_beaten_but_not_defeated }
+				ROOT = { always = no } # BN_MISSING_FOCUS: SOV_beaten_but_not_defeated
 			}
 		}
 	}
@@ -2042,7 +2042,7 @@ characters = {
 			logistics_skill = 1
 			visible = {
 				NOT = { has_character_flag = SOV_exiled_flag }
-				ROOT = { has_completed_focus = SOV_beaten_but_not_defeated }
+				ROOT = { always = no } # BN_MISSING_FOCUS: SOV_beaten_but_not_defeated
 			}
 		}
 	}
@@ -2200,7 +2200,7 @@ characters = {
 				}
 			}
 			available = {
-				has_completed_focus = SOV_finish_the_five_year_plan 
+				always = no # BN_MISSING_FOCUS: SOV_finish_the_five_year_plan
 			}
 			
 			traits = {
@@ -2220,14 +2220,14 @@ characters = {
 
 		allowed_civil_war = {
 			OR = {
-				has_completed_focus = SOV_the_plan_for_the_coup #Goes to right oppo if aligned via Plan for the Coup
+				always = no # BN_MISSING_FOCUS: SOV_the_plan_for_the_coup #Goes to right oppo if aligned via Plan for the Coup
 				AND = { #If not aligned by Right oppo, then stays with Stalin
 					original_tag = SOV
 					NOT = { tag = SOV }
 					NOT = {
 						any_other_country = {
 							original_tag = SOV
-							has_completed_focus = SOV_the_plan_for_the_coup
+							always = no # BN_MISSING_FOCUS: SOV_the_plan_for_the_coup
 						}
 					}
 				}
@@ -2271,14 +2271,14 @@ characters = {
 
 		allowed_civil_war = {
 			OR = {
-				has_completed_focus = SOV_the_plan_for_the_coup #Goes to right oppo if aligned via Plan for the Coup
+				always = no # BN_MISSING_FOCUS: SOV_the_plan_for_the_coup #Goes to right oppo if aligned via Plan for the Coup
 				AND = { #If not aligned by Right oppo, then stays with Stalin
 					original_tag = SOV
 					NOT = { tag = SOV }
 					NOT = {
 						any_other_country = {
 							original_tag = SOV
-							has_completed_focus = SOV_the_plan_for_the_coup
+							always = no # BN_MISSING_FOCUS: SOV_the_plan_for_the_coup
 						}
 					}
 				}
@@ -2482,7 +2482,7 @@ characters = {
 				}
 			}
 			available = {
-				has_completed_focus = SOV_policy_of_individual_security
+				always = no # BN_MISSING_FOCUS: SOV_policy_of_individual_security
 			}
 			traits = {
 				pc_for_foreign_affairs_molotov 
@@ -2513,7 +2513,7 @@ characters = {
 				}
 			}
 			available = {
-				has_completed_focus = SOV_policy_of_collective_security 
+				always = no # BN_MISSING_FOCUS: SOV_policy_of_collective_security
 			}
 			traits = {
 				pc_for_foreign_affairs_litvinov 
@@ -2569,8 +2569,8 @@ characters = {
 					has_global_flag = SOV_soviet_civil_war_over
 				}
 				OR = {
-					has_completed_focus = SOV_integrate_smirnovs_bloc
-					has_completed_focus = SOV_return_democracy_to_the_party
+					always = no # BN_MISSING_FOCUS: SOV_integrate_smirnovs_bloc
+					always = no # BN_MISSING_FOCUS: SOV_return_democracy_to_the_party
 				}
 				is_country_leader = no
 				if = {
@@ -2636,8 +2636,8 @@ characters = {
 					has_global_flag = SOV_soviet_civil_war_over
 				}
 				OR = {
-					has_completed_focus = SOV_integrate_smirnovs_bloc
-					has_completed_focus = SOV_return_democracy_to_the_party
+					always = no # BN_MISSING_FOCUS: SOV_integrate_smirnovs_bloc
+					always = no # BN_MISSING_FOCUS: SOV_return_democracy_to_the_party
 				}
 				is_country_leader = no
 				if = {
@@ -2692,8 +2692,8 @@ characters = {
 			}
 			available = {
 				OR = {
-					has_completed_focus = SOV_integrate_smirnovs_bloc
-					has_completed_focus = SOV_return_democracy_to_the_party
+					always = no # BN_MISSING_FOCUS: SOV_integrate_smirnovs_bloc
+					always = no # BN_MISSING_FOCUS: SOV_return_democracy_to_the_party
 				}
 				if = {
 					limit = {
@@ -2729,12 +2729,12 @@ characters = {
 				AND = {
 					tag = SOV
 					SOV_is_left_opposition = yes 
-					has_completed_focus = SOV_bring_old_trotskyists_back
+					always = no # BN_MISSING_FOCUS: SOV_bring_old_trotskyists_back
 				}
 				AND = {
 					tag = SOV
 					SOV_is_right_opposition = yes 
-					has_completed_focus = SOV_cooperation_against_stalin 
+					always = no # BN_MISSING_FOCUS: SOV_cooperation_against_stalin
 				}
 				AND = {
 					SOV_is_exiles = yes 
@@ -2758,11 +2758,11 @@ characters = {
 				OR = {
 					AND = {
 						SOV_is_left_opposition = yes 
-						has_completed_focus = SOV_bring_old_trotskyists_back
+						always = no # BN_MISSING_FOCUS: SOV_bring_old_trotskyists_back
 					}
 					AND = {
 						SOV_is_right_opposition = yes 
-						has_completed_focus = SOV_cooperation_against_stalin 
+						always = no # BN_MISSING_FOCUS: SOV_cooperation_against_stalin
 					}
 				}
 				if = {
@@ -2791,12 +2791,12 @@ characters = {
 				AND = {
 					tag = SOV
 					SOV_is_left_opposition = yes 
-					has_completed_focus = SOV_bring_old_trotskyists_back
+					always = no # BN_MISSING_FOCUS: SOV_bring_old_trotskyists_back
 				}
 				AND = {
 					tag = SOV
 					SOV_is_right_opposition = yes 
-					has_completed_focus = SOV_cooperation_against_stalin 
+					always = no # BN_MISSING_FOCUS: SOV_cooperation_against_stalin
 				}
 				AND = {
 					SOV_is_exiles = yes 
@@ -2821,12 +2821,12 @@ characters = {
 					AND = {
 						tag = SOV
 						SOV_is_left_opposition = yes 
-						has_completed_focus = SOV_bring_old_trotskyists_back
+						always = no # BN_MISSING_FOCUS: SOV_bring_old_trotskyists_back
 					}
 					AND = {
 						tag = SOV
 						SOV_is_right_opposition = yes 
-						has_completed_focus = SOV_cooperation_against_stalin 
+						always = no # BN_MISSING_FOCUS: SOV_cooperation_against_stalin
 					}
 				}
 				if = {
@@ -2876,7 +2876,7 @@ characters = {
 			available = {
 				OR = {
 					SOV_is_left_opposition = yes
-					has_completed_focus = SOV_return_democracy_to_the_party
+					always = no # BN_MISSING_FOCUS: SOV_return_democracy_to_the_party
 				}
 				if = {
 					limit = {
@@ -2913,7 +2913,7 @@ characters = {
 				SOV_is_right_opposition = yes 
 				AND = {
 					SOV_is_left_opposition = yes 
-					has_completed_focus = SOV_cooperation_against_stalin 
+					always = no # BN_MISSING_FOCUS: SOV_cooperation_against_stalin
 				}
 				AND = {
 					SOV_is_exiles = yes 
@@ -2939,7 +2939,7 @@ characters = {
 					SOV_is_right_opposition = yes 
 					AND = {
 						SOV_is_left_opposition = yes 
-						has_completed_focus = SOV_cooperation_against_stalin 
+						always = no # BN_MISSING_FOCUS: SOV_cooperation_against_stalin
 					}
 				}
 				is_country_leader = no
@@ -2973,7 +2973,7 @@ characters = {
 				SOV_is_right_opposition = yes 
 				AND = {
 					SOV_is_left_opposition = yes 
-					has_completed_focus = SOV_cooperation_against_stalin 
+					always = no # BN_MISSING_FOCUS: SOV_cooperation_against_stalin
 				}
 				AND = {
 					SOV_is_exiles = yes 
@@ -2998,7 +2998,7 @@ characters = {
 					SOV_is_right_opposition = yes 
 					AND = {
 						SOV_is_left_opposition = yes 
-						has_completed_focus = SOV_cooperation_against_stalin 
+						always = no # BN_MISSING_FOCUS: SOV_cooperation_against_stalin
 					}
 				}
 				is_country_leader = no
@@ -3050,7 +3050,7 @@ characters = {
 			available = {
 				OR = {
 					SOV_is_right_opposition = yes
-					has_completed_focus = SOV_return_democracy_to_the_party
+					always = no # BN_MISSING_FOCUS: SOV_return_democracy_to_the_party
 				}
 				if = {
 					limit = {
@@ -3089,8 +3089,8 @@ characters = {
 			}
 			available = {
 				OR = {
-					has_completed_focus = SOV_the_need_for_policy_changes 
-					has_completed_focus = SOV_return_democracy_to_the_party
+					always = no # BN_MISSING_FOCUS: SOV_the_need_for_policy_changes
+					always = no # BN_MISSING_FOCUS: SOV_return_democracy_to_the_party
 				}
 				if = {
 					limit = {
@@ -3140,13 +3140,13 @@ characters = {
 				}
 			}
 			available = {
-				has_completed_focus = SOV_align_the_zinovyevites
+				always = no # BN_MISSING_FOCUS: SOV_align_the_zinovyevites
 				OR = {
 					has_global_flag = SOV_soviet_civil_war
 					has_global_flag = SOV_soviet_civil_war_over
 					AND = {
-						has_completed_focus = SOV_the_plan_for_the_coup
-						has_completed_focus = SOV_coup_detat
+						always = no # BN_MISSING_FOCUS: SOV_the_plan_for_the_coup
+						always = no # BN_MISSING_FOCUS: SOV_coup_detat
 					}
 				}
 				if = {
@@ -3203,7 +3203,7 @@ characters = {
 				}
 			}
 			available = {
-				has_completed_focus = SOV_align_the_zinovyevites
+				always = no # BN_MISSING_FOCUS: SOV_align_the_zinovyevites
 				OR = {
 					has_global_flag = SOV_soviet_civil_war
 					has_global_flag = SOV_soviet_civil_war_over
@@ -3239,11 +3239,11 @@ characters = {
 			OR = {
 				AND = {
 					SOV_is_left_opposition = yes 
-					has_completed_focus = SOV_liberate_ryutin
+					always = no # BN_MISSING_FOCUS: SOV_liberate_ryutin
 				}
 				AND = {
 					SOV_is_right_opposition = yes 
-					has_completed_focus = SOV_liberate_ryutin 
+					always = no # BN_MISSING_FOCUS: SOV_liberate_ryutin
 				}
 				AND = {
 					SOV_is_exiles = yes 
@@ -3265,7 +3265,7 @@ characters = {
 				}
 			}
 			available = {
-				has_completed_focus = SOV_liberate_ryutin
+				always = no # BN_MISSING_FOCUS: SOV_liberate_ryutin
 				OR = {
 					has_global_flag = SOV_soviet_civil_war
 					has_global_flag = SOV_soviet_civil_war_over
@@ -3311,8 +3311,8 @@ characters = {
 			}
 			available = {
 				OR = {
-					has_completed_focus = SOV_patriarch_of_all_russia
-					has_completed_focus = SOV_the_declaration
+					always = no # BN_MISSING_FOCUS: SOV_patriarch_of_all_russia
+					always = no # BN_MISSING_FOCUS: SOV_the_declaration
 				}
 			}
 			traits = {
@@ -3341,10 +3341,10 @@ characters = {
 				original_tag = SOV
 			}
 			visible = {
-				has_completed_focus = SOV_beaten_but_not_defeated
+				always = no # BN_MISSING_FOCUS: SOV_beaten_but_not_defeated
 			}
 			available = {
-				has_completed_focus = SOV_return_of_the_rocor
+				always = no # BN_MISSING_FOCUS: SOV_return_of_the_rocor
 			}
 			traits = {
 				orthodox_rabblerouser
@@ -3373,10 +3373,10 @@ characters = {
 				original_tag = SOV
 			}
 			visible = {
-				has_completed_focus = SOV_beaten_but_not_defeated
+				always = no # BN_MISSING_FOCUS: SOV_beaten_but_not_defeated
 			}
 			available = {
-				has_completed_focus = SOV_the_declaration
+				always = no # BN_MISSING_FOCUS: SOV_the_declaration
 			}
 			traits = {
 				theocratic_diplomat
@@ -3405,10 +3405,10 @@ characters = {
 				original_tag = SOV
 			}
 			available = {
-				has_completed_focus = SOV_the_declaration
+				always = no # BN_MISSING_FOCUS: SOV_the_declaration
 			}
 			visible = {
-				has_completed_focus = SOV_beaten_but_not_defeated
+				always = no # BN_MISSING_FOCUS: SOV_beaten_but_not_defeated
 			}
 			traits = {
 				driver_of_the_faithful
@@ -3475,7 +3475,7 @@ characters = {
 			visible = {
 				OR = {
 					has_idea = SOV_grigory_semyonov
-					has_completed_focus = SOV_approach_semyonov
+					always = no # BN_MISSING_FOCUS: SOV_approach_semyonov
 				}
 			}
 		}
@@ -3495,13 +3495,13 @@ characters = {
 					custom_trigger_tooltip = {
 					 	tooltip = SOV_grigory_semyonov_man_tt
 					 	SOV_soviet_civil_war_not_started = yes 
-					 	NOT = { SOV = { has_completed_focus = SOV_approach_semyonov } }
+					 	NOT = { SOV = { always = no } } # BN_MISSING_FOCUS: SOV_approach_semyonov
 					}
 				}
 				
 				if = {
 					limit = { tag = SOV }
-					has_completed_focus = SOV_approach_semyonov
+					always = no # BN_MISSING_FOCUS: SOV_approach_semyonov
 				}
 				if = {
 					limit = {
@@ -3542,7 +3542,7 @@ characters = {
 				original_tag = SOV
 			}
 			available = {
-				has_completed_focus = SOV_consolidate_power
+				always = no # BN_MISSING_FOCUS: SOV_consolidate_power
 			}
 			traits = {
 				political_chameleon
@@ -3576,7 +3576,7 @@ characters = {
 				}
 			}
 			available = {
-				has_completed_focus = SOV_reconvene_the_zemsky_sobor
+				always = no # BN_MISSING_FOCUS: SOV_reconvene_the_zemsky_sobor
 				if = {
 					limit = {
 						has_character_flag = SOV_exiled_flag
@@ -3855,7 +3855,7 @@ characters = {
 			}
 		}
 		country_leader = {
-			ideology = socialism
+			ideology = democratic_socialism
 			expire = "1953.3.1.1"
 			id = -1
 		}

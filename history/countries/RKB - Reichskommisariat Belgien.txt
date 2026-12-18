@@ -17,9 +17,9 @@ set_technology = {
 	interwar_antiair = 1
 
 	naval_bomber1 = 1
-	mobile_warfare = 1
-	trade_interdiction = 1
-	formation_flying = 1
+	#mobile_warfare = 1 # BN: not a tech in 1.19
+	#trade_interdiction = 1 # BN: not a tech in 1.19
+	#formation_flying = 1 # BN: not a tech in 1.19
 	fuel_silos = 1
 	synth_oil_experiments = 1
 	oil_processing = 1
@@ -29,6 +29,9 @@ set_technology = {
 	tech_military_police2 = 1
 	
 }
+set_grand_doctrine = new_mobile_warfare
+set_grand_doctrine = new_convoy_raiding
+set_grand_doctrine = new_battlefield_support
 if = {
 	limit = {
 		NOT = { has_dlc = "By Blood Alone" }
@@ -106,18 +109,18 @@ set_convoys = 0
 		paratroopers = 1
 
 		#doctrines
-		delay = 1
-		elastic_defence = 1
-		armored_spearhead = 1
-		schwerpunk = 1
-		blitzkrieg = 1
-		convoy_interdiction_ti = 1
-		unrestricted_submarine_warfare = 1
-		raider_patrols = 1
+		#delay = 1 # BN: not a tech in 1.19
+		#elastic_defence = 1 # BN: not a tech in 1.19
+		#armored_spearhead = 1 # BN: not a tech in 1.19
+		#schwerpunk = 1 # BN: not a tech in 1.19
+		#blitzkrieg = 1 # BN: not a tech in 1.19
+		#convoy_interdiction_ti = 1 # BN: not a tech in 1.19
+		#unrestricted_submarine_warfare = 1 # BN: not a tech in 1.19
+		#raider_patrols = 1 # BN: not a tech in 1.19
 		#air
-		formation_flying = 1		
-		dive_bombing = 1
-		direct_ground_support = 1
+		#formation_flying = 1 # BN: not a tech in 1.19
+		#dive_bombing = 1 # BN: not a tech in 1.19
+		#direct_ground_support = 1 # BN: not a tech in 1.19
 
 		#electronics
 		electronic_mechanical_engineering = 1
@@ -142,6 +145,9 @@ set_convoys = 0
 		dispersed_industry4 = 1
 
 	}
+	set_grand_doctrine = new_mobile_warfare
+	set_grand_doctrine = new_convoy_raiding
+	set_grand_doctrine = new_battlefield_support
 	complete_special_project = {
 		project = sp:sp_air_radar
 	}
@@ -161,7 +167,7 @@ set_popularities = {
 	communism = 5
 }
 
-recruit_character = RKB_josef_grohe
+#recruit_character = RKB_josef_grohe # BN: character not defined
 
 add_ideas = {
 	war_economy

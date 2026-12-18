@@ -17,7 +17,7 @@ TUR_make_nice_with_the_soviets = {
 		has_dlc = "Battle for the Bosporus"
 	}
 	enable = {
-		has_completed_focus = TUR_the_batumi_accord
+		always = no # BN_MISSING_FOCUS: TUR_the_batumi_accord
 		SOV = { 
 			has_opinion	= {
 				target = ROOT

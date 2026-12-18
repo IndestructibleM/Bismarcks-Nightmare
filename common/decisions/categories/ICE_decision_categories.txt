@@ -13,7 +13,7 @@ ICE_infiltrate_the_british_isles_category = {
 	}
 
 	visible = {
-		has_completed_focus = ICE_infiltrating_the_british_isles		
+		always = no # BN_MISSING_FOCUS: ICE_infiltrating_the_british_isles
 	}
 }
 ICE_improve_the_viking_spirit = { 
@@ -29,7 +29,7 @@ ICE_improve_the_viking_spirit = {
 	}
 
 	visible = {
-		has_completed_focus = ICE_the_viking_spirit		
+		always = no # BN_MISSING_FOCUS: ICE_the_viking_spirit
 	}
 }
 

@@ -34,15 +34,15 @@ foreign_mio_decisions_category = {
 			}
 			IF = {
 				limit = { original_tag = BUL }
-				has_completed_focus = BUL_contract_foreign_companies
+				always = no # BN_MISSING_FOCUS: BUL_contract_foreign_companies
 			}
 			ELSE_IF = {
 				limit = { original_tag = HUN }
-				has_completed_focus = HUN_license_foreign_designs
+				always = no # BN_MISSING_FOCUS: HUN_license_foreign_designs
 			}
 			ELSE_IF = {
 				limit = { original_tag = POL }
-				has_completed_focus = POL_study_foreign_tanks
+				always = no # BN_MISSING_FOCUS: POL_study_foreign_tanks
 			}
 			ELSE = {
 				always = no 
@@ -59,7 +59,7 @@ foreign_mio_decisions_category = {
 					is_subject = no
 					is_subject_of = GER
 				}
-				has_completed_focus = HUN_trade_deal_with_germany
+				always = no # BN_MISSING_FOCUS: HUN_trade_deal_with_germany
 			}
 			IF = {
 				limit = { original_tag = BUL }
@@ -68,7 +68,7 @@ foreign_mio_decisions_category = {
 					is_subject_of = GER
 				}
 				#is_in_faction_with = GER
-				NOT = { has_completed_focus = BUL_nationalization }
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 			IF = {
 				limit = { original_tag = POL }
@@ -78,8 +78,8 @@ foreign_mio_decisions_category = {
 				}
 				#is_in_faction_with = GER
 				OR = {
-					has_completed_focus = POL_seek_german_alignment
-					has_completed_focus = POL_beck_ribbentrop
+					always = no # BN_MISSING_FOCUS: POL_seek_german_alignment
+					always = no # BN_MISSING_FOCUS: POL_beck_ribbentrop
 				}
 			}
 		}
@@ -155,7 +155,7 @@ foreign_mio_decisions_category = {
 			}
 			IF = {
 				limit = { original_tag = POL }
-				has_completed_focus = POL_fighter_modernisation
+				always = no # BN_MISSING_FOCUS: POL_fighter_modernisation
 			}
 			ELSE = {
 				always = no 
@@ -174,8 +174,8 @@ foreign_mio_decisions_category = {
 				}
 				#is_in_faction_with = GER
 				OR = {
-					has_completed_focus = POL_seek_german_alignment
-					has_completed_focus = POL_beck_ribbentrop
+					always = no # BN_MISSING_FOCUS: POL_seek_german_alignment
+					always = no # BN_MISSING_FOCUS: POL_beck_ribbentrop
 				}
 			}
 		}
@@ -228,11 +228,11 @@ foreign_mio_decisions_category = {
 			}
 			IF = {
 				limit = { original_tag = BUL }
-				has_completed_focus = BUL_contract_foreign_companies
+				always = no # BN_MISSING_FOCUS: BUL_contract_foreign_companies
 			}
 			ELSE_IF = {
 				limit = { original_tag = HUN }
-				has_completed_focus = HUN_license_foreign_designs
+				always = no # BN_MISSING_FOCUS: HUN_license_foreign_designs
 			}
 			ELSE = {
 				always = no 
@@ -249,7 +249,7 @@ foreign_mio_decisions_category = {
 					is_subject = no
 					is_subject_of = GER
 				}
-				has_completed_focus = HUN_trade_deal_with_germany
+				always = no # BN_MISSING_FOCUS: HUN_trade_deal_with_germany
 			}
 			IF = {
 				limit = { original_tag = BUL }
@@ -258,7 +258,7 @@ foreign_mio_decisions_category = {
 					is_subject_of = GER
 				}
 				#is_in_faction_with = GER
-				NOT = { has_completed_focus = BUL_nationalization }
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 		}
 
@@ -340,15 +340,15 @@ foreign_mio_decisions_category = {
 			}
 			IF = {
 				limit = { original_tag = BUL }
-				has_completed_focus = BUL_contract_foreign_companies
+				always = no # BN_MISSING_FOCUS: BUL_contract_foreign_companies
 			}
 			ELSE_IF = {
 				limit = { original_tag = HUN }
-				has_completed_focus = HUN_license_foreign_designs
+				always = no # BN_MISSING_FOCUS: HUN_license_foreign_designs
 			}
 			ELSE_IF = {
 				limit = { original_tag = POL }
-				has_completed_focus = POL_air_modernisations_programme
+				always = no # BN_MISSING_FOCUS: POL_air_modernisations_programme
 			}
 			ELSE = {
 				always = no 
@@ -365,7 +365,7 @@ foreign_mio_decisions_category = {
 					is_subject = no
 					is_subject_of = GER
 				}
-				has_completed_focus = HUN_trade_deal_with_germany
+				always = no # BN_MISSING_FOCUS: HUN_trade_deal_with_germany
 			}
 			IF = {
 				limit = { original_tag = BUL }
@@ -374,7 +374,7 @@ foreign_mio_decisions_category = {
 					is_subject_of = GER
 				}
 				#is_in_faction_with = GER
-				NOT = { has_completed_focus = BUL_nationalization }
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 			IF = {
 				limit = { original_tag = POL }
@@ -384,8 +384,8 @@ foreign_mio_decisions_category = {
 				}
 				#is_in_faction_with = GER
 				OR = {
-					has_completed_focus = POL_seek_german_alignment
-					has_completed_focus = POL_beck_ribbentrop
+					always = no # BN_MISSING_FOCUS: POL_seek_german_alignment
+					always = no # BN_MISSING_FOCUS: POL_beck_ribbentrop
 				}
 			}
 		}
@@ -440,11 +440,11 @@ foreign_mio_decisions_category = {
 			}
 			IF = {
 				limit = { original_tag = BUL }
-				has_completed_focus = BUL_contract_foreign_companies
+				always = no # BN_MISSING_FOCUS: BUL_contract_foreign_companies
 			}
 			ELSE_IF = {
 				limit = { original_tag = HUN }
-				has_completed_focus = HUN_license_foreign_designs
+				always = no # BN_MISSING_FOCUS: HUN_license_foreign_designs
 			}
 			ELSE = {
 				always = no 
@@ -461,7 +461,7 @@ foreign_mio_decisions_category = {
 					is_subject = no
 					is_subject_of = GER
 				}
-				has_completed_focus = HUN_trade_deal_with_germany
+				always = no # BN_MISSING_FOCUS: HUN_trade_deal_with_germany
 			}
 			IF = {
 				limit = { original_tag = BUL }
@@ -470,7 +470,7 @@ foreign_mio_decisions_category = {
 					is_subject_of = GER
 				}
 				#is_in_faction_with = GER
-				NOT = { has_completed_focus = BUL_nationalization }
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 		}
 
@@ -547,11 +547,11 @@ foreign_mio_decisions_category = {
 			}
 			IF = {
 				limit = { original_tag = BUL }
-				has_completed_focus = BUL_contract_foreign_companies
+				always = no # BN_MISSING_FOCUS: BUL_contract_foreign_companies
 			}
 			ELSE_IF = {
 				limit = { original_tag = HUN }
-				has_completed_focus = HUN_license_foreign_designs
+				always = no # BN_MISSING_FOCUS: HUN_license_foreign_designs
 			}
 			ELSE = {
 				always = no 
@@ -568,7 +568,7 @@ foreign_mio_decisions_category = {
 					is_subject = no
 					is_subject_of = GER
 				}
-				has_completed_focus = HUN_trade_deal_with_germany
+				always = no # BN_MISSING_FOCUS: HUN_trade_deal_with_germany
 			}
 			IF = {
 				limit = { original_tag = BUL }
@@ -577,7 +577,7 @@ foreign_mio_decisions_category = {
 					is_subject_of = GER
 				}
 				#is_in_faction_with = GER
-				NOT = { has_completed_focus = BUL_nationalization }
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 		}
 
@@ -635,15 +635,15 @@ foreign_mio_decisions_category = {
 			}
 			IF = {
 				limit = { original_tag = BUL }
-				has_completed_focus = BUL_contract_foreign_companies
+				always = no # BN_MISSING_FOCUS: BUL_contract_foreign_companies
 			}
 			ELSE_IF = {
 				limit = { original_tag = HUN }
-				has_completed_focus = HUN_license_foreign_designs
+				always = no # BN_MISSING_FOCUS: HUN_license_foreign_designs
 			}
 			ELSE_IF = {
 				limit = { original_tag = POL }
-				has_completed_focus = POL_study_foreign_tanks
+				always = no # BN_MISSING_FOCUS: POL_study_foreign_tanks
 			}
 			ELSE = {
 				always = no 
@@ -660,7 +660,7 @@ foreign_mio_decisions_category = {
 					is_subject = no
 					is_subject_of = SOV
 				}
-				has_completed_focus = HUN_the_hungarian_red_army
+				always = no # BN_MISSING_FOCUS: HUN_the_hungarian_red_army
 			}
 			IF = {
 				limit = { original_tag = BUL }
@@ -669,7 +669,7 @@ foreign_mio_decisions_category = {
 					is_subject_of = SOV
 				}
 				#is_in_faction_with = SOV
-				NOT = { has_completed_focus = BUL_nationalization }
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 			IF = {
 				limit = { original_tag = POL }
@@ -677,7 +677,7 @@ foreign_mio_decisions_category = {
 					is_subject = no
 					is_subject_of = SOV
 				}
-				has_completed_focus = POL_KPP_focus
+				always = no # BN_MISSING_FOCUS: POL_KPP_focus
 			}
 		}
 
@@ -760,17 +760,17 @@ foreign_mio_decisions_category = {
 			IF = {
 				limit = { original_tag = BUL }
 				OR = {
-					has_completed_focus = BUL_contract_foreign_companies
-					has_completed_focus = BUL_a_black_sea_fleet
+					always = no # BN_MISSING_FOCUS: BUL_contract_foreign_companies
+					always = no # BN_MISSING_FOCUS: BUL_a_black_sea_fleet
 				}
 			}
 			ELSE_IF = {
 				limit = { original_tag = HUN }
-				has_completed_focus = HUN_license_foreign_designs
+				always = no # BN_MISSING_FOCUS: HUN_license_foreign_designs
 			}
 			ELSE_IF = {
 				limit = { original_tag = POL }
-				has_completed_focus = POL_the_twin_threats
+				always = no # BN_MISSING_FOCUS: POL_the_twin_threats
 			}
 			ELSE = {
 				always = no 
@@ -787,8 +787,8 @@ foreign_mio_decisions_category = {
 					is_subject = no
 					is_subject_of = SOV
 				}
-				has_completed_focus = HUN_the_hungarian_red_army
-				has_completed_focus = HUN_dockyards
+				always = no # BN_MISSING_FOCUS: HUN_the_hungarian_red_army
+				always = no # BN_MISSING_FOCUS: HUN_dockyards
 			}
 			IF = {
 				limit = { original_tag = BUL }
@@ -797,8 +797,8 @@ foreign_mio_decisions_category = {
 					is_subject_of = SOV
 				}
 				#is_in_faction_with = SOV
-				has_completed_focus = BUL_a_black_sea_fleet
-				NOT = { has_completed_focus = BUL_nationalization }
+				always = no # BN_MISSING_FOCUS: BUL_a_black_sea_fleet
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 			IF = {
 				limit = { original_tag = POL }
@@ -806,7 +806,7 @@ foreign_mio_decisions_category = {
 					is_subject = no
 					is_subject_of = SOV
 				}
-				has_completed_focus = POL_KPP_focus
+				always = no # BN_MISSING_FOCUS: POL_KPP_focus
 			}
 		}
 
@@ -881,7 +881,7 @@ foreign_mio_decisions_category = {
 			}
 			IF = {
 				limit = { original_tag = POL }
-				has_completed_focus = POL_fighter_modernisation
+				always = no # BN_MISSING_FOCUS: POL_fighter_modernisation
 			}
 			ELSE = {
 				always = no 
@@ -898,7 +898,7 @@ foreign_mio_decisions_category = {
 					is_subject = no
 					is_subject_of = SOV
 				}
-				has_completed_focus = POL_KPP_focus
+				always = no # BN_MISSING_FOCUS: POL_KPP_focus
 			}
 		}
 
@@ -955,15 +955,15 @@ foreign_mio_decisions_category = {
 			}
 			IF = {
 				limit = { original_tag = BUL }
-				has_completed_focus = BUL_contract_foreign_companies
+				always = no # BN_MISSING_FOCUS: BUL_contract_foreign_companies
 			}
 			ELSE_IF = {
 				limit = { original_tag = HUN }
-				has_completed_focus = HUN_license_foreign_designs
+				always = no # BN_MISSING_FOCUS: HUN_license_foreign_designs
 			}
 			ELSE_IF = {
 				limit = { original_tag = POL }
-				has_completed_focus = POL_air_modernisations_programme
+				always = no # BN_MISSING_FOCUS: POL_air_modernisations_programme
 			}
 			ELSE = {
 				always = no 
@@ -980,7 +980,7 @@ foreign_mio_decisions_category = {
 					is_subject = no
 					is_subject_of = SOV
 				}
-				has_completed_focus = HUN_the_hungarian_red_army
+				always = no # BN_MISSING_FOCUS: HUN_the_hungarian_red_army
 			}
 			IF = {
 				limit = { original_tag = BUL }
@@ -989,7 +989,7 @@ foreign_mio_decisions_category = {
 					is_subject_of = SOV
 				}
 				#is_in_faction_with = SOV
-				NOT = { has_completed_focus = BUL_nationalization }
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 			IF = {
 				limit = { original_tag = POL }
@@ -997,7 +997,7 @@ foreign_mio_decisions_category = {
 					is_subject = no
 					is_subject_of = SOV
 				}
-				has_completed_focus = POL_KPP_focus
+				always = no # BN_MISSING_FOCUS: POL_KPP_focus
 			}
 		}
 
@@ -1074,11 +1074,11 @@ foreign_mio_decisions_category = {
 			}
 			IF = {
 				limit = { original_tag = BUL }
-				has_completed_focus = BUL_contract_foreign_companies
+				always = no # BN_MISSING_FOCUS: BUL_contract_foreign_companies
 			}
 			ELSE_IF = {
 				limit = { original_tag = HUN }
-				has_completed_focus = HUN_license_foreign_designs
+				always = no # BN_MISSING_FOCUS: HUN_license_foreign_designs
 			}
 			ELSE = {
 				always = no 
@@ -1095,7 +1095,7 @@ foreign_mio_decisions_category = {
 					is_subject = no
 					is_subject_of = SOV
 				}
-				has_completed_focus = HUN_the_hungarian_red_army
+				always = no # BN_MISSING_FOCUS: HUN_the_hungarian_red_army
 			}
 			IF = {
 				limit = { original_tag = BUL }
@@ -1104,7 +1104,7 @@ foreign_mio_decisions_category = {
 					is_subject_of = SOV
 				}
 				#is_in_faction_with = SOV
-				NOT = { has_completed_focus = BUL_nationalization }
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 		}
 
@@ -1187,15 +1187,15 @@ foreign_mio_decisions_category = {
 			}
 			IF = {
 				limit = { original_tag = BUL }
-				has_completed_focus = BUL_contract_foreign_companies
+				always = no # BN_MISSING_FOCUS: BUL_contract_foreign_companies
 			}
 			ELSE_IF = {
 				limit = { original_tag = HUN }
-				has_completed_focus = HUN_license_foreign_designs
+				always = no # BN_MISSING_FOCUS: HUN_license_foreign_designs
 			}
 			ELSE_IF = {
 				limit = { original_tag = POL }
-				has_completed_focus = POL_study_foreign_tanks
+				always = no # BN_MISSING_FOCUS: POL_study_foreign_tanks
 			}
 			ELSE = {
 				always = no 
@@ -1212,7 +1212,7 @@ foreign_mio_decisions_category = {
 					is_subject = no
 					is_subject_of = ENG
 				}
-				has_completed_focus = HUN_responsible_government
+				always = no # BN_MISSING_FOCUS: HUN_responsible_government
 			}
 			IF = {
 				limit = { original_tag = POL }
@@ -1221,10 +1221,10 @@ foreign_mio_decisions_category = {
 					is_subject_of = ENG
 				}
 				OR = {
-					has_completed_focus = POL_align_with_the_west
-					has_completed_focus = POL_preserve_bougoise_democracy
-					has_completed_focus = POL_trust_in_the_west
-					has_completed_focus = POL_ROM_join_allies
+					always = no # BN_MISSING_FOCUS: POL_align_with_the_west
+					always = no # BN_MISSING_FOCUS: POL_preserve_bougoise_democracy
+					always = no # BN_MISSING_FOCUS: POL_trust_in_the_west
+					always = no # BN_MISSING_FOCUS: POL_ROM_join_allies
 				}
 			}
 			IF = {
@@ -1234,7 +1234,7 @@ foreign_mio_decisions_category = {
 					is_subject_of = ENG
 				}
 				#is_in_faction_with = ENG
-				NOT = { has_completed_focus = BUL_nationalization }
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 		}
 
@@ -1317,17 +1317,17 @@ foreign_mio_decisions_category = {
 			IF = {
 				limit = { original_tag = BUL }
 				OR = {
-					has_completed_focus = BUL_contract_foreign_companies
-					has_completed_focus = BUL_a_black_sea_fleet
+					always = no # BN_MISSING_FOCUS: BUL_contract_foreign_companies
+					always = no # BN_MISSING_FOCUS: BUL_a_black_sea_fleet
 				}
 			}
 			ELSE_IF = {
 				limit = { original_tag = HUN }
-				has_completed_focus = HUN_license_foreign_designs
+				always = no # BN_MISSING_FOCUS: HUN_license_foreign_designs
 			}
 			ELSE_IF = {
 				limit = { original_tag = POL }
-				has_completed_focus = POL_the_twin_threats
+				always = no # BN_MISSING_FOCUS: POL_the_twin_threats
 			}
 			ELSE = {
 				always = no 
@@ -1344,8 +1344,8 @@ foreign_mio_decisions_category = {
 					is_subject = no
 					is_subject_of = ENG
 				}
-				has_completed_focus = HUN_responsible_government
-				has_completed_focus = HUN_dockyards
+				always = no # BN_MISSING_FOCUS: HUN_responsible_government
+				always = no # BN_MISSING_FOCUS: HUN_dockyards
 			}
 			IF = {
 				limit = { original_tag = BUL }
@@ -1354,8 +1354,8 @@ foreign_mio_decisions_category = {
 					is_subject_of = ENG
 				}
 				#is_in_faction_with = ENG
-				has_completed_focus = BUL_a_black_sea_fleet
-				NOT = { has_completed_focus = BUL_nationalization }
+				always = no # BN_MISSING_FOCUS: BUL_a_black_sea_fleet
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 			IF = {
 				limit = { original_tag = POL }
@@ -1364,10 +1364,10 @@ foreign_mio_decisions_category = {
 					is_subject_of = ENG
 				}
 				OR = {
-					has_completed_focus = POL_align_with_the_west
-					has_completed_focus = POL_preserve_bougoise_democracy
-					has_completed_focus = POL_trust_in_the_west
-					has_completed_focus = POL_ROM_join_allies
+					always = no # BN_MISSING_FOCUS: POL_align_with_the_west
+					always = no # BN_MISSING_FOCUS: POL_preserve_bougoise_democracy
+					always = no # BN_MISSING_FOCUS: POL_trust_in_the_west
+					always = no # BN_MISSING_FOCUS: POL_ROM_join_allies
 				}
 			}
 		}
@@ -1451,17 +1451,17 @@ foreign_mio_decisions_category = {
 			IF = {
 				limit = { original_tag = BUL }
 				OR = {
-					has_completed_focus = BUL_contract_foreign_companies
-					has_completed_focus = BUL_a_black_sea_fleet
+					always = no # BN_MISSING_FOCUS: BUL_contract_foreign_companies
+					always = no # BN_MISSING_FOCUS: BUL_a_black_sea_fleet
 				}
 			}
 			ELSE_IF = {
 				limit = { original_tag = HUN }
-				has_completed_focus = HUN_license_foreign_designs
+				always = no # BN_MISSING_FOCUS: HUN_license_foreign_designs
 			}
 			ELSE_IF = {
 				limit = { original_tag = POL }
-				has_completed_focus = POL_the_twin_threats
+				always = no # BN_MISSING_FOCUS: POL_the_twin_threats
 			}
 			ELSE = {
 				always = no 
@@ -1478,8 +1478,8 @@ foreign_mio_decisions_category = {
 					is_subject = no
 					is_subject_of = ENG
 				}
-				has_completed_focus = HUN_responsible_government
-				has_completed_focus = HUN_dockyards
+				always = no # BN_MISSING_FOCUS: HUN_responsible_government
+				always = no # BN_MISSING_FOCUS: HUN_dockyards
 			}
 			IF = {
 				limit = { original_tag = BUL }
@@ -1488,8 +1488,8 @@ foreign_mio_decisions_category = {
 					is_subject_of = ENG
 				}
 				#is_in_faction_with = ENG
-				has_completed_focus = BUL_a_black_sea_fleet
-				NOT = { has_completed_focus = BUL_nationalization }
+				always = no # BN_MISSING_FOCUS: BUL_a_black_sea_fleet
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 			IF = {
 				limit = { original_tag = POL }
@@ -1498,10 +1498,10 @@ foreign_mio_decisions_category = {
 					is_subject_of = ENG
 				}
 				OR = {
-					has_completed_focus = POL_align_with_the_west
-					has_completed_focus = POL_preserve_bougoise_democracy
-					has_completed_focus = POL_trust_in_the_west
-					has_completed_focus = POL_ROM_join_allies
+					always = no # BN_MISSING_FOCUS: POL_align_with_the_west
+					always = no # BN_MISSING_FOCUS: POL_preserve_bougoise_democracy
+					always = no # BN_MISSING_FOCUS: POL_trust_in_the_west
+					always = no # BN_MISSING_FOCUS: POL_ROM_join_allies
 				}
 			}
 		}
@@ -1577,7 +1577,7 @@ foreign_mio_decisions_category = {
 			}
 			IF = {
 				limit = { original_tag = POL }
-				has_completed_focus = POL_fighter_modernisation
+				always = no # BN_MISSING_FOCUS: POL_fighter_modernisation
 			}
 			ELSE = {
 				always = no 
@@ -1595,10 +1595,10 @@ foreign_mio_decisions_category = {
 					is_subject_of = ENG
 				}
 				OR = {
-					has_completed_focus = POL_align_with_the_west
-					has_completed_focus = POL_preserve_bougoise_democracy
-					has_completed_focus = POL_trust_in_the_west
-					has_completed_focus = POL_ROM_join_allies
+					always = no # BN_MISSING_FOCUS: POL_align_with_the_west
+					always = no # BN_MISSING_FOCUS: POL_preserve_bougoise_democracy
+					always = no # BN_MISSING_FOCUS: POL_trust_in_the_west
+					always = no # BN_MISSING_FOCUS: POL_ROM_join_allies
 				}
 			}
 		}
@@ -1655,15 +1655,15 @@ foreign_mio_decisions_category = {
 			}
 			IF = {
 				limit = { original_tag = BUL }
-				has_completed_focus = BUL_contract_foreign_companies
+				always = no # BN_MISSING_FOCUS: BUL_contract_foreign_companies
 			}
 			ELSE_IF = {
 				limit = { original_tag = HUN }
-				has_completed_focus = HUN_license_foreign_designs
+				always = no # BN_MISSING_FOCUS: HUN_license_foreign_designs
 			}
 			ELSE_IF = {
 				limit = { original_tag = POL }
-				has_completed_focus = POL_air_modernisations_programme
+				always = no # BN_MISSING_FOCUS: POL_air_modernisations_programme
 			}
 			ELSE = {
 				always = no 
@@ -1680,7 +1680,7 @@ foreign_mio_decisions_category = {
 					is_subject = no
 					is_subject_of = ENG
 				}
-				has_completed_focus = HUN_responsible_government
+				always = no # BN_MISSING_FOCUS: HUN_responsible_government
 			}
 			IF = {
 				limit = { original_tag = BUL }
@@ -1689,7 +1689,7 @@ foreign_mio_decisions_category = {
 					is_subject_of = ENG
 				}
 				#is_in_faction_with = ENG
-				NOT = { has_completed_focus = BUL_nationalization }
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 			IF = {
 				limit = { original_tag = POL }
@@ -1698,10 +1698,10 @@ foreign_mio_decisions_category = {
 					is_subject_of = ENG
 				}
 				OR = {
-					has_completed_focus = POL_align_with_the_west
-					has_completed_focus = POL_preserve_bougoise_democracy
-					has_completed_focus = POL_trust_in_the_west
-					has_completed_focus = POL_ROM_join_allies
+					always = no # BN_MISSING_FOCUS: POL_align_with_the_west
+					always = no # BN_MISSING_FOCUS: POL_preserve_bougoise_democracy
+					always = no # BN_MISSING_FOCUS: POL_trust_in_the_west
+					always = no # BN_MISSING_FOCUS: POL_ROM_join_allies
 				}
 			}
 		}
@@ -1780,11 +1780,11 @@ foreign_mio_decisions_category = {
 			}
 			IF = {
 				limit = { original_tag = BUL }
-				has_completed_focus = BUL_contract_foreign_companies
+				always = no # BN_MISSING_FOCUS: BUL_contract_foreign_companies
 			}
 			ELSE_IF = {
 				limit = { original_tag = HUN }
-				has_completed_focus = HUN_license_foreign_designs
+				always = no # BN_MISSING_FOCUS: HUN_license_foreign_designs
 			}
 			ELSE = {
 				always = no 
@@ -1801,7 +1801,7 @@ foreign_mio_decisions_category = {
 					is_subject = no
 					is_subject_of = ENG
 				}
-				has_completed_focus = HUN_responsible_government
+				always = no # BN_MISSING_FOCUS: HUN_responsible_government
 			}
 			IF = {
 				limit = { original_tag = BUL }
@@ -1810,7 +1810,7 @@ foreign_mio_decisions_category = {
 					is_subject_of = ENG
 				}
 				#is_in_faction_with = ENG
-				NOT = { has_completed_focus = BUL_nationalization }
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 		}
 
@@ -1894,15 +1894,15 @@ foreign_mio_decisions_category = {
 			}
 			IF = {
 				limit = { original_tag = BUL }
-				has_completed_focus = BUL_contract_foreign_companies
+				always = no # BN_MISSING_FOCUS: BUL_contract_foreign_companies
 			}
 			ELSE_IF = {
 				limit = { original_tag = HUN }
-				has_completed_focus = HUN_license_foreign_designs
+				always = no # BN_MISSING_FOCUS: HUN_license_foreign_designs
 			}
 			ELSE_IF = {
 				limit = { original_tag = POL }
-				has_completed_focus = POL_study_foreign_tanks
+				always = no # BN_MISSING_FOCUS: POL_study_foreign_tanks
 			}
 			ELSE = {
 				always = no 
@@ -1919,7 +1919,7 @@ foreign_mio_decisions_category = {
 					is_subject = no
 					is_subject_of = ITA
 				}
-				has_completed_focus = HUN_renew_the_rome_protocols
+				always = no # BN_MISSING_FOCUS: HUN_renew_the_rome_protocols
 			}
 			IF = {
 				limit = { original_tag = POL }
@@ -1927,7 +1927,7 @@ foreign_mio_decisions_category = {
 					is_subject = no
 					is_subject_of = ITA
 				}
-				has_completed_focus = POL_italian_alliance
+				always = no # BN_MISSING_FOCUS: POL_italian_alliance
 			}
 			IF = {
 				limit = { original_tag = BUL }
@@ -1936,7 +1936,7 @@ foreign_mio_decisions_category = {
 					is_subject_of = ITA
 				}
 				#is_in_faction_with = ITA
-				NOT = { has_completed_focus = BUL_nationalization }
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 		}
 
@@ -2019,17 +2019,17 @@ foreign_mio_decisions_category = {
 			IF = {
 				limit = { original_tag = BUL }
 				OR = {
-					has_completed_focus = BUL_contract_foreign_companies
-					has_completed_focus = BUL_a_black_sea_fleet
+					always = no # BN_MISSING_FOCUS: BUL_contract_foreign_companies
+					always = no # BN_MISSING_FOCUS: BUL_a_black_sea_fleet
 				}
 			}
 			ELSE_IF = {
 				limit = { original_tag = HUN }
-				has_completed_focus = HUN_license_foreign_designs
+				always = no # BN_MISSING_FOCUS: HUN_license_foreign_designs
 			}
 			ELSE_IF = {
 				limit = { original_tag = POL }
-				has_completed_focus = POL_the_twin_threats
+				always = no # BN_MISSING_FOCUS: POL_the_twin_threats
 			}
 			ELSE = {
 				always = no 
@@ -2046,8 +2046,8 @@ foreign_mio_decisions_category = {
 					is_subject = no
 					is_subject_of = ITA
 				}
-				has_completed_focus = HUN_renew_the_rome_protocols
-				has_completed_focus = HUN_dockyards
+				always = no # BN_MISSING_FOCUS: HUN_renew_the_rome_protocols
+				always = no # BN_MISSING_FOCUS: HUN_dockyards
 			}
 			IF = {
 				limit = { original_tag = BUL }
@@ -2056,8 +2056,8 @@ foreign_mio_decisions_category = {
 					is_subject_of = ITA
 				}
 				#is_in_faction_with = ITA
-				has_completed_focus = BUL_a_black_sea_fleet
-				NOT = { has_completed_focus = BUL_nationalization }
+				always = no # BN_MISSING_FOCUS: BUL_a_black_sea_fleet
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 			IF = {
 				limit = { original_tag = POL }
@@ -2065,7 +2065,7 @@ foreign_mio_decisions_category = {
 					is_subject = no
 					is_subject_of = ITA
 				}
-				has_completed_focus = POL_italian_alliance
+				always = no # BN_MISSING_FOCUS: POL_italian_alliance
 			}
 		}
 
@@ -2143,11 +2143,11 @@ foreign_mio_decisions_category = {
 			}
 			IF = {
 				limit = { original_tag = BUL }
-				has_completed_focus = BUL_contract_foreign_companies
+				always = no # BN_MISSING_FOCUS: BUL_contract_foreign_companies
 			}
 			ELSE_IF = {
 				limit = { original_tag = HUN }
-				has_completed_focus = HUN_license_foreign_designs
+				always = no # BN_MISSING_FOCUS: HUN_license_foreign_designs
 			}
 			ELSE = {
 				always = no 
@@ -2164,7 +2164,7 @@ foreign_mio_decisions_category = {
 					is_subject = no
 					is_subject_of = ITA
 				}
-				has_completed_focus = HUN_renew_the_rome_protocols
+				always = no # BN_MISSING_FOCUS: HUN_renew_the_rome_protocols
 			}
 			IF = {
 				limit = { original_tag = BUL }
@@ -2173,7 +2173,7 @@ foreign_mio_decisions_category = {
 					is_subject_of = ITA
 				}
 				#is_in_faction_with = ITA
-				NOT = { has_completed_focus = BUL_nationalization }
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 		}
 
@@ -2440,11 +2440,11 @@ foreign_mio_decisions_category = {
 			}
 			IF = {
 				limit = { original_tag = HUN }
-				has_completed_focus = HUN_license_foreign_designs
+				always = no # BN_MISSING_FOCUS: HUN_license_foreign_designs
 			}
 			ELSE_IF = {
 				limit = { original_tag = POL }
-				has_completed_focus = POL_study_foreign_tanks
+				always = no # BN_MISSING_FOCUS: POL_study_foreign_tanks
 			}
 			ELSE = {
 				always = no 
@@ -2461,7 +2461,7 @@ foreign_mio_decisions_category = {
 					is_subject = no
 					is_subject_of = FRA
 				}
-				has_completed_focus = HUN_responsible_government
+				always = no # BN_MISSING_FOCUS: HUN_responsible_government
 			}
 			IF = {
 				limit = { original_tag = POL }
@@ -2519,7 +2519,7 @@ foreign_mio_decisions_category = {
 			}
 			IF = {
 				limit = { original_tag = POL }
-				has_completed_focus = POL_fighter_modernisation
+				always = no # BN_MISSING_FOCUS: POL_fighter_modernisation
 			}
 			ELSE = {
 				always = no 
@@ -2587,11 +2587,11 @@ foreign_mio_decisions_category = {
 			}
 			IF = {
 				limit = { original_tag = HUN }
-				has_completed_focus = HUN_license_foreign_designs
+				always = no # BN_MISSING_FOCUS: HUN_license_foreign_designs
 			}
 			ELSE_IF = {
 				limit = { original_tag = POL }
-				has_completed_focus = POL_air_modernisations_programme
+				always = no # BN_MISSING_FOCUS: POL_air_modernisations_programme
 			}
 			ELSE = {
 				always = no 
@@ -2608,7 +2608,7 @@ foreign_mio_decisions_category = {
 					is_subject = no
 					is_subject_of = FRA
 				}
-				has_completed_focus = HUN_responsible_government
+				always = no # BN_MISSING_FOCUS: HUN_responsible_government
 			}
 			IF = {
 				limit = { original_tag = POL }
@@ -2663,7 +2663,7 @@ foreign_mio_decisions_category = {
 			}
 			IF = {
 				limit = { original_tag = HUN }
-				has_completed_focus = HUN_license_foreign_designs
+				always = no # BN_MISSING_FOCUS: HUN_license_foreign_designs
 			}
 			ELSE = {
 				always = no 
@@ -2680,7 +2680,7 @@ foreign_mio_decisions_category = {
 					is_subject = no
 					is_subject_of = FRA
 				}
-				has_completed_focus = HUN_responsible_government
+				always = no # BN_MISSING_FOCUS: HUN_responsible_government
 			}
 		}
 
@@ -2735,11 +2735,11 @@ foreign_mio_decisions_category = {
 			}
 			IF = {
 				limit = { original_tag = HUN }
-				has_completed_focus = HUN_license_foreign_designs
+				always = no # BN_MISSING_FOCUS: HUN_license_foreign_designs
 			}
 			ELSE_IF = {
 				limit = { original_tag = POL }
-				has_completed_focus = POL_study_foreign_tanks
+				always = no # BN_MISSING_FOCUS: POL_study_foreign_tanks
 			}
 			ELSE = {
 				always = no 
@@ -2812,7 +2812,7 @@ foreign_mio_decisions_category = {
 			}
 			IF = {
 				limit = { original_tag = HUN }
-				has_completed_focus = HUN_license_foreign_designs
+				always = no # BN_MISSING_FOCUS: HUN_license_foreign_designs
 			}
 			ELSE = {
 				always = no 
@@ -2881,11 +2881,11 @@ foreign_mio_decisions_category = {
 			}
 			IF = {
 				limit = { original_tag = HUN }
-				has_completed_focus = HUN_license_foreign_designs
+				always = no # BN_MISSING_FOCUS: HUN_license_foreign_designs
 			}
 			ELSE_IF = {
 				limit = { original_tag = POL }
-				has_completed_focus = POL_artillery_modernisation
+				always = no # BN_MISSING_FOCUS: POL_artillery_modernisation
 			}
 			ELSE = {
 				always = no 

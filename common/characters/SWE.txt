@@ -7,7 +7,7 @@ characters={
 			}
 		}
 		country_leader={
-			ideology=socialism
+			ideology=democratic_socialism
 			expire="1965.1.1.1"
 			id=-1
 		}
@@ -33,7 +33,7 @@ characters={
 		}
 
 		country_leader={
-			ideology=socialism
+			ideology=democratic_socialism
 			expire="1965.1.1.1"
 			id=-1
 			traits = { SWE_high_defense_budget }
@@ -65,7 +65,7 @@ characters={
 						if = {
 							limit = {
 								FIN = {
-									NOT = { has_completed_focus = FIN_approach_the_soviets }
+									NOT = { always = no } # BN_MISSING_FOCUS: FIN_approach_the_soviets
 								}
 							}
 							SWE = { add_ideas =  SWE_committee_against_the_finnish_white_terror_idea } 
@@ -111,7 +111,7 @@ characters={
 			}
 		}
 		country_leader={
-			ideology=liberalism
+			ideology=conservatism
 			expire="1965.1.1.1"
 			traits = { SWE_support_party_in_power SWE_rearnament_proponent } 
 			id=-1
@@ -206,7 +206,7 @@ characters={
 			}
 		}
 		country_leader={
-			ideology=liberalism
+			ideology=conservatism
 			expire="1965.1.1.1"
 			traits = { SWE_minor_opposition_party_in_power minister_of_ecclesiastical_affairs } 
 			id=-1
@@ -292,10 +292,10 @@ characters={
 				SWE_minister_of_transport
 			}
 			available = {
-				has_completed_focus = SWE_infrastructure
+				always = no # BN_MISSING_FOCUS: SWE_infrastructure
 			}
 			visible = {
-				has_completed_focus = SWE_infrastructure
+				always = no # BN_MISSING_FOCUS: SWE_infrastructure
 			}
 		}
 		name=SWE_frans_severin
@@ -412,10 +412,10 @@ characters={
 				original_tag = SWE
 			}
 			visible = {
-				has_completed_focus = SWE_refuge_for_revolutionaries
+				always = no # BN_MISSING_FOCUS: SWE_refuge_for_revolutionaries
 			}
 			available = {
-				has_completed_focus = SWE_refuge_for_revolutionaries
+				always = no # BN_MISSING_FOCUS: SWE_refuge_for_revolutionaries
 			}
 			traits = { SWE_exiled_revolutionaries }
 		}
@@ -1441,7 +1441,7 @@ characters={
 			available = { 
 				is_country_leader = no
 				NOT = {
-					has_completed_focus = SWE_liquidate_the_monarchy
+					always = no # BN_MISSING_FOCUS: SWE_liquidate_the_monarchy
 				}
 			}
 			allowed  = {
@@ -1713,7 +1713,7 @@ characters={
 				original_tag  = SWE
 			}
 			available = { 
-				has_completed_focus = SWE_education_reform
+				always = no # BN_MISSING_FOCUS: SWE_education_reform
 				#OR = {
 				#	has_government = liberalism
 				#	has_government = communism
@@ -1721,7 +1721,7 @@ characters={
 			}
 
 			visible = {
-				has_completed_focus = SWE_education_reform
+				always = no # BN_MISSING_FOCUS: SWE_education_reform
 				#NOT = { has_completed_focus = SWE_reject_saltsjobaden }
 				#NOT = { has_completed_focus = SWE_prevent_a_red_dictatorship }
 			}
@@ -1761,7 +1761,7 @@ characters={
 				original_tag  = SWE
 			}
 			available = { 
-				has_completed_focus = SWE_education_reform
+				always = no # BN_MISSING_FOCUS: SWE_education_reform
 				#OR = {
 				#	has_government = liberalism
 				#	has_government = communism
@@ -1769,7 +1769,7 @@ characters={
 			}
 
 			visible = {
-				has_completed_focus = SWE_education_reform
+				always = no # BN_MISSING_FOCUS: SWE_education_reform
 				#NOT = { has_completed_focus = SWE_reject_saltsjobaden }
 				#NOT = { has_completed_focus = SWE_prevent_a_red_dictatorship }
 			}
@@ -1910,7 +1910,7 @@ characters={
 				OR = {
 					has_government = ultranationalism
 					has_government = despotism
-					has_completed_focus = SWE_the_old_enemy_stirs
+					always = no # BN_MISSING_FOCUS: SWE_the_old_enemy_stirs
 				}
 			}
 			traits = { harsh_propagandist }
@@ -1967,7 +1967,7 @@ characters={
 				OR = {
 					has_government = communism
 					AND = {
-						has_completed_focus = SWE_align_more_closely_with_the_landsorganisationen
+						always = no # BN_MISSING_FOCUS: SWE_align_more_closely_with_the_landsorganisationen
 						has_government = liberalism
 					}
 				}
@@ -1977,7 +1977,7 @@ characters={
 				OR = {
 					has_government = communism
 					AND = {
-						has_completed_focus = SWE_align_more_closely_with_the_landsorganisationen
+						always = no # BN_MISSING_FOCUS: SWE_align_more_closely_with_the_landsorganisationen
 						has_government = liberalism
 					}
 				}
@@ -2016,7 +2016,7 @@ characters={
 				OR = {
 					has_government = communism
 					AND = {
-						has_completed_focus = SWE_align_more_closely_with_the_landsorganisationen
+						always = no # BN_MISSING_FOCUS: SWE_align_more_closely_with_the_landsorganisationen
 						has_government = liberalism
 					}
 				}
@@ -2026,7 +2026,7 @@ characters={
 				OR = {
 					has_government = communism
 					AND = {
-						has_completed_focus = SWE_align_more_closely_with_the_landsorganisationen
+						always = no # BN_MISSING_FOCUS: SWE_align_more_closely_with_the_landsorganisationen
 						has_government = liberalism
 					}
 				}
@@ -2057,7 +2057,7 @@ characters={
 				OR = {
 					has_government = communism
 					AND = {
-						has_completed_focus = SWE_align_more_closely_with_the_landsorganisationen
+						always = no # BN_MISSING_FOCUS: SWE_align_more_closely_with_the_landsorganisationen
 						has_government = liberalism
 					}
 				}
@@ -2067,7 +2067,7 @@ characters={
 				OR = {
 					has_government = communism
 					AND = {
-						has_completed_focus = SWE_align_more_closely_with_the_landsorganisationen
+						always = no # BN_MISSING_FOCUS: SWE_align_more_closely_with_the_landsorganisationen
 						has_government = liberalism
 					}
 				}

@@ -61,7 +61,7 @@ fascism_on_the_rise = {
 		days_remove = 30
 
 		modifier = {
-			fascism_drift = 0.02
+			ultranationalism_drift = 0.02
 			stability_weekly = -0.03
  			political_power_gain = -0.2
 		}
@@ -629,7 +629,7 @@ democratic_on_the_rise = {
 		days_remove = 30
 
 		modifier = {
-			democratic_drift = 0.05
+			liberalism_drift = 0.05
 			stability_weekly = -0.003
  			political_power_gain = -0.2
 		}
@@ -1826,7 +1826,7 @@ political_actions = {
         }
 	
 		modifier = {
-			fascism_drift = -0.05
+			ultranationalism_drift = -0.05
 			stability_weekly = 0.007
 		}
 	
@@ -1852,13 +1852,13 @@ political_actions = {
 				add = 10
 				tag = AUS
 				ultranationalism > 0.45
-				GER = { has_completed_focus = GER_reestablish_free_elections }
+				GER = { always = no } # BN_MISSING_FOCUS: GER_reestablish_free_elections
 			}
 			modifier = {
 				add = 10
 				tag = AUS
 				ultranationalism > 0.45
-				has_completed_focus = liberty_ethos
+				always = no # BN_MISSING_FOCUS: liberty_ethos
 			}
 			modifier = {
 				factor = 0
@@ -1868,7 +1868,7 @@ political_actions = {
 			modifier = {
 				add = 10
 				original_tag = ITA
-				has_completed_focus = ITA_convene_the_grand_council
+				always = no # BN_MISSING_FOCUS: ITA_convene_the_grand_council
 				OR = {
 					ITA_is_monarchist_ai = yes
 					ITA_is_christian_democracy_ai = yes
@@ -1877,7 +1877,7 @@ political_actions = {
 			modifier = {
 				add = 40
 				original_tag = ITA
-				has_completed_focus = ITA_monarchia_d_italia
+				always = no # BN_MISSING_FOCUS: ITA_monarchia_d_italia
 			}
 		}
     }
@@ -1903,7 +1903,7 @@ political_actions = {
         }
 	
 		modifier = {
-			democratic_drift = -0.05
+			liberalism_drift = -0.05
 			stability_weekly = 0.007
 		}
 	
@@ -1996,7 +1996,7 @@ political_actions = {
 		}
 	
 		modifier = {
-			fascism_drift = -0.05
+			ultranationalism_drift = -0.05
 		}
 	
 		days_remove = -1
@@ -2066,7 +2066,7 @@ political_actions = {
 		}
 	
 		modifier = {
-			democratic_drift = -0.05
+			liberalism_drift = -0.05
 		}
 	
 		days_remove = -1
@@ -2224,9 +2224,9 @@ political_actions = {
 	
 		modifier = {
 			communism_drift = -0.01
-			fascism_drift = 0.03
-			democratic_drift = -0.01
-			neutrality_drift = -0.01
+			ultranationalism_drift = 0.03
+			liberalism_drift = -0.01
+			despotism_drift = -0.01
 		}
 	
 		days_remove = 360
@@ -2256,7 +2256,7 @@ political_actions = {
 					has_dlc = "Battle for the Bosporus"
 				}
 				NOT = {
-					has_completed_focus = TUR_privatize_the_anadolu_agency
+					always = no # BN_MISSING_FOCUS: TUR_privatize_the_anadolu_agency
 				}
 			}
 			if = {
@@ -2289,9 +2289,9 @@ political_actions = {
 		
 		modifier = {
 			communism_drift = -0.01
-			fascism_drift = -0.01
-			democratic_drift = 0.03
-			neutrality_drift = -0.01
+			ultranationalism_drift = -0.01
+			liberalism_drift = 0.03
+			despotism_drift = -0.01
 		}
 	
 		days_remove = 360
@@ -2345,9 +2345,9 @@ political_actions = {
 	
 		modifier = {
 			communism_drift = 0.03
-			fascism_drift = -0.01
-			democratic_drift = -0.01
-			neutrality_drift = -0.01
+			ultranationalism_drift = -0.01
+			liberalism_drift = -0.01
+			despotism_drift = -0.01
 		}
 	
 		days_remove = 360
@@ -2377,7 +2377,7 @@ political_actions = {
 					has_dlc = "Battle for the Bosporus"
 				}
 				NOT = {
-					has_completed_focus = TUR_privatize_the_anadolu_agency
+					always = no # BN_MISSING_FOCUS: TUR_privatize_the_anadolu_agency
 				}
 			}
 			if = {
@@ -2410,9 +2410,9 @@ political_actions = {
 	
 		modifier = {
 			communism_drift = -0.01
-			fascism_drift = -0.01
-			democratic_drift = -0.01
-			neutrality_drift = 0.03
+			ultranationalism_drift = -0.01
+			liberalism_drift = -0.01
+			despotism_drift = 0.03
 		}
 	
 		days_remove = 360

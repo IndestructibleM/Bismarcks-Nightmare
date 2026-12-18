@@ -18,8 +18,9 @@ set_technology = {
 #	naval_bomber1 = 1
 #	CAS1 = 1
 	transport = 1
-	trench_warfare = 1
+	#trench_warfare = 1 # BN: not a tech in 1.19
 }
+set_grand_doctrine = grand_battleplan
 
 set_convoys = 10
 
@@ -41,7 +42,7 @@ create_country_leader = {
 	desc = ""
 	picture = "gfx/leaders/TUS/Portrait_TUS_Pietro_Ferdinando.png"
 	expire = "1960.1.1"
-	ideology = despotism
+	ideology = oligarchism
 	traits = {
 		
 	}

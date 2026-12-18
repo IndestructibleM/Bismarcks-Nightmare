@@ -286,7 +286,7 @@ CAN_enforce_loyalty = {
 	set_country_flag = britain_enforced_our_loyalty
 	if = {
 		limit = {
-			has_completed_focus = CAN_patriation
+			always = no # BN_MISSING_FOCUS: CAN_patriation
 		}
 		complete_national_focus = CAN_strengthen_the_commonwealth_ties
 	}

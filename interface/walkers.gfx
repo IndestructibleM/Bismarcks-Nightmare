@@ -11,13 +11,13 @@ spriteTypes = {
 	spriteType = { name = "GFX_unit_walkers_light_icon_medium"								textureFile = "gfx/interface/counters/divisions_large/unit_walkers_light_icon.dds" noOfFrames = 2 }
 	spriteType = {
 		name = "GFX_unit_walkers_light_icon_small"
-		texturefile = "gfx/texticons/unit_walkers_light_icon_small.dds"
+		texturefile = "gfx/texticons/unit_light_armor_icon_small.dds" # BN: walker small texticon missing, using light armor icon
 		legacy_lazy_load = no
 		noOfFrames = 2
 	}
 	spriteType = {
 		name = "GFX_nato_unit_walkers_light_icon_small"
-		texturefile = "gfx/texticons/nato_unit_walkers_light_icon_small.dds"
+		texturefile = "gfx/texticons/nato_unit_light_armor_icon_small.dds" # BN: walker small texticon missing, using light armor icon
 		legacy_lazy_load = no
 	}
 	

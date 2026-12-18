@@ -1015,6 +1015,7 @@ technologies = {
 	}
 
 	improved_fire_control_system = {
+		start_year = 1939 # BN: added from vanilla 1.19
 
 		enable_equipment_modules = { 
 			ship_fire_control_system_2
@@ -1056,6 +1057,7 @@ technologies = {
 	}
 
 	advanced_fire_control_system = {
+		start_year = 1941 # BN: added from vanilla 1.19
 
 		enable_equipment_modules = { 
 			ship_fire_control_system_3
@@ -1705,7 +1707,7 @@ technologies = {
 			modifier = {
 				add = 50
 				PHI_SEA = yes
-				has_completed_focus = PHI_weapons_of_war
+				always = no # BN_MISSING_FOCUS: PHI_weapons_of_war
 			}
 		}
 		

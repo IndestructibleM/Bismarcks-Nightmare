@@ -49,8 +49,8 @@ ITA_colonial_management_dec_cat = {
 	
 	visible = {
 		OR = {
-			has_completed_focus = ITA_ministry_of_italian_africa
-			has_completed_focus = ITA_abolish_the_colonies
+			always = no # BN_MISSING_FOCUS: ITA_ministry_of_italian_africa
+			always = no # BN_MISSING_FOCUS: ITA_abolish_the_colonies
 		}
 	}
 }
@@ -68,7 +68,7 @@ ITA_naval_cooperation_programs_dec_cat = {
 	priority = 15
 	
 	visible = {
-		has_completed_focus = ITA_cooperation_programs
+		always = no # BN_MISSING_FOCUS: ITA_cooperation_programs
 	}
 }
 
@@ -83,8 +83,8 @@ ITA_diplomacy_balkan_decision_category = {
 	
 	visible = {
 		OR = {
-			has_completed_focus = ITA_balkan_ambition
-			has_completed_focus = ITA_potential_allies_in_the_balkans
+			always = no # BN_MISSING_FOCUS: ITA_balkan_ambition
+			always = no # BN_MISSING_FOCUS: ITA_potential_allies_in_the_balkans
 		}
 		any_country = {
 			BUL_is_balkan_nation = yes
@@ -105,7 +105,7 @@ ITA_vallo_alpino_del_littorio_dec_cat = {
 	priority = 7
 	
 	visible = {
-		has_completed_focus = ITA_vallo_alpino_del_littorio
+		always = no # BN_MISSING_FOCUS: ITA_vallo_alpino_del_littorio
 	}
 }
 

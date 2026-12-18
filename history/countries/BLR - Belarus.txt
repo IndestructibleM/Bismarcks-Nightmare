@@ -17,9 +17,11 @@ set_technology = {
 	motorised_infantry = 1
 	paratroopers = 1
 	gw_artillery = 1
-	mass_assault = 1
-	fleet_in_being = 1
+	#mass_assault = 1 # BN: not a tech in 1.19
+	#fleet_in_being = 1 # BN: not a tech in 1.19
 }
+set_grand_doctrine = mass_assault
+set_grand_doctrine = new_fleet_in_being
 if = {
 	limit = { NOT = { has_dlc = "By Blood Alone" } }
 	set_technology = {
@@ -121,7 +123,7 @@ create_country_leader = {
     desc = ""
 	picture = GFX_portrait_Adam_Stankievic
     expire = "1965.1.1"
-    ideology = socialism
+    ideology = democratic_socialism
     traits = {
         #
     }

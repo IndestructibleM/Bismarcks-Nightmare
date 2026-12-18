@@ -79,9 +79,9 @@ check_has_focus_tree_to_switch_to_fascism = {
 		AND = {
 			original_tag = SPR
 			OR = {
-				has_completed_focus = SPA_the_phalanx_ascendant
-				has_completed_focus = SPA_supremacy_of_the_communion
-				has_completed_focus = SPR_the_popular_front
+				always = no # BN_MISSING_FOCUS: SPA_the_phalanx_ascendant
+				always = no # BN_MISSING_FOCUS: SPA_supremacy_of_the_communion
+				always = no # BN_MISSING_FOCUS: SPR_the_popular_front
 			}
 			has_dlc = "La Resistance"
 		}

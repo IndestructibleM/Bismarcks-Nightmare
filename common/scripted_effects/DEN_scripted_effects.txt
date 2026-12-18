@@ -301,7 +301,7 @@ DEN_socialdemokratiet_takes_over = {
 				add_country_leader_role = {
 					promote_leader = yes
 					country_leader = {
-						ideology = socialism
+						ideology = democratic_socialism
 						expire = "1965.1.1.1"
 						traits = { DEN_socialdemokrat }
 					}
@@ -319,7 +319,7 @@ DEN_socialdemokratiet_takes_over = {
 				add_country_leader_role = {
 					promote_leader = yes
 					country_leader = {
-						ideology = socialism
+						ideology = democratic_socialism
 						expire = "1965.1.1.1"
 						traits = { DEN_socialdemokrat }
 					}
@@ -345,7 +345,7 @@ DEN_socialdemokratiet_takes_over = {
 				add_country_leader_role = {
 					promote_leader = yes
 					country_leader = {
-						ideology = socialism
+						ideology = democratic_socialism
 						expire = "1965.1.1.1"
 						traits = { DEN_socialdemokrat }
 					}
@@ -363,7 +363,7 @@ DEN_socialdemokratiet_takes_over = {
 				add_country_leader_role = {
 					promote_leader = yes
 					country_leader = {
-						ideology = socialism
+						ideology = democratic_socialism
 						expire = "1965.1.1.1"
 						traits = { DEN_socialdemokrat }
 					}
@@ -388,7 +388,7 @@ DEN_venstre_takes_over = {
 			add_country_leader_role = {
 				promote_leader = yes
 				country_leader = {
-					ideology = liberalism
+					ideology = conservatism
 					traits = { DEN_venstre }
 					expire = "1965.1.1.1"
 				}
@@ -409,7 +409,7 @@ DEN_venstre_takes_over = {
 			add_country_leader_role = {
 				promote_leader = yes
 				country_leader = {
-					ideology = liberalism
+					ideology = conservatism
 					traits = { DEN_venstre }
 					expire = "1965.1.1.1"
 				}
@@ -519,7 +519,7 @@ DEN_erik_scavenius_takes_over = {
 			add_country_leader_role = {
 				promote_leader = yes
 				country_leader = {
-					ideology = liberalism
+					ideology = conservatism
 					traits = { DEN_venstre }
 					expire = "1965.1.1.1"
 				}
@@ -540,7 +540,7 @@ DEN_erik_scavenius_takes_over = {
 			add_country_leader_role = {
 				promote_leader = yes
 				country_leader = {
-					ideology = liberalism
+					ideology = conservatism
 					traits = { DEN_venstre }
 					expire = "1965.1.1.1"
 				}
@@ -563,7 +563,7 @@ DEN_the_king_takes_over = {
 			add_country_leader_role = {
 				promote_leader = yes
 				country_leader = {
-					ideology = despotism
+					ideology = oligarchism
 					expire = "1965.1.1.1"
 					traits = { DEN_the_king }
 				}
@@ -584,7 +584,7 @@ DEN_the_king_takes_over = {
 			add_country_leader_role = {
 				promote_leader = yes
 				country_leader = {
-					ideology = despotism
+					ideology = oligarchism
 					expire = "1965.1.1.1"
 					traits = { DEN_the_king }
 				}
@@ -623,7 +623,7 @@ DEN_remove_democratic_leader = {
 		}
 		DEN_thorvald_stauning  = {
 			remove_country_leader_role = {
-			ideology = socialism
+			ideology = democratic_socialism
 			}
 		}
 	}
@@ -636,7 +636,7 @@ DEN_remove_democratic_leader = {
 		}
 		remove_country_leader_role = {
 			character = DEN_vilhelm_buhl
-			ideology = socialism
+			ideology = democratic_socialism
 		}
 	}
 	else_if = {
@@ -648,7 +648,7 @@ DEN_remove_democratic_leader = {
 		}
 		remove_country_leader_role = {
 			character = DEN_knud_kristensen
-			ideology = liberalism
+			ideology = conservatism
 		}
 	}
 	else_if = {
@@ -2174,8 +2174,8 @@ DEN_trade_deal_effects = {
 	if = { #This is to show the player that the different focuses below will modify Economic Crisis in different ways and is here purely for loc purposes
 		limit = {
 			NOT = {
-				has_completed_focus = DEN_kanslergadeforliget
-				has_completed_focus = DEN_fortify_our_borders
+				always = no # BN_MISSING_FOCUS: DEN_kanslergadeforliget
+				always = no # BN_MISSING_FOCUS: DEN_fortify_our_borders
 			}
 		}
 		custom_effect_tooltip = DEN_effects_after_fortify_our_borders_tt
@@ -2184,7 +2184,7 @@ DEN_trade_deal_effects = {
 	}
 	if = { #This is to show the player the effects after completing Fortify Our Borders
 		limit = {
-			has_completed_focus = DEN_fortify_our_borders
+			always = no # BN_MISSING_FOCUS: DEN_fortify_our_borders
 			has_dynamic_modifier = { modifier = DEN_economic_crisis_dynamic_modifier }
 		}
 		add_to_variable = { DEN_economic_crisis_neutrality_drift = -0.02 }
@@ -3595,7 +3595,7 @@ DEN_install_a_plenipotentiary = { #This is set in an event
 			create_country_leader = {
 				picture = GFX_portrait_Europe_Generic_1
 				expire = "1965.1.1"
-				ideology = despotism
+				ideology = oligarchism
 				traits = {
 					DEN_plenipotentiary
 				}	
@@ -3733,7 +3733,7 @@ DEN_independence_war_effects = {
 
 	if = {
 		limit = { #Mostly for TT purposes
-			has_completed_focus = DEN_form_the_danish_freedom_council
+			always = no # BN_MISSING_FOCUS: DEN_form_the_danish_freedom_council
 		}
 		120 = {
 			create_unit = { 

@@ -3,7 +3,7 @@ characters={
 		name=CAN_mackenzie_king
 		portraits={ civilian={ large=GFX_portrait_CAN_mackenzie_king } }
 		country_leader={
-			ideology=liberalism
+			ideology=conservatism
 			expire="1965.1.1.1"
 			id=-1
 		}
@@ -495,7 +495,7 @@ characters={
 					limit = {
 						has_dlc = "Together for Victory"
 					}
-					has_completed_focus = CAN_swastika_clubs 
+					always = no # BN_MISSING_FOCUS: CAN_swastika_clubs
 				}
 				if = {
 					limit = {
@@ -539,8 +539,8 @@ characters={
 						has_dlc = "Together for Victory"
 					}
 					OR = {
-						has_completed_focus = CAN_strengthen_the_commonwealth_ties 
-						has_completed_focus = CAN_permanent_joint_defense_board 
+						always = no # BN_MISSING_FOCUS: CAN_strengthen_the_commonwealth_ties
+						always = no # BN_MISSING_FOCUS: CAN_permanent_joint_defense_board
 					}
 				}
 				if = {
@@ -584,7 +584,7 @@ characters={
 					limit = {
 						has_dlc = "Together for Victory"
 					}
-					has_completed_focus = CAN_burn_the_royal_portraits 
+					always = no # BN_MISSING_FOCUS: CAN_burn_the_royal_portraits
 				}
 				if = {
 					limit = {
@@ -721,7 +721,7 @@ characters={
 				has_dlc = "Together for Victory"
 			}
 			available = {
-				has_completed_focus = CAN_forced_quebec_conscription 
+				always = no # BN_MISSING_FOCUS: CAN_forced_quebec_conscription
 			}
 			traits = {
 				compassionate_gentleman 
@@ -745,7 +745,7 @@ characters={
 				has_dlc = "Together for Victory"
 			}
 			available = {
-				has_completed_focus = CAN_crown_corporations 
+				always = no # BN_MISSING_FOCUS: CAN_crown_corporations
 			}
 			traits = {
 				captain_of_industry 

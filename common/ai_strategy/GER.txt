@@ -149,7 +149,7 @@ GER_submarine_ratio = {
 	}
 	abort = {
 		OR = {
-			has_completed_focus = GER_trade_interdiction
+			always = no # BN_MISSING_FOCUS: GER_trade_interdiction
 			AND = {
 				is_historical_focus_on = yes
 				date > 1940.1.1
@@ -177,9 +177,9 @@ GER_increase_submarine_ratio = {
 		OR = {
 			AND = {
 				NOT = {
-					has_completed_focus = GER_plan_z
+					always = no # BN_MISSING_FOCUS: GER_plan_z
 				}
-				has_completed_focus = GER_trade_interdiction
+				always = no # BN_MISSING_FOCUS: GER_trade_interdiction
 			}
 			AND = {
 				is_historical_focus_on = yes
@@ -192,7 +192,7 @@ GER_increase_submarine_ratio = {
 		}
 	}
 	abort = {
-		has_completed_focus = GER_plan_z
+		always = no # BN_MISSING_FOCUS: GER_plan_z
 	}
 
 	ai_strategy = {
@@ -211,9 +211,9 @@ GER_screen_ratio = {
 		OR = {
 			AND = {
 				NOT = {
-					has_completed_focus = GER_plan_z
+					always = no # BN_MISSING_FOCUS: GER_plan_z
 				}
-				has_completed_focus = GER_trade_interdiction
+				always = no # BN_MISSING_FOCUS: GER_trade_interdiction
 			}
 			AND = {
 				is_historical_focus_on = yes
@@ -226,7 +226,7 @@ GER_screen_ratio = {
 		}
 	}
 	abort = {
-		has_completed_focus = GER_plan_z
+		always = no # BN_MISSING_FOCUS: GER_plan_z
 	}
 
 	ai_strategy = {
@@ -245,7 +245,7 @@ GER_avoid_carriers = {
 		is_historical_focus_on = yes
 	}
 	abort = {
-		has_completed_focus = GER_plan_z
+		always = no # BN_MISSING_FOCUS: GER_plan_z
 	}
 	ai_strategy = {
 		type = unit_ratio
@@ -689,7 +689,7 @@ GER_war_with_poland = {
 		original_tag = GER
 	}
 	enable = {
-		has_completed_focus = GER_reassert_eastern_claims
+		always = no # BN_MISSING_FOCUS: GER_reassert_eastern_claims
 		country_exists = POL
 	}
 	abort = {
@@ -713,7 +713,7 @@ GER_danzig_or_war_preparation = {
 			progress > 0.01
 		}
 		NOT = {
-			has_completed_focus = GER_danzig_or_war
+			always = no # BN_MISSING_FOCUS: GER_danzig_or_war
 			owns_state = 85
 		}
 		country_exists = POL
@@ -723,7 +723,7 @@ GER_danzig_or_war_preparation = {
 		OR = {
 			NOT = { country_exists = POL }
 			AND = {
-				has_completed_focus = GER_danzig_or_war
+				always = no # BN_MISSING_FOCUS: GER_danzig_or_war
 				GER = { has_war_with = POL }
 			}
 			owns_state = 85
@@ -853,7 +853,7 @@ GER_war_with_soviets = {
 		original_tag = GER
 	}
 	enable = {
-		has_completed_focus = GER_war_with_the_ussr
+		always = no # BN_MISSING_FOCUS: GER_war_with_the_ussr
 		country_exists = SOV
 	}
 	abort = {
@@ -897,7 +897,7 @@ GER_italy_ally = {
 		original_tag = GER
 	}
 	enable = {
-		has_completed_focus = GER_form_rome_berlin_axis
+		always = no # BN_MISSING_FOCUS: GER_form_rome_berlin_axis
 		country_exists = ITA
 	}
 	abort = {
@@ -922,7 +922,7 @@ GER_iron_pact_italy = {
 	}
 	enable = {
 		ITA = {
-			has_completed_focus = ITA_pact_of_steel
+			always = no # BN_MISSING_FOCUS: ITA_pact_of_steel
 			exists = yes
 		}
 	}
@@ -1060,7 +1060,7 @@ GER_turkey_ally = {
 		original_tag = GER
 	}
 	enable = {
-		has_completed_focus = GER_befriend_turkey
+		always = no # BN_MISSING_FOCUS: GER_befriend_turkey
 		country_exists = TUR
 	}
 	abort = {
@@ -1085,7 +1085,7 @@ GER_spain_ally = {
 		original_tag = GER
 	}
 	enable = {
-		has_completed_focus = GER_alliance_with_spain
+		always = no # BN_MISSING_FOCUS: GER_alliance_with_spain
 		country_exists = SPR
 		SPR = { has_government = ultranationalism } # TODO Find way to detect dynamic revolter tag
 	}
@@ -1111,13 +1111,13 @@ GER_spain_ally_la_resistance = {
 		has_dlc = "La Resistance"
 	}
 	enable = {
-		has_completed_focus = GER_alliance_with_spain
+		always = no # BN_MISSING_FOCUS: GER_alliance_with_spain
 		country_exists = SPA
 	}
 	abort = {
 		OR = {
 			NOT = { country_exists = SPA }
-			SPA = { has_completed_focus = SPA_join_the_allies }
+			SPA = { always = no } # BN_MISSING_FOCUS: SPA_join_the_allies
 		}
 	}
 
@@ -1138,7 +1138,7 @@ GER_denmark_ally = {
 		original_tag = GER
 	}
 	enable = {
-		has_completed_focus = GER_utilize_the_nordliche_gesellschaft
+		always = no # BN_MISSING_FOCUS: GER_utilize_the_nordliche_gesellschaft
 		country_exists = DEN
 	}
 	abort = {
@@ -1162,7 +1162,7 @@ GER_sweden_ally = {
 		original_tag = GER
 	}
 	enable = {
-		has_completed_focus = GER_utilize_the_nordliche_gesellschaft
+		always = no # BN_MISSING_FOCUS: GER_utilize_the_nordliche_gesellschaft
 		country_exists = SWE
 	}
 	abort = {
@@ -1186,7 +1186,7 @@ GER_dutch_ally = {
 		original_tag = GER
 	}
 	enable = {
-		has_completed_focus = GER_influence_the_benelux
+		always = no # BN_MISSING_FOCUS: GER_influence_the_benelux
 		country_exists = HOL
 	}
 	abort = {
@@ -1210,7 +1210,7 @@ GER_norway_ally = {
 		original_tag = GER
 	}
 	enable = {
-		has_completed_focus = GER_utilize_the_nordliche_gesellschaft
+		always = no # BN_MISSING_FOCUS: GER_utilize_the_nordliche_gesellschaft
 		country_exists = NOR
 	}
 	abort = {
@@ -1235,8 +1235,8 @@ GER_anschluss_rejected = {
 	}
 	enable = {
 		OR = {
-			has_completed_focus = GER_anschluss
-			has_completed_focus = GER_the_austrian_question
+			always = no # BN_MISSING_FOCUS: GER_anschluss
+			always = no # BN_MISSING_FOCUS: GER_the_austrian_question
 		}
 		country_exists = AUS
 	}
@@ -1627,8 +1627,8 @@ GER_naval_role_ratios_maximum_kaiser = {
 	}
 	enable = {
 		OR = {
-			has_completed_focus = GER_rebuild_the_high_seas_fleet_ww
-			has_completed_focus = GER_rebuild_the_high_seas_fleet
+			always = no # BN_MISSING_FOCUS: GER_rebuild_the_high_seas_fleet_ww
+			always = no # BN_MISSING_FOCUS: GER_rebuild_the_high_seas_fleet
 		}
 	}
 	abort_when_not_enabled = yes
@@ -2062,7 +2062,7 @@ GER_dont_take_claims_on_POL_we_got_focus = {
 	enable = {
 		country_exists = POL
 		has_war = no
-		has_completed_focus = GER_reassert_eastern_claims
+		always = no # BN_MISSING_FOCUS: GER_reassert_eastern_claims
 	}
 
 	abort = {
@@ -2381,8 +2381,8 @@ GER_market_management_after_anschluss = {
 	enable = {
 		has_government = ultranationalism
 		OR = {
-			has_completed_focus = GER_anschluss
-			has_completed_focus = GER_anschluss
+			always = no # BN_MISSING_FOCUS: GER_anschluss
+			always = no # BN_MISSING_FOCUS: GER_anschluss
 		}
 	}
 	abort_when_not_enabled = yes
@@ -2416,7 +2416,7 @@ GER_market_management_after_sudetenland = {
 	}
 	enable = {
 		has_government = ultranationalism
-		has_completed_focus = GER_demand_sudetenland
+		always = no # BN_MISSING_FOCUS: GER_demand_sudetenland
 	}
 	abort_when_not_enabled = yes
 
@@ -2475,7 +2475,7 @@ GER_spain_scw_support_la_resistance = {
 	abort = {
 		OR = {
 			NOT = { country_exists = SPA }
-			SPA = { has_completed_focus = SPA_join_the_allies }
+			SPA = { always = no } # BN_MISSING_FOCUS: SPA_join_the_allies
 		}
 	}
 
@@ -2672,7 +2672,7 @@ GER_prepare_for_weserubung = {
 		}
 	}
 	abort = {
-		has_completed_focus = GER_operation_weserubung
+		always = no # BN_MISSING_FOCUS: GER_operation_weserubung
 		# Norway and Denmark are either defeated or have joined us (or at least not our enemies anymore)
 		NOR = {
 			OR = {
@@ -2711,13 +2711,13 @@ GER_no_no_definitely_not_planning_to_invade_norway = {
 		original_tag = GER
 	}
 	enable = {
-		has_completed_focus = GER_danzig_or_war
+		always = no # BN_MISSING_FOCUS: GER_danzig_or_war
 		POL = { has_capitulated = yes }
 	}
 	abort = {
 		OR = {
-			has_completed_focus = GER_operation_weserubung  # already at war so no need to prepare anymore
-			has_completed_focus = GER_utilize_the_nordliche_gesellschaft  # decided to befriend them instead
+			always = no # BN_MISSING_FOCUS: GER_operation_weserubung # already at war so no need to prepare anymore
+			always = no # BN_MISSING_FOCUS: GER_utilize_the_nordliche_gesellschaft # decided to befriend them instead
 			date > 1940.9.1  # just for safety, if things really go south
 		}
 	}
@@ -3227,7 +3227,7 @@ GER_tanks_in_the_snow = {
 				focus = GER_war_with_the_ussr
 				progress > 0.01
 			}
-			has_completed_focus = GER_war_with_the_ussr
+			always = no # BN_MISSING_FOCUS: GER_war_with_the_ussr
 		}
 	}
 
@@ -4241,7 +4241,7 @@ GER_sweden_joined_our_pact_so_we_are_kinda_happy = {
 		original_tag = GER
 	}
 	enable = {
-		SWE = { has_completed_focus = SWE_join_the_anti_soviet_pact }
+		SWE = { always = no } # BN_MISSING_FOCUS: SWE_join_the_anti_soviet_pact
 	}
 
 	abort = {
@@ -4270,8 +4270,8 @@ GER_dont_DOW_benelux = { #Don't try to bypass Around the Maginot!
 
 	abort = {
 		OR = {
-			has_completed_focus = GER_around_maginot
-			has_completed_focus = GER_oppose_hitler_ww
+			always = no # BN_MISSING_FOCUS: GER_around_maginot
+			always = no # BN_MISSING_FOCUS: GER_oppose_hitler_ww
 			has_war_with = HOL
 			has_war_with = BEL
 			has_war_with = LUX

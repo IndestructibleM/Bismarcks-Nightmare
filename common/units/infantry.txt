@@ -678,10 +678,11 @@ sub_units = {
 		
 		
 		need = {
-			infantry_equipment = 80 # was 100 
+			infantry_equipment = 80 # was 100
+			rations_eq = 100
 		}
 		essential = {
-			rations_eq = 100
+			rations_eq
 		}
 	}
 

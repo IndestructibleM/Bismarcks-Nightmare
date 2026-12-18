@@ -8,7 +8,7 @@ AUS_fascist_vaterlandische_leader_setup = {
 		add_country_leader_role = {
 			promote_character = yes
 			country_leader = {
-				ideology = despotism
+				ideology = oligarchism
 				expire = 1965.1.1.1
 				traits = { nazi_sympathizer } 
 			}
@@ -18,7 +18,7 @@ AUS_fascist_vaterlandische_leader_setup = {
 	AUS_kurt_schuschnigg = {
 
 		remove_country_leader_role = {
-			ideology = despotism
+			ideology = oligarchism
 		}
 
 		add_country_leader_role = {
@@ -34,7 +34,7 @@ AUS_fascist_vaterlandische_leader_setup = {
 
 	AUS_ernst_rudiger_starhemberg = {
 		remove_country_leader_role = {
-			ideology = despotism
+			ideology = oligarchism
 		}
 
 		add_country_leader_role = {
@@ -61,7 +61,7 @@ AUS_fascist_vaterlandische_leader_setup = {
 
 		add_country_leader_role = {
 			country_leader = {
-				ideology = despotism
+				ideology = oligarchism
 				expire = 1965.1.1.1 
 			}
 		}
@@ -72,7 +72,7 @@ AUS_herrenhaus_and_vf_leaders_setup = {
 
 	AUS_kurt_schuschnigg = {
 		remove_country_leader_role = {
-			ideology = despotism
+			ideology = oligarchism
 		}
 		add_country_leader_role = {
 			country_leader = {

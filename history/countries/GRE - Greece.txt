@@ -45,10 +45,11 @@ set_technology = {
 	tech_engineers = 1
 	tech_recon = 1
 	gw_artillery = 1
-	trench_warfare = 1
+	#trench_warfare = 1 # BN: not a tech in 1.19
 	fuel_silos = 1
 	synth_oil_experiments = 1
 }
+set_grand_doctrine = grand_battleplan
 if = {
 	limit = { not = { has_dlc = "Man the Guns" } }
 	set_technology = {

@@ -109,8 +109,8 @@ characters = {
 				coordination_skill = 4		
 				visible = {
 					OR = {
-						has_completed_focus = wuw_HUN_strengthen_horthys_reign
-						has_completed_focus = wuw_HUN_end_the_regency
+						always = no # BN_MISSING_FOCUS: wuw_HUN_strengthen_horthys_reign
+						always = no # BN_MISSING_FOCUS: wuw_HUN_end_the_regency
 					}
 				}		
 			}
@@ -126,7 +126,7 @@ characters = {
 				}
 
 				available = {
-					has_completed_focus = wuw_HUN_reinstate_the_navy
+					always = no # BN_MISSING_FOCUS: wuw_HUN_reinstate_the_navy
 					NOT = {
 						OR = {
 							has_government = communism
@@ -167,7 +167,7 @@ characters = {
 			}
 			
 			country_leader = {
-				ideology = despotism
+				ideology = oligarchism
 				traits = { HUN_the_habsburg_prince }
 				expire = "1965.1.1.1"
 				id = -1
@@ -193,7 +193,7 @@ characters = {
 			}
 
 			country_leader = {
-				ideology = despotism
+				ideology = oligarchism
 				traits = { HUN_the_habsburg_prince }
 				expire = "1965.1.1.1"
 				id = -1
@@ -257,8 +257,8 @@ characters = {
 			legacy_id = -1
 			visible = {
 				OR = {
-					has_completed_focus = wuw_HUN_invite_otto_to_the_throne
-					has_completed_focus = wuw_HUN_the_old_habsburg_king
+					always = no # BN_MISSING_FOCUS: wuw_HUN_invite_otto_to_the_throne
+					always = no # BN_MISSING_FOCUS: wuw_HUN_the_old_habsburg_king
 				}
 			}
 		}
@@ -296,16 +296,16 @@ characters = {
 			visible = {
 				NOT = {
 					OR = {
-						has_completed_focus = wuw_HUN_end_the_regency
-						has_completed_focus = wuw_HUN_end_the_white_terror
-						has_completed_focus = wuw_HUN_undermine_the_admiral
+						always = no # BN_MISSING_FOCUS: wuw_HUN_end_the_regency
+						always = no # BN_MISSING_FOCUS: wuw_HUN_end_the_white_terror
+						always = no # BN_MISSING_FOCUS: wuw_HUN_undermine_the_admiral
 					}
 				}
 			}
 
 			available = {	
 				AND = {
-					has_completed_focus = wuw_HUN_act_of_defense
+					always = no # BN_MISSING_FOCUS: wuw_HUN_act_of_defense
 					has_country_leader = {
 						ruling_only = yes
 						character = HUN_miklos_horthy
@@ -452,7 +452,7 @@ characters = {
 			}
 
 			country_leader = {
-				ideology = socialism
+				ideology = democratic_socialism
 				expire = "1965.1.1.1"
 				id = -1
 			}
@@ -473,7 +473,7 @@ characters = {
 			}
 			
 			country_leader = {
-				ideology = socialism
+				ideology = democratic_socialism
 				traits = { HUN_socialist_bulwark }
 				expire = "1965.1.1.1"
 				id = -1
@@ -730,7 +730,7 @@ characters = {
 					original_tag = HUN
 				}
 				available = {
-					has_completed_focus = wuw_HUN_award_military_promotions
+					always = no # BN_MISSING_FOCUS: wuw_HUN_award_military_promotions
 				}
 				traits = {
 					army_logistics_2
@@ -810,7 +810,7 @@ characters = {
 					original_tag = HUN
 				}
 				available = {
-					has_completed_focus = wuw_HUN_invest_in_ludovica_academy
+					always = no # BN_MISSING_FOCUS: wuw_HUN_invest_in_ludovica_academy
 					NOT = {
 						OR = {
 							has_government = communism
@@ -962,7 +962,7 @@ characters = {
 				}
 
 				available = {
-					has_completed_focus = wuw_HUN_make_the_magyar_legiero_known
+					always = no # BN_MISSING_FOCUS: wuw_HUN_make_the_magyar_legiero_known
 				}
 
 				traits = {
@@ -1014,7 +1014,7 @@ characters = {
 			}
 
 			available = {
-				has_completed_focus = wuw_HUN_form_the_gyorshadtest
+				always = no # BN_MISSING_FOCUS: wuw_HUN_form_the_gyorshadtest
 			}
 
 			traits = {
@@ -1342,8 +1342,8 @@ characters = {
 			legacy_id = -1
 			visible = {
 				OR = {
-					has_completed_focus = wuw_HUN_invite_otto_to_the_throne
-					has_completed_focus = wuw_HUN_the_old_habsburg_king
+					always = no # BN_MISSING_FOCUS: wuw_HUN_invite_otto_to_the_throne
+					always = no # BN_MISSING_FOCUS: wuw_HUN_the_old_habsburg_king
 				}
 			}
 		}
@@ -1374,8 +1374,8 @@ characters = {
 			legacy_id = -1
 			visible = {
 				OR = {
-					has_completed_focus = wuw_HUN_reenlist_the_sich_riflemen
-					has_completed_focus = wuw_HUN_revenge_for_the_brusilov_offensive
+					always = no # BN_MISSING_FOCUS: wuw_HUN_reenlist_the_sich_riflemen
+					always = no # BN_MISSING_FOCUS: wuw_HUN_revenge_for_the_brusilov_offensive
 				}
 			}
 		}
@@ -1403,8 +1403,8 @@ characters = {
 			legacy_id = -1
 			visible = {
 				OR = {
-					has_completed_focus = wuw_HUN_reestablish_the_rongyos_garda
-					has_completed_focus = wuw_HUN_stage_an_uprising_in_leitha
+					always = no # BN_MISSING_FOCUS: wuw_HUN_reestablish_the_rongyos_garda
+					always = no # BN_MISSING_FOCUS: wuw_HUN_stage_an_uprising_in_leitha
 				}
 			}
 		}
@@ -1432,8 +1432,8 @@ characters = {
 			legacy_id = -1
 			visible = {
 				OR = {
-					has_completed_focus = wuw_HUN_reestablish_the_rongyos_garda
-					has_completed_focus = wuw_HUN_stage_an_uprising_in_leitha
+					always = no # BN_MISSING_FOCUS: wuw_HUN_reestablish_the_rongyos_garda
+					always = no # BN_MISSING_FOCUS: wuw_HUN_stage_an_uprising_in_leitha
 				}
 			}
 		}
@@ -1503,7 +1503,7 @@ characters = {
 
 				available = {
 					OR = {
-						has_completed_focus = wuw_HUN_hold_war_games
+						always = no # BN_MISSING_FOCUS: wuw_HUN_hold_war_games
 						wuw_HUN_does_not_have_trianon = yes
 					}
 				}
@@ -1552,7 +1552,7 @@ characters = {
 						has_dlc = "Gotterdammerung"
 					}
 					OR = {
-						has_completed_focus = wuw_HUN_undercover_air_maneuvers
+						always = no # BN_MISSING_FOCUS: wuw_HUN_undercover_air_maneuvers
 						wuw_HUN_does_not_have_trianon = yes
 					}
 				}
@@ -1625,7 +1625,7 @@ characters = {
 				logistics_skill = 3
 				legacy_id = -1
 				visible = {
-					has_completed_focus = wuw_HUN_award_military_promotions
+					always = no # BN_MISSING_FOCUS: wuw_HUN_award_military_promotions
 				}
 			}
 
@@ -1640,7 +1640,7 @@ characters = {
 				}
 
 				available = {
-					has_completed_focus = wuw_HUN_invest_in_ludovica_academy
+					always = no # BN_MISSING_FOCUS: wuw_HUN_invest_in_ludovica_academy
 				}
 
 				traits = {
@@ -1777,7 +1777,7 @@ characters = {
 			}
 
 			available = {
-				has_completed_focus = wuw_HUN_sailing_the_danube
+				always = no # BN_MISSING_FOCUS: wuw_HUN_sailing_the_danube
 			}
 
 			traits = {
@@ -1902,7 +1902,7 @@ characters = {
 			}
 
 			available = {
-				has_completed_focus = wuw_HUN_make_the_magyar_legiero_known
+				always = no # BN_MISSING_FOCUS: wuw_HUN_make_the_magyar_legiero_known
 			}
 
 			traits = {
@@ -1980,7 +1980,7 @@ characters = {
 
 				available = {
 					OR = {
-						has_completed_focus = wuw_HUN_undercover_air_maneuvers
+						always = no # BN_MISSING_FOCUS: wuw_HUN_undercover_air_maneuvers
 						wuw_HUN_does_not_have_trianon = yes
 					}
 				}
@@ -2080,7 +2080,7 @@ characters = {
 				}
 
 				available = {
-					has_completed_focus = wuw_HUN_form_the_gyorshadtest
+					always = no # BN_MISSING_FOCUS: wuw_HUN_form_the_gyorshadtest
 				}
 
 				traits = {
@@ -2178,7 +2178,7 @@ characters = {
 				}
 
 				available = {
-					has_completed_focus = wuw_HUN_award_military_promotions
+					always = no # BN_MISSING_FOCUS: wuw_HUN_award_military_promotions
 				}
 
 				traits = {
@@ -2276,7 +2276,7 @@ characters = {
 				}
 
 				available = {
-					has_completed_focus = wuw_HUN_light_infantry_divisions_doctrine
+					always = no # BN_MISSING_FOCUS: wuw_HUN_light_infantry_divisions_doctrine
 				}
 
 				traits = {
@@ -2358,9 +2358,9 @@ characters = {
 				legacy_id = -1
 				visible = {
 					OR = {
-						has_completed_focus = wuw_HUN_integrate_the_volksbund
-						has_completed_focus = wuw_HUN_invite_german_investors
-						has_completed_focus = wuw_HUN_volksbund_der_deutschen_in_ungarn
+						always = no # BN_MISSING_FOCUS: wuw_HUN_integrate_the_volksbund
+						always = no # BN_MISSING_FOCUS: wuw_HUN_invite_german_investors
+						always = no # BN_MISSING_FOCUS: wuw_HUN_volksbund_der_deutschen_in_ungarn
 					}
 				}
 			}
@@ -2377,7 +2377,7 @@ characters = {
 				}
 
 				available = {
-					has_completed_focus = wuw_HUN_doctrinal_studies
+					always = no # BN_MISSING_FOCUS: wuw_HUN_doctrinal_studies
 				}
 
 				traits = {
@@ -2455,7 +2455,7 @@ characters = {
 							ruling_only = yes
 							character = HUN_franz_anton_bach
 						}	
-						has_completed_focus = wuw_HUN_volksbund_der_deutschen_in_ungarn
+						always = no # BN_MISSING_FOCUS: wuw_HUN_volksbund_der_deutschen_in_ungarn
 					}
 				}
 			}
@@ -2685,7 +2685,7 @@ characters = {
 				}
 
 				available = {
-					has_completed_focus = wuw_HUN_invest_in_ludovica_academy
+					always = no # BN_MISSING_FOCUS: wuw_HUN_invest_in_ludovica_academy
 				}
 
 				traits = {
@@ -2727,8 +2727,8 @@ characters = {
 			visible = {
 				NOT = {
 					OR = {
-						has_completed_focus = wuw_HUN_continue_the_regency
-						has_completed_focus = wuw_HUN_end_the_white_terror
+						always = no # BN_MISSING_FOCUS: wuw_HUN_continue_the_regency
+						always = no # BN_MISSING_FOCUS: wuw_HUN_end_the_white_terror
 					}
 				}
 				NOT = {
@@ -2750,7 +2750,7 @@ characters = {
 						# TODO:JA: Change this later!
 						has_dlc = "By Blood Alone"
 					}
-					has_completed_focus = wuw_HUN_end_the_regency
+					always = no # BN_MISSING_FOCUS: wuw_HUN_end_the_regency
 				}
 			}
 
@@ -2829,9 +2829,9 @@ characters = {
 				visible = {
 					NOT = {
 						OR = {
-							has_completed_focus = wuw_HUN_end_the_regency
-							has_completed_focus = wuw_HUN_end_the_white_terror
-							has_completed_focus = wuw_HUN_undermine_the_admiral
+							always = no # BN_MISSING_FOCUS: wuw_HUN_end_the_regency
+							always = no # BN_MISSING_FOCUS: wuw_HUN_end_the_white_terror
+							always = no # BN_MISSING_FOCUS: wuw_HUN_undermine_the_admiral
 						}
 					}
 				}
@@ -2843,7 +2843,7 @@ characters = {
 							has_government = liberalism
 						}
 					}
-					has_completed_focus = wuw_HUN_strengthen_horthys_reign
+					always = no # BN_MISSING_FOCUS: wuw_HUN_strengthen_horthys_reign
 				}
 
 				traits = {
@@ -2882,9 +2882,9 @@ characters = {
 			visible = {
 				NOT = {
 					OR = {
-						has_completed_focus = wuw_HUN_elect_a_fascist_king
-						has_completed_focus = wuw_HUN_continue_the_regency
-						has_completed_focus = wuw_HUN_reinstate_the_pragmatic_sanction
+						always = no # BN_MISSING_FOCUS: wuw_HUN_elect_a_fascist_king
+						always = no # BN_MISSING_FOCUS: wuw_HUN_continue_the_regency
+						always = no # BN_MISSING_FOCUS: wuw_HUN_reinstate_the_pragmatic_sanction
 					}
 				}
 			}
@@ -2899,8 +2899,8 @@ characters = {
 					}
 				}
 				OR = {
-					has_completed_focus = wuw_HUN_elect_a_democratic_king
-					has_completed_focus = wuw_HUN_elections_in_the_revolutionary_council
+					always = no # BN_MISSING_FOCUS: wuw_HUN_elect_a_democratic_king
+					always = no # BN_MISSING_FOCUS: wuw_HUN_elections_in_the_revolutionary_council
 				}
 			}
 
@@ -2999,8 +2999,8 @@ characters = {
 				visible = {
 					NOT = {
 						OR = {
-							has_completed_focus = wuw_HUN_end_the_regency
-							has_completed_focus = wuw_HUN_continue_the_regency
+							always = no # BN_MISSING_FOCUS: wuw_HUN_end_the_regency
+							always = no # BN_MISSING_FOCUS: wuw_HUN_continue_the_regency
 						}
 					}
 				}
@@ -3014,7 +3014,7 @@ characters = {
 							has_autonomy_state = autonomy_supervised_state
 						}
 					}
-					has_completed_focus = wuw_HUN_elections_in_the_revolutionary_council
+					always = no # BN_MISSING_FOCUS: wuw_HUN_elections_in_the_revolutionary_council
 				}
 
 				traits = {
@@ -3106,7 +3106,7 @@ characters = {
 						has_government = liberalism
 					}
 				}
-				has_completed_focus = wuw_HUN_devalue_the_pengo
+				always = no # BN_MISSING_FOCUS: wuw_HUN_devalue_the_pengo
 			}
 
 			traits = {
@@ -3192,7 +3192,7 @@ characters = {
 
 			visible = {
 				NOT = {
-					has_completed_focus = wuw_HUN_undermine_the_admiral
+					always = no # BN_MISSING_FOCUS: wuw_HUN_undermine_the_admiral
 				}
 			}
 
@@ -3238,17 +3238,17 @@ characters = {
 			visible = {
 				NOT = {
 					OR = {
-						has_completed_focus = wuw_HUN_restore_the_socialist_federative_republic
-						has_completed_focus = wuw_HUN_establish_the_second_republic
-						has_completed_focus = wuw_HUN_continue_the_regency
-						has_completed_focus = wuw_HUN_end_the_regency
+						always = no # BN_MISSING_FOCUS: wuw_HUN_restore_the_socialist_federative_republic
+						always = no # BN_MISSING_FOCUS: wuw_HUN_establish_the_second_republic
+						always = no # BN_MISSING_FOCUS: wuw_HUN_continue_the_regency
+						always = no # BN_MISSING_FOCUS: wuw_HUN_end_the_regency
 					}
 				}
 			}
 
 			available = {
 				has_government = communism 
-				has_completed_focus = wuw_HUN_join_the_comintern
+				always = no # BN_MISSING_FOCUS: wuw_HUN_join_the_comintern
 			}
 
 			traits = {
@@ -3286,8 +3286,8 @@ characters = {
 			visible = {
 				NOT = {
 					OR = {
-						has_completed_focus = wuw_HUN_restore_the_socialist_federative_republic
-						has_completed_focus = wuw_HUN_join_the_comintern
+						always = no # BN_MISSING_FOCUS: wuw_HUN_restore_the_socialist_federative_republic
+						always = no # BN_MISSING_FOCUS: wuw_HUN_join_the_comintern
 					}
 				}
 			}
@@ -3375,9 +3375,9 @@ characters = {
 			visible = {
 				NOT = {
 					OR = {
-						has_completed_focus = wuw_HUN_end_the_regency
-						has_completed_focus = wuw_HUN_end_the_white_terror
-						has_completed_focus = wuw_HUN_undermine_the_admiral
+						always = no # BN_MISSING_FOCUS: wuw_HUN_end_the_regency
+						always = no # BN_MISSING_FOCUS: wuw_HUN_end_the_white_terror
+						always = no # BN_MISSING_FOCUS: wuw_HUN_undermine_the_admiral
 					}
 				}
 			}
@@ -3386,7 +3386,7 @@ characters = {
 				NOT = {
 					has_government = communism
 				}
-				has_completed_focus = wuw_HUN_pass_statute_xix
+				always = no # BN_MISSING_FOCUS: wuw_HUN_pass_statute_xix
 			}
 
 			traits = {
@@ -3463,7 +3463,7 @@ characters = {
 			}
 
 			available = {
-				has_completed_focus = wuw_HUN_construct_the_arpad_line
+				always = no # BN_MISSING_FOCUS: wuw_HUN_construct_the_arpad_line
 			}
 
 			traits = {
@@ -3501,8 +3501,8 @@ characters = {
 			visible = {
 				NOT = {
 					OR = {
-						has_completed_focus = wuw_HUN_continue_the_regency
-						has_completed_focus = wuw_HUN_end_the_regency
+						always = no # BN_MISSING_FOCUS: wuw_HUN_continue_the_regency
+						always = no # BN_MISSING_FOCUS: wuw_HUN_end_the_regency
 					}
 				}
 			}
@@ -3546,8 +3546,8 @@ characters = {
 			visible = {
 				NOT = {
 					OR = {
-						has_completed_focus = wuw_HUN_continue_the_regency
-						has_completed_focus = wuw_HUN_end_the_regency
+						always = no # BN_MISSING_FOCUS: wuw_HUN_continue_the_regency
+						always = no # BN_MISSING_FOCUS: wuw_HUN_end_the_regency
 					}
 				}
 			}
@@ -3636,8 +3636,8 @@ characters = {
 			visible = {
 				NOT = {
 					OR = {
-						has_completed_focus = wuw_HUN_restore_the_socialist_federative_republic
-						has_completed_focus = wuw_HUN_join_the_comintern
+						always = no # BN_MISSING_FOCUS: wuw_HUN_restore_the_socialist_federative_republic
+						always = no # BN_MISSING_FOCUS: wuw_HUN_join_the_comintern
 					}
 				}
 			}
@@ -3684,8 +3684,8 @@ characters = {
 			visible = {
 				NOT = {
 					OR = {
-						has_completed_focus = wuw_HUN_continue_the_regency
-						has_completed_focus = wuw_HUN_end_the_regency
+						always = no # BN_MISSING_FOCUS: wuw_HUN_continue_the_regency
+						always = no # BN_MISSING_FOCUS: wuw_HUN_end_the_regency
 					}
 				}
 			}
@@ -3773,7 +3773,7 @@ characters = {
 			}
 
 			available = {
-				has_completed_focus = wuw_HUN_danuvia_submachine_guns
+				always = no # BN_MISSING_FOCUS: wuw_HUN_danuvia_submachine_guns
 			}
 
 			traits = {
@@ -3811,17 +3811,17 @@ characters = {
 			visible = {
 				NOT = {
 					OR = {
-						has_completed_focus = wuw_HUN_establish_the_second_republic
-						has_completed_focus = wuw_HUN_continue_the_regency
-						has_completed_focus = wuw_HUN_end_the_regency
+						always = no # BN_MISSING_FOCUS: wuw_HUN_establish_the_second_republic
+						always = no # BN_MISSING_FOCUS: wuw_HUN_continue_the_regency
+						always = no # BN_MISSING_FOCUS: wuw_HUN_end_the_regency
 					}
 				}
 			}
 
 			available = {
 				OR = {
-					has_completed_focus = wuw_HUN_goulash_communism
-					has_completed_focus = wuw_HUN_restore_the_socialist_federative_republic
+					always = no # BN_MISSING_FOCUS: wuw_HUN_goulash_communism
+					always = no # BN_MISSING_FOCUS: wuw_HUN_restore_the_socialist_federative_republic
 				}
 				has_government = communism
 			}
@@ -3860,14 +3860,14 @@ characters = {
 
 			visible = {
 				NOT = {
-					has_completed_focus = wuw_HUN_end_the_white_terror
+					always = no # BN_MISSING_FOCUS: wuw_HUN_end_the_white_terror
 				}
 			}
 
 			available = {
 				OR = {
-					has_completed_focus = wuw_HUN_end_the_regency
-					has_completed_focus = wuw_HUN_continue_the_regency
+					always = no # BN_MISSING_FOCUS: wuw_HUN_end_the_regency
+					always = no # BN_MISSING_FOCUS: wuw_HUN_continue_the_regency
 				}
 			}
 
@@ -3906,15 +3906,15 @@ characters = {
 			visible = {
 				NOT = {
 					OR = {
-						has_completed_focus = wuw_HUN_reinstate_the_pragmatic_sanction
-						has_completed_focus = wuw_HUN_end_the_white_terror
-						has_completed_focus = wuw_HUN_continue_the_regency
+						always = no # BN_MISSING_FOCUS: wuw_HUN_reinstate_the_pragmatic_sanction
+						always = no # BN_MISSING_FOCUS: wuw_HUN_end_the_white_terror
+						always = no # BN_MISSING_FOCUS: wuw_HUN_continue_the_regency
 					}
 				}
 			}
 
 			available = {
-				has_completed_focus = wuw_HUN_a_responsible_government
+				always = no # BN_MISSING_FOCUS: wuw_HUN_a_responsible_government
 				OR = {
 					has_government = liberalism
 					has_government = despotism
@@ -4149,8 +4149,8 @@ characters = {
 			visible = {
 				owner = {
 					OR = {
-						has_completed_focus = wuw_HUN_guarantee_religious_liberties
-						has_completed_focus = wuw_HUN_reverse_the_brain_drain
+						always = no # BN_MISSING_FOCUS: wuw_HUN_guarantee_religious_liberties
+						always = no # BN_MISSING_FOCUS: wuw_HUN_reverse_the_brain_drain
 					}
 				}
 			}
@@ -4174,8 +4174,8 @@ characters = {
 			visible = {
 				owner = {
 					OR = {
-						has_completed_focus = wuw_HUN_guarantee_religious_liberties
-						has_completed_focus = wuw_HUN_reverse_the_brain_drain
+						always = no # BN_MISSING_FOCUS: wuw_HUN_guarantee_religious_liberties
+						always = no # BN_MISSING_FOCUS: wuw_HUN_reverse_the_brain_drain
 					}
 				}
 			}
@@ -4199,8 +4199,8 @@ characters = {
 			visible = {
 				owner = {
 					OR = {
-						has_completed_focus = wuw_HUN_guarantee_religious_liberties
-						has_completed_focus = wuw_HUN_reverse_the_brain_drain
+						always = no # BN_MISSING_FOCUS: wuw_HUN_guarantee_religious_liberties
+						always = no # BN_MISSING_FOCUS: wuw_HUN_reverse_the_brain_drain
 					}
 				}
 			}
@@ -4223,7 +4223,7 @@ characters = {
 
 			visible = {
 				owner = {
-					has_completed_focus = wuw_HUN_develop_laszlo_vargas_design
+					always = no # BN_MISSING_FOCUS: wuw_HUN_develop_laszlo_vargas_design
 				}
 			}
 		}

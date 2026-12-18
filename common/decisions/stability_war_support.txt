@@ -691,7 +691,7 @@ demobilization = {
 			if = {
 				limit = { original_tag = GRE }
 				NOT = {
-					has_completed_focus = GRE_request_communist_support
+					always = no # BN_MISSING_FOCUS: GRE_request_communist_support
 				}
 			}
 
@@ -742,7 +742,7 @@ demobilization = {
 					original_tag = GRE
 				}
 				NOT = {
-					has_completed_focus = GRE_request_communist_support
+					always = no # BN_MISSING_FOCUS: GRE_request_communist_support
 				}
 			}
 		}
@@ -752,7 +752,7 @@ demobilization = {
 					original_tag = GRE
 				}
 				NOT = {
-					has_completed_focus = GRE_request_communist_support #put here in lieu of a cancel trigger
+					always = no # BN_MISSING_FOCUS: GRE_request_communist_support #put here in lieu of a cancel trigger
 				}
 			}		
 		}

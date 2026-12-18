@@ -33,7 +33,7 @@ characters = {
 		}
 
 		country_leader = {
-			ideology = liberalism
+			ideology = conservatism
 			traits = { ARG_prominent_centrist }
 			expire = "1969.1.1.1"
 			id = -1
@@ -190,7 +190,7 @@ characters = {
 				OR = {
 					is_subject = no
 					has_global_flag = COG_evolue_in_politics
-					has_completed_focus = BEL_la_belgique_et_le_congo
+					always = no # BN_MISSING_FOCUS: BEL_la_belgique_et_le_congo
 				}
 			}
 
@@ -247,7 +247,7 @@ characters = {
 			}
 
 			available = {	
-				has_completed_focus = COG_uplift_the_apostolic_vicar_of_leopoldville
+				always = no # BN_MISSING_FOCUS: COG_uplift_the_apostolic_vicar_of_leopoldville
 				NOT = { has_idea = COG_simon_kimbangu }
 			}
 
@@ -284,7 +284,7 @@ characters = {
 			}
 
 			available = {	
-				has_completed_focus = COG_formally_recognize_the_kimbanguist_church
+				always = no # BN_MISSING_FOCUS: COG_formally_recognize_the_kimbanguist_church
 				NOT = { has_idea = COG_joris_six }
 			}
 
@@ -323,14 +323,14 @@ characters = {
 			visible = {
 				OR = {
 					is_subject_of = BEL
-					has_completed_focus = CONGO_dominion_of_congo
+					always = no # BN_MISSING_FOCUS: CONGO_dominion_of_congo
 				}
 			}
 
 			available = {	
 				OR = {
 					is_subject_of = BEL
-					has_completed_focus = CONGO_dominion_of_congo
+					always = no # BN_MISSING_FOCUS: CONGO_dominion_of_congo
 				}
 			}
 
@@ -342,7 +342,7 @@ characters = {
 				base = 1.000
 				modifier = {
 					factor = 5
-					has_completed_focus = COG_promote_marcel_maquet_to_provincial_commisioner
+					always = no # BN_MISSING_FOCUS: COG_promote_marcel_maquet_to_provincial_commisioner
 				}
 			}
 			
@@ -410,7 +410,7 @@ characters = {
 			}
 
 			available = {	
-				has_completed_focus = COG_improve_colonial_lawmaking
+				always = no # BN_MISSING_FOCUS: COG_improve_colonial_lawmaking
 				is_subject = yes
 			}
 
@@ -649,7 +649,7 @@ characters = {
 							has_government = despotism
 						}
 					}
-					has_completed_focus = COG_approach_the_disfavored_mwami
+					always = no # BN_MISSING_FOCUS: COG_approach_the_disfavored_mwami
 				}
 			}
 
@@ -703,7 +703,7 @@ characters = {
 			visible = {
 				OR = {
 					is_subject = no
-					has_completed_focus = CONGO_congolese_generals
+					always = no # BN_MISSING_FOCUS: CONGO_congolese_generals
 				}
 			}
 		}
@@ -717,7 +717,7 @@ characters = {
 			available = {
 				OR = {
 					is_subject = no
-					has_completed_focus = CONGO_congolese_generals
+					always = no # BN_MISSING_FOCUS: CONGO_congolese_generals
 				}
 			}
 			traits = {
@@ -753,7 +753,7 @@ characters = {
 			visible = {
 				OR = {
 					is_subject = no
-					has_completed_focus = CONGO_congolese_generals
+					always = no # BN_MISSING_FOCUS: CONGO_congolese_generals
 				}
 			}
 		}
@@ -767,7 +767,7 @@ characters = {
 			available = {
 				OR = {
 					is_subject = no
-					has_completed_focus = CONGO_congolese_generals
+					always = no # BN_MISSING_FOCUS: CONGO_congolese_generals
 				}
 			}
 			traits = {
@@ -856,8 +856,8 @@ characters = {
 
 			available = {
 				OR = {
-					has_completed_focus = CONGO_aviation_militaire_de_la_force_publique
-					has_completed_focus = COG_force_arienne_congolaise
+					always = no # BN_MISSING_FOCUS: CONGO_aviation_militaire_de_la_force_publique
+					always = no # BN_MISSING_FOCUS: COG_force_arienne_congolaise
 				}
 			}
 
@@ -908,7 +908,7 @@ characters = {
 			available = {
 				OR = {
 					is_subject = yes
-					has_completed_focus = CONGO_dominion_of_congo
+					always = no # BN_MISSING_FOCUS: CONGO_dominion_of_congo
 				}
 				#has_completed_focus = CONGO_force_publique
 			}
@@ -989,8 +989,8 @@ characters = {
 			visible = {
 				OR = {
 					is_subject = yes
-					has_completed_focus = CONGO_overseas_department_of_belgium
-					has_completed_focus = CONGO_dominion_of_congo
+					always = no # BN_MISSING_FOCUS: CONGO_overseas_department_of_belgium
+					always = no # BN_MISSING_FOCUS: CONGO_dominion_of_congo
 				}
 			}
 		}
@@ -1087,7 +1087,7 @@ characters = {
 			}
 
 			available = {	
-				has_completed_focus = CONGO_ccci
+				always = no # BN_MISSING_FOCUS: CONGO_ccci
 			}
 
 			traits = {
@@ -1112,7 +1112,7 @@ characters = {
 				has_country_flag = COG_recalled_armand_huyghe_flag
 				OR = {
 					is_subject_of = BEL
-					has_completed_focus = CONGO_dominion_of_congo
+					always = no # BN_MISSING_FOCUS: CONGO_dominion_of_congo
 				}
 			}
 		}
@@ -1142,7 +1142,7 @@ characters = {
 				has_country_flag = COG_recalled_leopold_de_konick_flag
 				OR = {
 					is_subject_of = BEL
-					has_completed_focus = CONGO_dominion_of_congo
+					always = no # BN_MISSING_FOCUS: CONGO_dominion_of_congo
 				}
 			}
 		}
@@ -1172,7 +1172,7 @@ characters = {
 				has_country_flag = COG_recalled_charles_tombeur_flag
 				OR = {
 					is_subject_of = BEL
-					has_completed_focus = CONGO_dominion_of_congo
+					always = no # BN_MISSING_FOCUS: CONGO_dominion_of_congo
 				}
 			}
 		}
@@ -1202,7 +1202,7 @@ characters = {
 				has_country_flag = COG_recalled_fredrik_olsen_flag
 				OR = {
 					is_subject_of = BEL
-					has_completed_focus = CONGO_dominion_of_congo
+					always = no # BN_MISSING_FOCUS: CONGO_dominion_of_congo
 				}
 			}
 		}
@@ -1230,7 +1230,7 @@ characters = {
 			}
 
 			available = {	
-				has_completed_focus = COG_closer_cooperation_with_eugene_jungers
+				always = no # BN_MISSING_FOCUS: COG_closer_cooperation_with_eugene_jungers
 				768 = {
 					is_owned_by = ROOT
 				}
@@ -1272,7 +1272,7 @@ characters = {
 			}
 
 			available = {	
-				has_completed_focus = COG_cooperate_with_the_comite_special_du_katanga
+				always = no # BN_MISSING_FOCUS: COG_cooperate_with_the_comite_special_du_katanga
 			}
 
 			traits = {

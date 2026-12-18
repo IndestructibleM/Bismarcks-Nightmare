@@ -1,5 +1,6 @@
 sub_units = {
-	recon = { #mounted cav
+	recon = {
+		regimental = no # BN: added from vanilla 1.19 #mounted cav
 		abbreviation = "CREC"
 		sprite = infantry
 		map_icon_category = infantry
@@ -88,7 +89,8 @@ sub_units = {
 		same_support_type = recon # blocks adding other recon types to template
 	}
 
-	mot_recon = { #trucks, motorcyles, ill-placed cars
+	mot_recon = {
+		regimental = no # BN: added from vanilla 1.19 #trucks, motorcyles, ill-placed cars
 		abbreviation = "MREC"
 		sprite = infantry
 		map_icon_category = infantry
@@ -177,7 +179,8 @@ sub_units = {
 		same_support_type = recon # blocks adding other recon types to template
 	}
 
-	armored_car_recon = { #armored_cars
+	armored_car_recon = {
+		regimental = no # BN: added from vanilla 1.19 #armored_cars
 		abbreviation = "AREC"
 		sprite = infantry
 		map_icon_category = infantry
@@ -261,7 +264,8 @@ sub_units = {
 		same_support_type = recon # blocks adding other recon types to template
 	}
 
-	light_tank_recon = { #light tanks
+	light_tank_recon = {
+		regimental = no # BN: added from vanilla 1.19 #light tanks
 		abbreviation = "TREC"
 		sprite = infantry
 		map_icon_category = infantry
@@ -347,7 +351,8 @@ sub_units = {
 		same_support_type = recon # blocks adding other recon types to template
 	}
 	
-	airborne_light_armor = { #light tanks
+	airborne_light_armor = {
+		regimental = no # BN: added from vanilla 1.19 #light tanks
 		abbreviation = "LTA"
 		sprite = light_armor
 		map_icon_category = infantry
@@ -430,7 +435,8 @@ sub_units = {
 		same_support_type = recon
 	}
 	
-	rangers_support = { #independent recon
+	rangers_support = {
+		regimental = no # BN: added from vanilla 1.19 #independent recon
 		abbreviation = "RAN"
 		sprite = infantry
 		map_icon_category = infantry
@@ -506,7 +512,8 @@ sub_units = {
 		same_support_type = recon # blocks adding other recon types to template
 	}
 
-	winter_logistics_support = { #Ski Troop Support for Finland. Not really considered recon
+	winter_logistics_support = {
+		regimental = no # BN: added from vanilla 1.19 #Ski Troop Support for Finland. Not really considered recon
 		abbreviation = "WIN"
 		sprite = infantry
 		map_icon_category = infantry
@@ -569,7 +576,8 @@ sub_units = {
 		}
 	}
 	
-	long_range_patrol_support = { # Long-range patrols for Finland
+	long_range_patrol_support = {
+		regimental = no # BN: added from vanilla 1.19 # Long-range patrols for Finland
 		abbreviation = "LRP"
 		sprite = infantry
 		map_icon_category = infantry
@@ -676,6 +684,7 @@ sub_units = {
 
 	# WW - SP tech - Helicopter Recon - Using Helicopters -> Helicopter Recon
 	helicopter_recon = {
+		regimental = no # BN: added from vanilla 1.19
 		abbreviation = "HELR"
 		sprite = helicopter_brigade
 		map_icon_category = infantry

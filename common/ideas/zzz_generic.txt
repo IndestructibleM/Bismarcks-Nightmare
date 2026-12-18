@@ -125,7 +125,7 @@ ideas = {
 
 			modifier = {
 				trade_opinion_factor = 0.25
-				democratic_acceptance = -300
+				liberalism_acceptance = -300
 				communism_acceptance = 100
 				#custom_modifier_tooltip = SOV_shocked_by_surprise_attack_cant_join_factions_tt
 			}
@@ -163,7 +163,7 @@ ideas = {
 
 			
 			modifier = {
-				fascism_drift = 0.1
+				ultranationalism_drift = 0.1
 			}
 		}
 		MTG_TEST_NAVAL_IDEA = { #MTG_TODO_GABRIEL: remove before shipping
@@ -219,8 +219,8 @@ ideas = {
 			picture = generic_fascism_drift_bonus
 			
 			modifier = {
-				fascism_drift = 0.1
-				fascism_acceptance = 85
+				ultranationalism_drift = 0.1
+				ultranationalism_acceptance = 85
 			}
 		}
 		
@@ -260,8 +260,8 @@ ideas = {
 			picture = generic_democratic_drift_bonus
 			
 			modifier = {
-				democratic_drift = 0.1
-				democratic_acceptance = 85
+				liberalism_drift = 0.1
+				liberalism_acceptance = 85
 			}
 		}
 		neutrality_influence = {
@@ -278,8 +278,8 @@ ideas = {
 			picture = generic_pp_unity_bonus
 			
 			modifier = {
-				neutrality_drift = 0.1
-				neutrality_acceptance = 85
+				despotism_drift = 0.1
+				despotism_acceptance = 85
 			}
 		}
 
@@ -300,8 +300,8 @@ ideas = {
 			picture = generic_fascism_drift_bonus
 			
 			modifier = {
-				fascism_drift = 0.1
-				fascism_acceptance = 35
+				ultranationalism_drift = 0.1
+				ultranationalism_acceptance = 35
 			}
 		}
 		
@@ -342,8 +342,8 @@ ideas = {
 			picture = generic_democratic_drift_bonus
 			
 			modifier = {
-				democratic_drift = 0.1
-				democratic_acceptance = 35
+				liberalism_drift = 0.1
+				liberalism_acceptance = 35
 			}
 		}
 
@@ -363,8 +363,8 @@ ideas = {
 			picture = generic_pp_unity_bonus
 			
 			modifier = {
-				neutrality_drift = 0.1
-				neutrality_acceptance = 35
+				despotism_drift = 0.1
+				despotism_acceptance = 35
 			}
 		}
 		
@@ -396,7 +396,7 @@ ideas = {
 			
 			modifier = {
 				communism_acceptance = 100
-				fascism_acceptance = 100
+				ultranationalism_acceptance = 100
 			}
 		}
 		
@@ -456,7 +456,7 @@ ideas = {
 			picture = generic_fascism_drift_bonus
 			
 			modifier = {
-				fascism_drift = 0.1
+				ultranationalism_drift = 0.1
 				experience_gain_army = 0.1
 			}
 		}
@@ -477,7 +477,7 @@ ideas = {
 			picture = generic_democratic_drift_bonus
 			
 			modifier = {
-				democratic_drift = 0.1
+				liberalism_drift = 0.1
 				stability_factor = 0.1
 			}
 		}
@@ -496,7 +496,7 @@ ideas = {
 			picture = generic_pp_unity_bonus
 			
 			modifier = {
-				neutrality_drift = 0.1
+				despotism_drift = 0.1
 				mobilization_speed = 0.15
 			}
 		}
@@ -536,7 +536,7 @@ ideas = {
 			picture = generic_pp_unity_bonus
 
 			modifier = {
-				democratic_drift = -0.02
+				liberalism_drift = -0.02
 			}
 		}
 	
@@ -853,7 +853,7 @@ ideas = {
 			}
 
 			modifier = {
-				fascism_drift = -0.05
+				ultranationalism_drift = -0.05
 			}
 		}
 

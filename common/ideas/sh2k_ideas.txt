@@ -1,0 +1,15 @@
+ideas = {
+	country = {
+		# Used by common/decisions/00_sh2k_decision.txt ("Cheaper Supply Hubs?").
+		# The idea definition was missing, so the decision checked a non-existent idea every tick.
+		sh2k_idea = {
+			picture = generic_logistics
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_speed_supply_node_factor = 1.0
+			}
+		}
+	}
+}

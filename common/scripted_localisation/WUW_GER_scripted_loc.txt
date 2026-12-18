@@ -51,14 +51,14 @@ defined_text = {
 	name = GetSubmarineMaxSpeed
 	text = {
 		trigger = {
-			has_completed_focus = GER_unrestricted_convoy_raiding #Focus grants bonuses
-			has_completed_focus = GER_u_boat_efforts #Focus grants bonuses
+			always = no # BN_MISSING_FOCUS: GER_unrestricted_convoy_raiding #Focus grants bonuses
+			always = no # BN_MISSING_FOCUS: GER_u_boat_efforts #Focus grants bonuses
 		}
 		localization_key = GER_submarine_max_speed_big_tt #+10%
 	}
 	text = {
 		trigger = {
-			has_completed_focus = GER_u_boat_efforts #Focus grants bonuses
+			always = no # BN_MISSING_FOCUS: GER_u_boat_efforts #Focus grants bonuses
 		}
 		localization_key = GER_submarine_max_speed_small_tt #+5%
 	}
@@ -71,7 +71,7 @@ defined_text = {
 	name = GetMotorMechAttack
 	text = {
 		trigger = {
-			has_completed_focus = GER_panzergrenadier #Focus grants bonuses
+			always = no # BN_MISSING_FOCUS: GER_panzergrenadier #Focus grants bonuses
 		}
 		localization_key = GER_display_motor_and_mech_attack_tt #+5% motor and mech attacl
 	}
@@ -194,7 +194,7 @@ defined_text = {
 	name = GetMolotovInMRPact
 	text = {
 		trigger = {
-			SOV = { has_completed_focus = SOV_policy_of_collective_security }
+			SOV = { always = no } # BN_MISSING_FOCUS: SOV_policy_of_collective_security
 		}
 		localization_key = MR_pact_litvinov
 	}
@@ -359,7 +359,7 @@ defined_text = {
 	name = GetKDFFactoriesText
 	text = {
 		trigger = {
-			has_completed_focus = GER_prioritize_economic_growth
+			always = no # BN_MISSING_FOCUS: GER_prioritize_economic_growth
 		}
 		localization_key = GER_kdf_wagen_factories_economic_growth_text
 	}
@@ -457,7 +457,7 @@ defined_text = { #For Intrigue event amongst the Industrialists (Todt, Speer, GÃ
 	name = GetIndustrialReichsleiterNames
 	text = {
 		trigger = {
-			NOT = { has_completed_focus = GER_the_four_year_plan}
+			NOT = { always = no} # BN_MISSING_FOCUS: GER_the_four_year_plan
 		}
 		localization_key = GER_inner_circle_industrial_reichsleiter_no_goring
 	}

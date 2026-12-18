@@ -62,7 +62,7 @@ ENG_vickers_armstrong_eng_organization = {
 					is_subject_of = ENG
 				}
 				#is_in_faction_with = ENG
-				NOT = { has_completed_focus = BUL_nationalization }
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 		}
 	}
@@ -169,7 +169,7 @@ ENG_vauxhall_organization = {
 					is_subject_of = ENG
 				}
 				#is_in_faction_with = ENG
-				NOT = { has_completed_focus = BUL_nationalization }
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 		}
 	}
@@ -342,7 +342,7 @@ ENG_yarrow_shipbuilders_organization = {
 					is_subject_of = ENG
 				}
 				#is_in_faction_with = ENG
-				NOT = { has_completed_focus = BUL_nationalization }
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 		}
 	}
@@ -559,7 +559,7 @@ ENG_de_havilland_organization = {
 				FROM = { tag = NOR }
 			}
 			FROM = {
-				has_completed_focus = NOR_invite_transnational_manufacturers
+				always = no # BN_MISSING_FOCUS: NOR_invite_transnational_manufacturers
 			}
 		}
 	}
@@ -610,7 +610,7 @@ ENG_fairey_aviation_organization = {
 					is_subject_of = ENG
 				}
 				#is_in_faction_with = ENG
-				NOT = { has_completed_focus = BUL_nationalization }
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 		}
 	}
@@ -677,7 +677,7 @@ ENG_rsaf_enfield_organization = {
 				}
 			}
 			FROM = {
-				has_completed_focus = BALTIC_british_designers
+				always = no # BN_MISSING_FOCUS: BALTIC_british_designers
 			}
 		}
 	}
@@ -778,7 +778,7 @@ ENG_vauxhall_automotive_organization = {
 					is_subject_of = ENG
 				}
 				#is_in_faction_with = ENG
-				NOT = { has_completed_focus = BUL_nationalization }
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 		}
 		IF = {
@@ -831,7 +831,7 @@ ENG_royal_arsenal_organization = {
 				}
 			}
 			FROM = {
-				has_completed_focus = BALTIC_british_designers
+				always = no # BN_MISSING_FOCUS: BALTIC_british_designers
 			}
 		}
 	}

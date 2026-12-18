@@ -20,7 +20,7 @@ continuous_focus_palette = {
 			}
 		}
 
-		enable = { has_completed_focus = SWI_armed_neutrality }
+		enable = { always = no } # BN_MISSING_FOCUS: SWI_armed_neutrality
 
 		modifier = { }
 		

@@ -33,7 +33,7 @@ AUS_supporting_italy_in_ethiopia_category = {
 	}
 
 	visible = {
-		has_completed_focus = AUS_supporting_italy_in_ethiopia_focus
+		always = no # BN_MISSING_FOCUS: AUS_supporting_italy_in_ethiopia_focus
 	}
 }
 
@@ -68,8 +68,8 @@ AUS_subjugating_the_lands_of_old_category = {
 
 	visible = {
 		OR = {
-			has_completed_focus = AUS_demand_hungarian_submission
-			has_completed_focus = AUS_bring_hungary_back_into_the_fold
+			always = no # BN_MISSING_FOCUS: AUS_demand_hungarian_submission
+			always = no # BN_MISSING_FOCUS: AUS_bring_hungary_back_into_the_fold
 		}
 	}
 
@@ -93,8 +93,8 @@ AUS_the_danubian_federation_category = {
 	}
 
 	visible = {
-		has_completed_focus = AUS_invite_danubian_countries
-		NOT = { has_completed_focus = AUS_via_danube_to_europe }
+		always = no # BN_MISSING_FOCUS: AUS_invite_danubian_countries
+		NOT = { always = no } # BN_MISSING_FOCUS: AUS_via_danube_to_europe
 	}
 }
 
@@ -111,7 +111,7 @@ AUS_danubian_communism_category = {
 	}
 
 	visible = {
-		has_completed_focus = AUS_spur_the_communist_resistance
+		always = no # BN_MISSING_FOCUS: AUS_spur_the_communist_resistance
 	}
 }
 
@@ -128,8 +128,8 @@ AUS_reintegrating_the_empire_category = {
 
 	visible = {
 		OR = {
-			has_completed_focus = AUS_extend_italian_claims
-			has_completed_focus = AUS_reclaim_habsburg
+			always = no # BN_MISSING_FOCUS: AUS_extend_italian_claims
+			always = no # BN_MISSING_FOCUS: AUS_reclaim_habsburg
 		}
 		
 	}

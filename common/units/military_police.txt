@@ -1,5 +1,6 @@
 sub_units = {
 	military_police = {
+		regimental = no # BN: added from vanilla 1.19
 		abbreviation = "MP"
 		sprite = infantry
 		map_icon_category = infantry
@@ -56,6 +57,7 @@ sub_units = {
 	}
 
 	motorized_military_police = {
+		regimental = no # BN: added from vanilla 1.19
 		abbreviation = "MMP"
 		sprite = motorized_military_police
 		map_icon_category = infantry

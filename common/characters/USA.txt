@@ -7,7 +7,7 @@ characters={
 			}
 		}
 		country_leader={
-			ideology=liberalism
+			ideology=conservatism
 			traits={ dislikes_germany }
 			expire="1947.1.1.1"
 			id=-1
@@ -64,7 +64,7 @@ characters={
 					limit  = {
 						has_dlc = "Man the Guns"
 					}
-					has_completed_focus  = USA_suspend_the_presecution 
+					always = no # BN_MISSING_FOCUS: USA_suspend_the_presecution
 					NOT  = {
 						focus_progress  = {
 							focus  = USA_neutrality_act 
@@ -365,7 +365,7 @@ characters={
 				original_tag = USA
 			}
 			available = {
-				has_completed_focus = USA_war_plans_division
+				always = no # BN_MISSING_FOCUS: USA_war_plans_division
 			}
 			traits = {
 				army_chief_planning_2
@@ -709,7 +709,7 @@ characters={
 			planning_skill = 3
 			logistics_skill = 3
 			visible = { 
-				has_completed_focus = USA_intervention_in_asia 
+				always = no # BN_MISSING_FOCUS: USA_intervention_in_asia
 			}
 		}
 	}
@@ -1216,7 +1216,7 @@ characters={
 				original_tag = USA
 			}
 			available = {
-				has_completed_focus = USA_send_lindbergh_to_germany
+				always = no # BN_MISSING_FOCUS: USA_send_lindbergh_to_germany
 			}
 			visible = {
 				has_dlc = "Man the Guns"
@@ -1373,7 +1373,7 @@ characters={
 					limit  = {
 						has_dlc = "Man the Guns"
 					}
-					has_completed_focus  = USA_reach_out_to_the_ware_group 
+					always = no # BN_MISSING_FOCUS: USA_reach_out_to_the_ware_group
 				}
 				NOT  = {
 					has_idea  = USA_henry_morgenthau 
@@ -1415,7 +1415,7 @@ characters={
 					limit  = {
 						has_dlc = "Man the Guns"
 					}
-					has_completed_focus  = USA_reach_out_to_the_ware_group 
+					always = no # BN_MISSING_FOCUS: USA_reach_out_to_the_ware_group
 				}
 			}
 			visible  = {
@@ -1454,7 +1454,7 @@ characters={
 					limit  = {
 						has_dlc = "Man the Guns"
 					}
-					has_completed_focus  = USA_reach_out_to_the_ware_group 
+					always = no # BN_MISSING_FOCUS: USA_reach_out_to_the_ware_group
 				}
 			}
 			visible  = {
@@ -1493,7 +1493,7 @@ characters={
 					limit  = {
 						has_dlc = "Man the Guns"
 					}
-					has_completed_focus  = USA_america_first 
+					always = no # BN_MISSING_FOCUS: USA_america_first
 				}
 			}
 			visible  = {
@@ -1534,7 +1534,7 @@ characters={
 					limit  = {
 						has_dlc = "Man the Guns"
 					}
-					has_completed_focus  = USA_america_first 
+					always = no # BN_MISSING_FOCUS: USA_america_first
 				}
 			}
 			visible  = {
@@ -1612,7 +1612,7 @@ characters={
 					limit  = {
 						has_dlc = "Man the Guns"
 					}
-					has_completed_focus  = USA_america_first 
+					always = no # BN_MISSING_FOCUS: USA_america_first
 					NOT  = {
 						focus_progress  = {
 							focus  = USA_neutrality_act 
@@ -1697,7 +1697,7 @@ characters={
 				original_tag  = USA
 			}
 			available  = {
-				has_completed_focus  = USA_empower_the_huac 
+				always = no # BN_MISSING_FOCUS: USA_empower_the_huac
 			}
 			traits  = {
 				anti_communist_crusader 

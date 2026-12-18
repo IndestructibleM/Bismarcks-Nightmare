@@ -5,6 +5,7 @@
 sub_units = {
 
 	anti_air = {
+		regimental = no # BN: added from vanilla 1.19
 		abbreviation = "AA"
 		sprite = infantry
 		map_icon_category = infantry

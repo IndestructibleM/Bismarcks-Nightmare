@@ -146,7 +146,7 @@ characters={
 				SWI_bba = yes
 			}
 			available = {
-				ROOT = { has_completed_focus = SWI_promote_guisan }
+				ROOT = { always = no } # BN_MISSING_FOCUS: SWI_promote_guisan
 			}
 			traits = {
 				SWI_commander_in_chief
@@ -321,7 +321,7 @@ characters={
 				}
 				available = {
 					SWI_can_be_councilor = yes
-					NOT = { has_completed_focus = SWI_ban_national_movement_for_switzerland }
+					NOT = { always = no } # BN_MISSING_FOCUS: SWI_ban_national_movement_for_switzerland
 				}
 				traits  = {
 					SWI_fascist_propagandist 
@@ -1186,7 +1186,7 @@ characters={
 			}
 			available = {
 				SWI_can_be_councilor = yes
-				NOT = { has_completed_focus = SWI_ban_national_movement_for_switzerland }
+				NOT = { always = no } # BN_MISSING_FOCUS: SWI_ban_national_movement_for_switzerland
 			}
 			traits  = {
 				SWI_fascist_appeaser 
@@ -1496,7 +1496,7 @@ characters={
 			}
 			visible = {
 				SWI_councilor_visible = yes
-				has_completed_focus = SWI_gotthard_union
+				always = no # BN_MISSING_FOCUS: SWI_gotthard_union
 			}
 			available = {
 				SWI_can_be_councilor = yes
@@ -1748,7 +1748,7 @@ characters={
 			}
 			visible = {
 				SWI_councilor_visible = yes
-				has_completed_focus = SWI_gotthard_union
+				always = no # BN_MISSING_FOCUS: SWI_gotthard_union
 			}
 			available = {
 				SWI_can_be_councilor = yes
@@ -1983,7 +1983,7 @@ characters={
 			}
 			visible = {
 				SWI_councilor_visible = yes
-				has_completed_focus = SWI_gotthard_union
+				always = no # BN_MISSING_FOCUS: SWI_gotthard_union
 			}
 			available = {
 				SWI_can_be_councilor = yes
@@ -2028,7 +2028,7 @@ characters={
 			}
 			available = {
 				SWI_can_be_councilor = yes
-				NOT = { has_completed_focus = SWI_ban_national_movement_for_switzerland }
+				NOT = { always = no } # BN_MISSING_FOCUS: SWI_ban_national_movement_for_switzerland
 			}
 			traits  = {
 				SWI_fascist_propagandist 
@@ -2082,8 +2082,8 @@ characters={
 			}
 			available = {
 				SWI_can_be_councilor = yes
-				has_completed_focus = SWI_the_national_front
-				NOT = { has_completed_focus = SWI_ban_national_movement_for_switzerland }
+				always = no # BN_MISSING_FOCUS: SWI_the_national_front
+				NOT = { always = no } # BN_MISSING_FOCUS: SWI_ban_national_movement_for_switzerland
 			}
 			visible = {
 				SWI_councilor_visible = yes
@@ -2138,8 +2138,8 @@ characters={
 			}
 			available = {
 				SWI_can_be_councilor = yes
-				NOT = {has_completed_focus = SWI_ban_national_movement_for_switzerland}
-				has_completed_focus = SWI_the_national_front
+				NOT = {always = no} # BN_MISSING_FOCUS: SWI_ban_national_movement_for_switzerland
+				always = no # BN_MISSING_FOCUS: SWI_the_national_front
 			}
 			traits  = {
 				SWI_fascist 
@@ -2190,8 +2190,8 @@ characters={
 			}
 			available = {
 				SWI_can_be_councilor = yes
-				has_completed_focus = SWI_panoramaheim_branch
-				NOT = { has_completed_focus = SWI_ban_national_movement_for_switzerland }
+				always = no # BN_MISSING_FOCUS: SWI_panoramaheim_branch
+				NOT = { always = no } # BN_MISSING_FOCUS: SWI_ban_national_movement_for_switzerland
 			}
 			traits  = {
 				SWI_fascist_recruiter 
@@ -2238,7 +2238,7 @@ characters={
 			}
 			available = {
 				SWI_can_be_councilor = yes
-				NOT = { has_completed_focus = SWI_ban_national_movement_for_switzerland }
+				NOT = { always = no } # BN_MISSING_FOCUS: SWI_ban_national_movement_for_switzerland
 			}
 			traits  = {
 				SWI_fascist_propagandist 
@@ -2352,7 +2352,7 @@ characters={
 			}
 			available = {
 				SWI_can_be_councilor = yes
-				has_completed_focus = SWI_buero_ha
+				always = no # BN_MISSING_FOCUS: SWI_buero_ha
 			}
 			traits  = {
 				SWI_intelligence_officer 
@@ -2644,7 +2644,7 @@ characters={
 				SWI_bba = yes
 			}
 			available = {
-				ROOT = { has_completed_focus = SWI_frontier_defense_plan }
+				ROOT = { always = no } # BN_MISSING_FOCUS: SWI_frontier_defense_plan
 			}
 			traits = {
 				army_chief_reform_3
@@ -2671,7 +2671,7 @@ characters={
 				
 			}
 			available = {
-				ROOT = { has_completed_focus = SWI_frontier_defense_plan }
+				ROOT = { always = no } # BN_MISSING_FOCUS: SWI_frontier_defense_plan
 			}			
 			traits = {
 				military_theorist
@@ -2956,7 +2956,7 @@ characters={
 			}
 			visible = {
 				SWI_councilor_visible = yes
-				has_completed_focus = SWI_gotthard_union
+				always = no # BN_MISSING_FOCUS: SWI_gotthard_union
 			}
 			available = {
 				SWI_can_be_councilor = yes

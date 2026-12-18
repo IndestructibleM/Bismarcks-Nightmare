@@ -269,8 +269,8 @@ set_popularities = {
 		interwar_artillery = 1
 
 		#doctrines
-		grand_battle_plan = 1
-		trench_warfare = 1
+		#grand_battle_plan = 1 # BN: not a tech in 1.19
+		#trench_warfare = 1 # BN: not a tech in 1.19
 
 		#electronics
 		electronic_mechanical_engineering = 1
@@ -288,6 +288,7 @@ set_popularities = {
 		dispersed_industry2 = 1
 		excavation1 = 1
 	}
+	set_grand_doctrine = grand_battleplan
 	complete_special_project = {
 		project = sp:sp_air_radar
 	}

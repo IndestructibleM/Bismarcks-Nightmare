@@ -13,7 +13,7 @@ LIT_iron_wolf_coup = {
 
 	visible = {
 		has_government = despotism
-		NOT = { has_completed_focus = BALTIC_overthrow_the_government }
+		NOT = { always = no } # BN_MISSING_FOCUS: BALTIC_overthrow_the_government
 	}
 	priority = 10
 }
@@ -28,7 +28,7 @@ LIT_iron_wolf_appeasement = {
 	}
 
 	visible = {
-		has_completed_focus = LIT_free_voldemares
+		always = no # BN_MISSING_FOCUS: LIT_free_voldemares
 		has_government = despotism
 	}
 	priority = 9
@@ -44,7 +44,7 @@ support_polish_falange_decisions = {
 	}
 
 	visible = {
-		has_completed_focus = LIT_support_polish_fascists
+		always = no # BN_MISSING_FOCUS: LIT_support_polish_fascists
 		NOT = { POL = { has_government = ultranationalism } }
 		NOT = { POL = { has_country_flag = banned_fascism_flag } }
 	}
@@ -65,7 +65,7 @@ EST_vaps_revolt_category = {
 	}
 
 	visible = {
-		NOT = { has_completed_focus = BALTIC_overthrow_the_government }
+		NOT = { always = no } # BN_MISSING_FOCUS: BALTIC_overthrow_the_government
 	}
 	priority = 10
 }
@@ -80,7 +80,7 @@ EST_fight_vaps_decisions = {
 	}
 
 	visible = {
-		has_completed_focus = EST_fight_the_vaps
+		always = no # BN_MISSING_FOCUS: EST_fight_the_vaps
 	}
 	priority = 9
 }
@@ -95,7 +95,7 @@ march_through_estonia = {
 	}
 
 	visible = {
-		has_completed_focus = EST_rally_the_nation
+		always = no # BN_MISSING_FOCUS: EST_rally_the_nation
 		NOT = { 
 			has_country_flag = EST_vapsid_takeover_finland
 			has_government = ultranationalism 
@@ -120,7 +120,7 @@ EST_convert_FIN_cat = {
 	}
 
 	visible = {
-		has_completed_focus = EST_national_pride_in_finland
+		always = no # BN_MISSING_FOCUS: EST_national_pride_in_finland
 		NOT = {
 			has_country_flag = EST_vapsid_takeover_finland
 			any_other_country = {
@@ -155,8 +155,8 @@ LAT_perkonkrust_revolt_category = {
 	}
 
 	visible = {
-		has_completed_focus = LAT_empower_paramilitarists
-		NOT = { has_completed_focus = BALTIC_overthrow_the_government }
+		always = no # BN_MISSING_FOCUS: LAT_empower_paramilitarists
+		NOT = { always = no } # BN_MISSING_FOCUS: BALTIC_overthrow_the_government
 	}
 	priority = 10
 }
@@ -171,7 +171,7 @@ LAT_delay_perkonkrust_decisions = {
 	}
 
 	visible = {
-		has_completed_focus = LAT_latvia_for_latvians
+		always = no # BN_MISSING_FOCUS: LAT_latvia_for_latvians
 	}
 	priority = 9
 }
@@ -186,7 +186,7 @@ promote_baltic_fascism_cat = {
 	}
 
 	visible = {
-		has_completed_focus = LAT_support_baltic_fascists
+		always = no # BN_MISSING_FOCUS: LAT_support_baltic_fascists
 	}
 	priority = 9
 }
@@ -210,9 +210,9 @@ BALTIC_entente = {
 
 	visible = {
 		OR = {
-			has_completed_focus = EST_formalize_baltic_entente
-			has_completed_focus = LAT_formalize_baltic_entente
-			has_completed_focus = LIT_formalize_baltic_entente
+			always = no # BN_MISSING_FOCUS: EST_formalize_baltic_entente
+			always = no # BN_MISSING_FOCUS: LAT_formalize_baltic_entente
+			always = no # BN_MISSING_FOCUS: LIT_formalize_baltic_entente
 		}
 	}
 }
@@ -231,8 +231,8 @@ convert_neighbours_baltic_cat = {
 	}
 
 	visible = {
-		has_completed_focus = BALTIC_influence_neighbours
-		NOT = { has_completed_focus = BALTIC_united_baltic_ssr }
+		always = no # BN_MISSING_FOCUS: BALTIC_influence_neighbours
+		NOT = { always = no } # BN_MISSING_FOCUS: BALTIC_united_baltic_ssr
 	}
 
 	visibility_type = map_and_decisions_view
@@ -263,13 +263,13 @@ infiltrate_belarus_decisions = {
 			AND = {
 				tag = SOV
 				any_other_country = {
-					has_completed_focus = BALTIC_belarus_ssr
-					NOT = { has_completed_focus = BALTIC_seek_support_of_soviets }
+					always = no # BN_MISSING_FOCUS: BALTIC_belarus_ssr
+					NOT = { always = no } # BN_MISSING_FOCUS: BALTIC_seek_support_of_soviets
 				}
 			}
 			AND = {
-				has_completed_focus = BALTIC_belarus_ssr
-				NOT = { has_completed_focus = BALTIC_seek_support_of_soviets }
+				always = no # BN_MISSING_FOCUS: BALTIC_belarus_ssr
+				NOT = { always = no } # BN_MISSING_FOCUS: BALTIC_seek_support_of_soviets
 			}
 		}
 		NOT = { has_global_flag = belarus_baltic_resolved }
@@ -291,8 +291,8 @@ BALTIC_forest_brother_resistance_cat = {
 
 	visible = {
 		has_government = communism
-		NOT = { has_completed_focus = BALTIC_crush_forest_brothers }
-		has_completed_focus = BALTIC_overthrow_the_government
+		NOT = { always = no } # BN_MISSING_FOCUS: BALTIC_crush_forest_brothers
+		always = no # BN_MISSING_FOCUS: BALTIC_overthrow_the_government
 		has_civil_war = no
 	}
 }

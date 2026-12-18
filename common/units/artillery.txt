@@ -1,6 +1,7 @@
 sub_units = {
 
 	artillery = {
+		regimental = no # BN: added from vanilla 1.19
 		abbreviation = "ART"
 		sprite = artillery
 		map_icon_category = infantry
@@ -50,6 +51,7 @@ sub_units = {
 	}
 	
 	rocket_artillery = {
+		regimental = no # BN: added from vanilla 1.19
 		abbreviation = "RART"
 		sprite = "artillery"
 		map_icon_category = infantry
@@ -99,6 +101,7 @@ sub_units = {
 	}
 
 	super_heavy_artillery = {
+		regimental = no # BN: added from vanilla 1.19
 		abbreviation = "SHART"
 		sprite = super_heavy_artillery
 		map_icon_category = infantry
@@ -147,6 +150,7 @@ sub_units = {
 	}
 
 	self_propelled_super_heavy_artillery = {
+		regimental = no # BN: added from vanilla 1.19
 		abbreviation = "SPSHART"
 		sprite = self_propelled_super_heavy_artillery
 		map_icon_category = infantry

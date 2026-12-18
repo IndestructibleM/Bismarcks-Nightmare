@@ -21,13 +21,13 @@ POR_helps_SPD_win_civil_war = {
 	enable = {
 		SPR_scw_in_progress = yes
 		NOT = { has_government = ultranationalism }
-		has_completed_focus = POR_support_the_spanish_republic
+		always = no # BN_MISSING_FOCUS: POR_support_the_spanish_republic
 		country_exists = SPD
 	}
 	abort = {
 		OR = {
 			NOT = { country_exists = SPD }
-			SPD = { has_completed_focus = SPR_a_red_iberia }
+			SPD = { always = no } # BN_MISSING_FOCUS: SPR_a_red_iberia
 			has_government = ultranationalism
 			has_global_flag = scw_over
 		}
@@ -59,7 +59,7 @@ POR_helps_SPA_win_civil_war = {
 			has_government = ultranationalism
 			has_government = despotism
 		}
-		has_completed_focus = POR_support_the_spanish_nationalists
+		always = no # BN_MISSING_FOCUS: POR_support_the_spanish_nationalists
 		country_exists = SPA
 	}
 	abort = {
@@ -96,7 +96,7 @@ POR_helps_SPB_win_civil_war = {
 	enable = {
 		SPR_scw_in_progress = yes
 		has_government = despotism
-		has_completed_focus = POR_support_a_spanish_monarchy_in_the_war
+		always = no # BN_MISSING_FOCUS: POR_support_a_spanish_monarchy_in_the_war
 		country_exists = SPB
 	}
 	abort = {

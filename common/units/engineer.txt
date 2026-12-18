@@ -1,5 +1,6 @@
 sub_units = {
 	engineer = {
+		regimental = no # BN: added from vanilla 1.19
 		abbreviation = "ENG"
 		sprite = infantry
 		map_icon_category = infantry
@@ -97,6 +98,7 @@ sub_units = {
 	}
 	
 	pioneer_support = {
+		regimental = no # BN: added from vanilla 1.19
 		abbreviation = "PIO"
 		sprite = infantry
 		map_icon_category = infantry
@@ -181,7 +183,8 @@ sub_units = {
 		
 	}
 
-	jungle_pioneers_support = { #ToA support for jungle/rainforest terrain
+	jungle_pioneers_support = {
+		regimental = no # BN: added from vanilla 1.19 #ToA support for jungle/rainforest terrain
 		abbreviation = "JLS"
 		sprite = infantry
 		map_icon_category = infantry
@@ -262,6 +265,7 @@ sub_units = {
 
 	# WW - SP - Assault Engineers - Using Armored Engineering Vehicle -> Bridge Layer Tanks (also mine-clearing tanks, carpet-laying tanks, fascine-laying tanks)
 	assault_engineer = {
+		regimental = no # BN: added from vanilla 1.19
 		abbreviation = "ASEC"
 		sprite = assault_engineer
 		map_icon_category = armored
@@ -372,6 +376,7 @@ sub_units = {
 
 	# WW - SP tech - Armored Engineers - Using Armored Engineering Vehicle -> Bridge Layer Tanks (also mine-clearing tanks, carpet-laying tanks, fascine-laying tanks)
 	armored_engineer = {
+		regimental = no # BN: added from vanilla 1.19
 		abbreviation = "AREC"
 		sprite = armored_engineer
 		map_icon_category = armored

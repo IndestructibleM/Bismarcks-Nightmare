@@ -1852,7 +1852,7 @@ southern_thrust = {
 		original_tag = SOV
 	}
 	enable = {
-		has_completed_focus = SOV_the_southern_thrust
+		always = no # BN_MISSING_FOCUS: SOV_the_southern_thrust
 		OR = {
 			country_exists = IRQ
 			country_exists = PER
@@ -1882,7 +1882,7 @@ claims_on_poland = {
 		original_tag = SOV
 	}
 	enable = {
-		has_completed_focus = SOV_claims_on_poland
+		always = no # BN_MISSING_FOCUS: SOV_claims_on_poland
 		country_exists = POL
 	}
 	abort = {
@@ -1903,7 +1903,7 @@ claims_on_finland = {
 		original_tag = SOV
 	}
 	enable = {
-		has_completed_focus = SOV_secure_leningrad
+		always = no # BN_MISSING_FOCUS: SOV_secure_leningrad
 		country_exists = FIN
 		NOT = { controls_state = 77 } #Karelija
 		date > 1940.8.1
@@ -1934,8 +1934,8 @@ germany_ally = {
 	}
 	enable = {
 		OR = {
-			has_completed_focus = SOV_anti_capitalist_policies
-			GER = { has_completed_focus = GER_soviet_ally }
+			always = no # BN_MISSING_FOCUS: SOV_anti_capitalist_policies
+			GER = { always = no } # BN_MISSING_FOCUS: GER_soviet_ally
 		}
 		country_exists = GER
 	}
@@ -1960,7 +1960,7 @@ germany_enemy = {
 		original_tag = SOV
 	}
 	enable = {
-		has_completed_focus = SOV_anti_fascist_policies
+		always = no # BN_MISSING_FOCUS: SOV_anti_fascist_policies
 		country_exists = GER
 		OR = {
 			date > 1942.1.1
@@ -3191,7 +3191,7 @@ SOV_khakimov_proposal_sov = {
 
 	enable = {
 		has_idea = SOV_maksim_litvinov
-		has_completed_focus = SOV_the_khakimov_proposal
+		always = no # BN_MISSING_FOCUS: SOV_the_khakimov_proposal
 		SAU = {
 			has_opinion = {
 				target = SOV
@@ -3241,7 +3241,7 @@ SOV_khakimov_proposal_sau = {
 	enable = {
 		SOV = {
 			has_idea = SOV_maksim_litvinov
-			has_completed_focus = SOV_the_khakimov_proposal
+			always = no # BN_MISSING_FOCUS: SOV_the_khakimov_proposal
 			is_subject = no
 		}
 		is_subject = no
@@ -3316,7 +3316,7 @@ SOV_coming_to_getcha_iran = {
 		original_tag = SOV
 	}
 	enable = {
-		has_completed_focus = SOV_preemptive_invasion_of_iran
+		always = no # BN_MISSING_FOCUS: SOV_preemptive_invasion_of_iran
 		PER = {
 			exists = yes
 			is_in_faction = no
@@ -3358,7 +3358,7 @@ SOV_ENG_tagteam_iran = {
 		}
 	}
 	enable = {
-		has_completed_focus = SOV_preemptive_invasion_of_iran
+		always = no # BN_MISSING_FOCUS: SOV_preemptive_invasion_of_iran
 		has_global_flag = SOV_agreed_anglo_soviet_invasion_of_iran_flag
 		RAJ = {
 			is_in_faction_with = ENG
@@ -3616,7 +3616,7 @@ SOV_ultimatum_ROM = {
 				NOT = { has_government = communism } #Non-commies don't have access to focus Claim in Bessarabia
 				date < 1940.1.31 #Do not do it too early buddy
 			}
-			NOT = { has_completed_focus = SOV_claim_on_bessarabia }
+			NOT = { always = no } # BN_MISSING_FOCUS: SOV_claim_on_bessarabia
 		}
 		ROM = {
 			NOT = { has_country_flag = SOV_added_claimed_bessarabia } #Added via focus Claim Bessarabia

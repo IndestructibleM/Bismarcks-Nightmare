@@ -343,7 +343,7 @@ defined_text = {
 		name = SWI_FROM_or_fake_country_word
 		text = {
 			trigger = {
-				NOT = { has_completed_focus = SWI_fund_resistance_groups }
+				NOT = { always = no } # BN_MISSING_FOCUS: SWI_fund_resistance_groups
 			}
 			localization_key = SWI_fake_country_word
 		}
@@ -486,8 +486,8 @@ defined_text = {
 				SWI = {
 					has_government = ultranationalism
 					OR = {
-						has_completed_focus = SWI_promote_tobler 
-						has_completed_focus = SWI_promote_henne
+						always = no # BN_MISSING_FOCUS: SWI_promote_tobler
+						always = no # BN_MISSING_FOCUS: SWI_promote_henne
 					}
 				} 
 			}

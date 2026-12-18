@@ -88,4 +88,33 @@ on_actions = {
 			}
 		}
 	}
+	
+	on_capitulation = {
+		effect = {
+			if = {
+				limit = {
+					OR = {
+						ROOT = { tag = LBA }
+						ROOT = { tag = SYR }
+						ROOT = { tag = JOR }
+						ROOT = { tag = ALW }
+						ROOT = { tag = PAL }
+						ROOT = { tag = LEB }
+						ROOT = { tag = JBS }
+						ROOT = { tag = IRQ }
+					}
+					FROM = {
+						tag = FRA
+                    }	
+				}
+				FRA = {
+					white_peace = ROOT
+					annex_country = {
+						target = ROOT
+						transfer_troops = no
+					}
+				}
+			}
+		}
+	}
 }

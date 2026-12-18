@@ -11,7 +11,7 @@ POL_danzig_decisions = {
 	}
 
 	visible = {
-		has_completed_focus = POL_clamp_down_on_danzig
+		always = no # BN_MISSING_FOCUS: POL_clamp_down_on_danzig
 		280 = {
 			controller = {
 				OR = {
@@ -37,7 +37,7 @@ POL_sanation_decisions = {
 	}
 
 	visible = {
-		has_completed_focus = POL_complete_april_constitution
+		always = no # BN_MISSING_FOCUS: POL_complete_april_constitution
 	}
 
 	priority = 10
@@ -77,7 +77,7 @@ POL_organize_the_peasants_strike = {
 	}
 
 	visible = {
-		has_completed_focus = POL_organize_the_peasants_strike
+		always = no # BN_MISSING_FOCUS: POL_organize_the_peasants_strike
 		OR = {
 			has_idea = POL_looming_peasants_strike
 			has_idea = POL_great_peasants_strike
@@ -96,7 +96,7 @@ POL_invite_foreign_motor_decisions = {
 	}
 
 	visible = {
-		has_completed_focus = POL_attract_foreign_motors
+		always = no # BN_MISSING_FOCUS: POL_attract_foreign_motors
 		NOT = { has_country_flag = invited_motor_co }
 	}
 }
@@ -110,7 +110,7 @@ POL_miedzymorze_decisions = {
 	}
 
 	visible = {
-		has_completed_focus = POL_the_between_the_seas_concept
+		always = no # BN_MISSING_FOCUS: POL_the_between_the_seas_concept
 	}
 }
 
@@ -140,7 +140,7 @@ POL_reopen_the_maritime_and_colonial_league = {
 
 	visible = {
 		always = yes
-		has_completed_focus = POL_reopen_the_maritime_and_colonial_league
+		always = no # BN_MISSING_FOCUS: POL_reopen_the_maritime_and_colonial_league
 	}
 }
 
@@ -154,7 +154,7 @@ POL_anti_capitalist_decisions = {
 
 	visible = {
 		always = yes
-		has_completed_focus = POL_anti_capitalist_revolution
+		always = no # BN_MISSING_FOCUS: POL_anti_capitalist_revolution
 	}
 }
 
@@ -167,7 +167,7 @@ POL_anti_fascist_revolution_category = {
 	}
 
 	visible = {
-		has_completed_focus = POL_anti_fascist_military
+		always = no # BN_MISSING_FOCUS: POL_anti_fascist_military
 	}
 }
 
@@ -239,18 +239,18 @@ POL_fight_against_monarchy_in_LIT_cat = {
 			AND = {
 				original_tag = LIT
 				POL = {
-					has_completed_focus = POL_support_monarchism_in_LIT
+					always = no # BN_MISSING_FOCUS: POL_support_monarchism_in_LIT
 					NOT = { has_country_flag = attempted_royal_takeover_in_LIT }
 				}
 				NOT = { has_country_flag = POL_banned_monarchy_flag }
-				NOt = { has_completed_focus = LIT_a_king_for_our_people }
+				NOt = { always = no } # BN_MISSING_FOCUS: LIT_a_king_for_our_people
 				exists = yes
 				is_subject = no
 			}
 			AND = {
 				original_tag = ROM
 				POL = {
-					has_completed_focus = POL_internal_romanian_support
+					always = no # BN_MISSING_FOCUS: POL_internal_romanian_support
 					NOT = { has_country_flag = attempted_royal_takeover_in_ROM }
 				}
 				NOT = { has_country_flag = POL_banned_monarchy_flag }
@@ -260,7 +260,7 @@ POL_fight_against_monarchy_in_LIT_cat = {
 			AND = {
 				original_tag = CZE
 				POL = {
-					has_completed_focus = POL_support_monarchy_in_CZE
+					always = no # BN_MISSING_FOCUS: POL_support_monarchy_in_CZE
 					NOT = { has_country_flag = attempted_royal_takeover_in_CZE }
 				}
 				NOT = { has_country_flag = POL_banned_monarchy_flag }
@@ -270,7 +270,7 @@ POL_fight_against_monarchy_in_LIT_cat = {
 			AND = {
 				original_tag = POL
 				LIT = {
-					has_completed_focus = LIT_support_monarchism_in_POL
+					always = no # BN_MISSING_FOCUS: LIT_support_monarchism_in_POL
 					NOT = { has_country_flag = attempted_royal_takeover_in_POL }
 				}
 				NOT = { 
@@ -306,7 +306,7 @@ POL_cossack_republic_decisions = {
 				ruling_only = yes
 			}
 		}
-		has_completed_focus = POL_complete_the_bermontian_mission
+		always = no # BN_MISSING_FOCUS: POL_complete_the_bermontian_mission
 	}
 }
 
@@ -319,7 +319,7 @@ POL_sanacja_falanga_decisions = {
 	}
 
 	visible = {
-		has_completed_focus = POL_nationalist_constitution
+		always = no # BN_MISSING_FOCUS: POL_nationalist_constitution
 		NOT = { has_government = ultranationalism }
 	}
 
@@ -335,7 +335,7 @@ POL_promote_falangism_decisions = {
 	}
 
 	visible = {
-		has_completed_focus = POL_support_global_falangism
+		always = no # BN_MISSING_FOCUS: POL_support_global_falangism
 		has_government = ultranationalism
 	}
 	

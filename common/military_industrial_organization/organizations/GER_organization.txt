@@ -53,7 +53,7 @@ GER_porsche_organization = {
 			limit = {
 				FROM = { original_tag = NOR }
 			}
-			FROM = { has_completed_focus = NOR_invite_german_engineers }
+			FROM = { always = no } # BN_MISSING_FOCUS: NOR_invite_german_engineers
 		}
 	}
 
@@ -282,11 +282,11 @@ GER_henschel_organization = {
 	visible = {
 		IF = {
 			limit = { FROM = { original_tag = ETH } }
-			FROM = { has_completed_focus = ETH_invite_foreign_industrialists }
+			FROM = { always = no } # BN_MISSING_FOCUS: ETH_invite_foreign_industrialists
 		}
 		IF = {
 			limit = { FROM = { original_tag = PER } }
-			FROM = { has_completed_focus = PER_german_tanks }
+			FROM = { always = no } # BN_MISSING_FOCUS: PER_german_tanks
 		}
 	}
 
@@ -322,12 +322,12 @@ GER_henschel_organization = {
 					is_subject_of = GER
 				}
 				#is_in_faction_with = GER
-				NOT = { has_completed_focus = BUL_nationalization }
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 		}
 		IF = {
 			limit = { FROM = { original_tag = PER } }
-			FROM = { has_completed_focus = PER_german_tanks }
+			FROM = { always = no } # BN_MISSING_FOCUS: PER_german_tanks
 		}
 	}
 
@@ -806,9 +806,9 @@ GER_alkett_organization = {
 			#TODO_Danne fix this with a flag or something! GER should integrate CZE industries or something before doing this
 			FROM = {
 				OR = {
-					has_completed_focus = GER_fate_of_czechoslovakia
-					has_completed_focus = GER_integrate_czechoslovakia
-					has_completed_focus = GER_carve_up_czechoslovakia
+					always = no # BN_MISSING_FOCUS: GER_fate_of_czechoslovakia
+					always = no # BN_MISSING_FOCUS: GER_integrate_czechoslovakia
+					always = no # BN_MISSING_FOCUS: GER_carve_up_czechoslovakia
 				}
 			}
 		}
@@ -861,7 +861,7 @@ GER_daimler_benz_organization = {
 				}
 			}
 			FROM = {
-				has_completed_focus = BRA_german_tanks
+				always = no # BN_MISSING_FOCUS: BRA_german_tanks
 			}
 		}
 
@@ -872,7 +872,7 @@ GER_daimler_benz_organization = {
 				}
 			}
 			FROM = {
-				has_completed_focus = BEL_invite_german_tank_organization
+				always = no # BN_MISSING_FOCUS: BEL_invite_german_tank_organization
 			}
 		}
 	}
@@ -1209,7 +1209,7 @@ GER_germaniawerft_organization = {
 
 		available = {
             FROM = {
-                has_completed_focus = GER_plan_z
+                always = no # BN_MISSING_FOCUS: GER_plan_z
             }
         }
 
@@ -1238,7 +1238,7 @@ GER_germaniawerft_organization = {
 
 		available = {
 			FROM = {
-				has_completed_focus = GER_grosskampfschiff_construction
+				always = no # BN_MISSING_FOCUS: GER_grosskampfschiff_construction
 			}
 		}
 
@@ -1266,7 +1266,7 @@ GER_germaniawerft_organization = {
 
 		available = {
 			FROM = {
-				has_completed_focus = GER_grosskampfschiff_construction
+				always = no # BN_MISSING_FOCUS: GER_grosskampfschiff_construction
 			}
 		}
 
@@ -1317,7 +1317,7 @@ GER_blohm_und_voss_organization = {
 
 		available = {
             FROM = {
-                has_completed_focus = GER_cruiser_warfare
+                always = no # BN_MISSING_FOCUS: GER_cruiser_warfare
             }
         }
 
@@ -1348,7 +1348,7 @@ GER_blohm_und_voss_organization = {
 
 		available = {
 			FROM = {
-				has_completed_focus = GER_panzerschiff_raiders
+				always = no # BN_MISSING_FOCUS: GER_panzerschiff_raiders
 			}
 		}
 
@@ -1379,7 +1379,7 @@ GER_blohm_und_voss_organization = {
 
 		available = {
             FROM = {
-                has_completed_focus = GER_u_boat_efforts
+                always = no # BN_MISSING_FOCUS: GER_u_boat_efforts
             }
         }
 
@@ -1440,7 +1440,7 @@ GER_hdw_organization = {
 
 		available = {
 			FROM = {
-				has_completed_focus = GER_u_boat_efforts
+				always = no # BN_MISSING_FOCUS: GER_u_boat_efforts
 			}
 		}
 
@@ -1468,7 +1468,7 @@ GER_hdw_organization = {
 
 		available = {
 			FROM = {
-				has_completed_focus = GER_u_boat_efforts
+				always = no # BN_MISSING_FOCUS: GER_u_boat_efforts
 			}
 		}
 
@@ -1538,7 +1538,7 @@ GER_hdw_organization = {
 
 		available = {
 			FROM = {
-				has_completed_focus = GER_u_boat_efforts
+				always = no # BN_MISSING_FOCUS: GER_u_boat_efforts
 			}
 		}
 
@@ -1718,7 +1718,7 @@ GER_kriegsmarinewerft_wilhelmshaven_organization = {
 		
 		available = {
 			FROM = {
-				has_completed_focus = GER_expand_kriegsmarinewerft
+				always = no # BN_MISSING_FOCUS: GER_expand_kriegsmarinewerft
 			}
 		}
 
@@ -1823,7 +1823,7 @@ GER_messerschmitt_organization = {
 			limit = {
 				FROM = { original_tag = NOR }
 			}
-			FROM = { has_completed_focus = NOR_invite_german_engineers }
+			FROM = { always = no } # BN_MISSING_FOCUS: NOR_invite_german_engineers
 		}
 	}
 
@@ -1919,7 +1919,7 @@ GER_messerschmitt_organization = {
 
 		available = {
 			FROM = {
-				has_completed_focus = GER_aerodynamic_research_institute
+				always = no # BN_MISSING_FOCUS: GER_aerodynamic_research_institute
 				NOT = { has_country_flag = GER_mio_trait_aerodynamic_research_insitute_taken_flag }
 			}
 		}
@@ -1956,7 +1956,7 @@ GER_messerschmitt_organization = {
 
 		available = {
 			owner = {
-				has_completed_focus = GER_amerikabomber
+				always = no # BN_MISSING_FOCUS: GER_amerikabomber
 				has_country_flag = GER_amerikabomber_messerschmitt_flag
 			}
 		}
@@ -1986,7 +1986,7 @@ GER_junkers_organization = {
 	visible = {
 		IF = {
 			limit = { FROM = { original_tag = ETH } }
-			FROM = { has_completed_focus = ETH_invite_foreign_industrialists }
+			FROM = { always = no } # BN_MISSING_FOCUS: ETH_invite_foreign_industrialists
 		}
 	}
 
@@ -2096,7 +2096,7 @@ GER_junkers_organization = {
 
 		available = {
 			FROM = {
-				has_completed_focus = GER_aerodynamic_research_institute
+				always = no # BN_MISSING_FOCUS: GER_aerodynamic_research_institute
 				NOT = { has_country_flag = GER_mio_trait_aerodynamic_research_insitute_taken_flag }
 			}
 		}
@@ -2133,7 +2133,7 @@ GER_junkers_organization = {
 
 		available = {
 			owner = {
-				has_completed_focus = GER_amerikabomber
+				always = no # BN_MISSING_FOCUS: GER_amerikabomber
 				has_country_flag = GER_amerikabomber_junkers_flag
 			}
 		}
@@ -2195,7 +2195,7 @@ GER_focke_wulf_organization = {
 
 		available = {
 			FROM = {
-				has_completed_focus = GER_aerodynamic_research_institute
+				always = no # BN_MISSING_FOCUS: GER_aerodynamic_research_institute
 				NOT = { has_country_flag = GER_mio_trait_aerodynamic_research_insitute_taken_flag }
 			}
 		}
@@ -2326,7 +2326,7 @@ GER_focke_wulf_organization = {
 
 		available = {
 			owner = {
-				has_completed_focus = GER_amerikabomber
+				always = no # BN_MISSING_FOCUS: GER_amerikabomber
 				has_country_flag = GER_amerikabomber_focke_wulf_flag
 			}
 		}
@@ -2379,14 +2379,14 @@ GER_heinkel_organization = {
 					is_subject_of = GER
 				}
 				#is_in_faction_with = GER
-				NOT = { has_completed_focus = BUL_nationalization }
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 		}
 		ELSE_IF = {
 			limit = {
 				FROM = { original_tag = NOR }
 			}
-			FROM = { has_completed_focus = NOR_invite_german_engineers }
+			FROM = { always = no } # BN_MISSING_FOCUS: NOR_invite_german_engineers
 		}
 	}
 
@@ -2517,7 +2517,7 @@ GER_heinkel_organization = {
 
 		available = {
 			FROM = {
-				has_completed_focus = GER_aerodynamic_research_institute
+				always = no # BN_MISSING_FOCUS: GER_aerodynamic_research_institute
 				NOT = { has_country_flag = GER_mio_trait_aerodynamic_research_insitute_taken_flag }
 			}
 		}
@@ -2554,7 +2554,7 @@ GER_heinkel_organization = {
 
 		available = {
 			owner = {
-				has_completed_focus = GER_amerikabomber
+				always = no # BN_MISSING_FOCUS: GER_amerikabomber
 				has_country_flag = GER_amerikabomber_heinkel_flag
 			}
 		}
@@ -2664,7 +2664,7 @@ GER_dornier_organization = {
 
 		available = {
 			FROM = {
-				has_completed_focus = GER_aerodynamic_research_institute
+				always = no # BN_MISSING_FOCUS: GER_aerodynamic_research_institute
 				NOT = { has_country_flag = GER_mio_trait_aerodynamic_research_insitute_taken_flag }
 			}
 		}
@@ -2769,7 +2769,7 @@ GER_arado_flugzeugwerke_organization = {
 
 		available = {
 			FROM = {
-				has_completed_focus = GER_aerodynamic_research_institute
+				always = no # BN_MISSING_FOCUS: GER_aerodynamic_research_institute
 				NOT = { has_country_flag = GER_mio_trait_aerodynamic_research_insitute_taken_flag }
 			}
 		}
@@ -2852,7 +2852,7 @@ GER_fieseler_organization = {
 
 		available = {
 			FROM = {
-				has_completed_focus = GER_aerodynamic_research_institute
+				always = no # BN_MISSING_FOCUS: GER_aerodynamic_research_institute
 				NOT = { has_country_flag = GER_mio_trait_aerodynamic_research_insitute_taken_flag }
 			}
 		}
@@ -2937,7 +2937,7 @@ GER_focke_achgelis_organization = {
 
 		available = {
 			FROM = {
-				has_completed_focus = GER_aerodynamic_research_institute
+				always = no # BN_MISSING_FOCUS: GER_aerodynamic_research_institute
 				NOT = { has_country_flag = GER_mio_trait_aerodynamic_research_insitute_taken_flag }
 			}
 		}
@@ -3002,7 +3002,7 @@ GER_rheinmetall_organization = {
 	visible = {
 		IF = {
 			limit = { FROM = { original_tag = HUN } }
-			FROM = { has_completed_focus = wuw_HUN_seek_german_contracts }
+			FROM = { always = no } # BN_MISSING_FOCUS: wuw_HUN_seek_german_contracts
 		}
 	}
 
@@ -3147,7 +3147,7 @@ GER_mauser_organization = {
 	visible = {
 		IF = {
 			limit = { FROM = { original_tag = ETH } }
-			FROM = { has_completed_focus = ETH_invite_foreign_industrialists }
+			FROM = { always = no } # BN_MISSING_FOCUS: ETH_invite_foreign_industrialists
 		}
 	}
 	
@@ -3323,7 +3323,7 @@ GER_opel_organization = {
 					is_subject_of = GER
 				}
 				#is_in_faction_with = GER
-				NOT = { has_completed_focus = BUL_nationalization }
+				NOT = { always = no } # BN_MISSING_FOCUS: BUL_nationalization
 			}
 		}
 		IF = {
@@ -3346,7 +3346,7 @@ GER_opel_organization = {
 
 		available = { 
 			FROM = {
-				has_completed_focus = GER_nationalize_ford_factories
+				always = no # BN_MISSING_FOCUS: GER_nationalize_ford_factories
 			}
 		}
 
@@ -3374,7 +3374,7 @@ GER_opel_organization = {
 
 		available = {
 			FROM = {
-				has_completed_focus = GER_nationalize_ford_factories
+				always = no # BN_MISSING_FOCUS: GER_nationalize_ford_factories
 			}
 		}
 
@@ -3557,7 +3557,7 @@ GER_auto_union_organization = {
 
 		available = { 
 			FROM = {
-				has_completed_focus = GER_panzergrenadier
+				always = no # BN_MISSING_FOCUS: GER_panzergrenadier
 			}
 		}
 
