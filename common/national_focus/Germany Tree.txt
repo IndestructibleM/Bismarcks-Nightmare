@@ -1046,10 +1046,16 @@ focus_tree = {
 		ai_will_do = {
 			factor = 2
 		}
+        available = {
+            has_war = no
+        }
+        bypass = {
+            NOT = { has_war_with = FRA }
+            2608 = { owns_or_subject_of = yes }
+        }
         prerequisite = {
             focus = GER_integrate_upper_germany
         }
-
         prerequisite = {
             focus = GER_instigate_a_rhine_revolution
             focus = GER_invade_the_rhineland

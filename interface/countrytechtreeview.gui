@@ -241,7 +241,14 @@ guiTypes = {
 				}
 
 			}
-
+			
+			gridboxtype = {
+				name = "supply_upgrades_tree"
+				position = { x = 140 y = 70 }
+				size = { width = 520 height = 800 }
+				slotsize = { width = 70 height = 70 }
+				format = "LEFT"
+			}
 
 			gridboxtype = {
 				name = "support_weapons_tree"
@@ -3303,7 +3310,7 @@ guiTypes = {
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
-
+	
 			gridboxtype = {
 				name = "basic_machine_tools_tree"
 				position = { x = 0 y = 172 }
