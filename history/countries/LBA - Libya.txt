@@ -7,15 +7,15 @@ set_technology = {
 	tech_recon = 1
 }
 set_politics = {
-	ruling_party = ultranationalism
+	ruling_party = despotism
 	last_election = "1934.3.26"
 	election_frequency = 60
 	elections_allowed = no
 }
 
 set_popularities = {
-	despotism = 20
-	ultranationalism = 75
+	despotism = 60
+	ultranationalism = 35
 	liberalism = 3
 	communism = 2
 }

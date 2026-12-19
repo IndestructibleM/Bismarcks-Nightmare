@@ -273,6 +273,11 @@ focus_tree = {
         prerequisite = { focus = FRA_overtures_with_spain }
         cost = 5
         ai_will_do = { factor = 2 }
+        available = {
+            has_army_manpower = {
+				size > 400000
+			}
+        }
         completion_reward = { 
             give_guarantee = SWE
             give_guarantee = DEN

@@ -7,6 +7,10 @@ set_convoys = 300
 
 every_owned_state = {
 	set_state_flag = FRA_INITIAL_STATE
+	if = {
+		limit = { is_core_of = BEL }
+		add_core_of = FRA
+	}
 }
 
 if = {

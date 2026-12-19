@@ -117,4 +117,21 @@ on_actions = {
 			}
 		}
 	}
+	on_capitulation = {
+		effect = {
+			if = {
+				limit = {
+					ROOT = { tag = PER }
+					FROM = {
+						is_in_faction_with = FRA
+						FRA = { is_faction_leader = yes }
+                    }	
+				}
+				FRA = {
+					white_peace = PER
+					puppet = PER 
+				}
+			}
+		}
+	}
 }
