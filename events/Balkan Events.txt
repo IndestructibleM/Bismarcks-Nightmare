@@ -185,6 +185,14 @@ country_event = {
 		}
 		white_peace = HUN
 		white_peace = BUL
+		ROM = {
+			white_peace = HUN
+			white_peace = BUL
+		}
+		GRE = {
+			white_peace = HUN
+			white_peace = BUL
+		}
 	}
 }
 
