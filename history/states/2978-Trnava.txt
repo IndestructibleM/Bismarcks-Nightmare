@@ -6,8 +6,7 @@ state={
 		1014 6411 13354 20074 
 	}
 	history = {
-		owner = SLO
-		add_core_of = SLO
+		owner = HUN		add_core_of = SLO  add_core_of = HUN
 		buildings = {
 			infrastructure = 3
 

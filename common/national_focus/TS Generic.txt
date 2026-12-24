@@ -195,6 +195,7 @@ focus_tree = {
 		available = {
 			OR = {
 				has_government = ultranationalism
+				has_government = reactionism
 				has_government = despotism
 			}
 		}
@@ -209,16 +210,14 @@ focus_tree = {
 		x = 1
 		y = 2
 		available = {
-		OR = {
 			has_government = ultranationalism
-		}
 		}
 		ai_will_do = {
 			factor = 2
 		}
 		prerequisite = { focus = gen_advancing_the_old_world }
 		completion_reward = {
-			add_ideas = gen_tradition_idea
+			add_ideas = gen_dictatorship_idea
 		}
 	}
 	focus = {
@@ -231,6 +230,7 @@ focus_tree = {
 		available = {
 		OR = {
 			has_government = despotism
+			has_government = reactionism
 		}
 		}
 		ai_will_do = {
@@ -239,7 +239,8 @@ focus_tree = {
 		mutually_exclusive = { focus = gen_the_national_state }
 		prerequisite = { focus = gen_advancing_the_old_world }
 		completion_reward = {
-			add_ideas = gen_dictatorship_idea
+			
+			add_ideas = gen_tradition_idea
 		}
 	}
 	focus = {
@@ -1461,35 +1462,7 @@ focus_tree = {
 		prerequisite = { focus = gen_highest_science }
 		prerequisite = { focus = gen_plan_ports }
 		completion_reward = {
-			upgrade_dvl_law = yes
-		}
-	}
-	focus = {
-		id = gen_become_death
-		icon = GFX_goal_generic_become_death
-		relative_position_id = gen_militarization
-		cost = 6
-		x = 0
-		y = 5
-		ai_will_do = {
-			factor = 2
-		}
-		prerequisite = {
-			focus = gen_common_soldier 
-			focus = gen_warrior_soldier
-		}
-		prerequisite = {
-			focus = gen_armor_of_masses 
-			focus = gen_armor_of_gods
-		}
-		prerequisite = { focus = gen_highest_science }
-		prerequisite = { focus = gen_plan_ports }
-		completion_reward = {
-			add_tech_bonus = {
-				bonus = 1.5
-				uses = 1
-				category = WMD
-			}
+			add_research_slot = 1
 		}
 	}
 	focus = {
@@ -1526,7 +1499,7 @@ focus_tree = {
 		ai_will_do = {
 			factor = 2
 		}
-		available = { date > 1958.1.1 }
+		available = { date > 1928.1.1 }
 		prerequisite = { 
 			focus = gen_genesis_of_a_nation
 		}
