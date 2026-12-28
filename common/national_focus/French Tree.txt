@@ -68,7 +68,17 @@ focus_tree = {
         prerequisite = { focus = FRA_imperial_mission }
         cost = 5
         ai_will_do = { factor = 2 }
-        completion_reward = { }
+        available = {
+            NLD = { is_in_faction = no }
+        }
+        completion_reward = {
+            add_to_faction = HOL
+            add_to_war = {
+                targeted_alliance = HOL
+                enemy = NLD
+                hostility_reason = asked_to_join
+            }
+        }
     }
 
     focus = {
@@ -106,7 +116,7 @@ focus_tree = {
         ai_will_do = { factor = 2 }
         completion_reward = {
             add_to_faction = ROM
-            give_guarantee = SLO
+            give_guarantee = SER
         }
     }
 
@@ -218,6 +228,7 @@ focus_tree = {
             has_war = no
         }
         completion_reward = { 
+            add_threat = 3
             create_wargoal = {
                 type = puppet_wargoal_focus
                 target = PER
@@ -274,9 +285,9 @@ focus_tree = {
         cost = 5
         ai_will_do = { factor = 2 }
         available = {
-            has_army_manpower = {
-				size > 400000
-			}
+            GER = {
+                owns_state = 1706
+            }
         }
         completion_reward = { 
             give_guarantee = SWE

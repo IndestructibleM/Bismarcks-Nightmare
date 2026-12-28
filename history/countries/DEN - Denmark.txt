@@ -34,10 +34,10 @@ set_autonomy = {
 	freedom_level = 0.4
 }
 
-give_guarantee = SHL
-give_military_access = SHL
-SHL = {
-	give_military_access = DEN
+set_autonomy = {
+	target = SHL
+	autonomous_state = autonomy_dominion
+	freedom_level = 0.4
 }
 
 #### COUNTRY LEADERS ####

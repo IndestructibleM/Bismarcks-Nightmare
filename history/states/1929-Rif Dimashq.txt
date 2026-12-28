@@ -3,8 +3,8 @@ state={
 	id=1929
 	name="STATE_1929"
 	history = {
-		owner = SYR
-		add_core_of = SYR
+		owner = JOR
+		add_core_of = JOR
 		buildings = {
 			infrastructure = 2
 		}

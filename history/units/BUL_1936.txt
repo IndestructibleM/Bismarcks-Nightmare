@@ -15,7 +15,7 @@
 		infantry = { x = 2 y = 2 }
 	}
 	support = {
-		engineer = { x = 0 y = 0 }   
+		artillery = { x = 0 y = 0 }   
 	}
 }
 
@@ -45,7 +45,7 @@ units = {
 		location = 20366 # Sofia
 		division_template = "Konna Divizija"
 		start_experience_factor = 0.2
-		start_equipment_factor = 0.3
+		start_equipment_factor = 0.95
 
 	}
 	division = {
@@ -57,7 +57,7 @@ units = {
 		location = 20366 # Sofia
 		division_template = "Konna Divizija"
 		start_experience_factor = 0.2
-		start_equipment_factor = 0.3
+		start_equipment_factor = 0.95
 
 	}
 
@@ -71,7 +71,7 @@ units = {
 		location = 20366 # Sofia
 		division_template = "Pekhotna Divizija"
 		start_experience_factor = 0.2
-		start_equipment_factor = 0.3
+		start_equipment_factor = 0.95
 
 	}
 	division = {
@@ -83,7 +83,32 @@ units = {
 		location = 3963 # Dupnica
 		division_template = "Pekhotna Divizija"
 		start_experience_factor = 0.2
-		start_equipment_factor = 0.3
+		start_equipment_factor = 0.95
+
+	}
+	
+	division = {
+		#name = "1-va 'Sofiya' Pekhotna Divizija"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 11
+		}
+		location = 20366 # Sofia
+		division_template = "Pekhotna Divizija"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
+
+	}
+	division = {
+		#name = "7-ma 'Dupnica' Pekhotna Divizija"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 12
+		}
+		location = 3963 # Dupnica
+		division_template = "Pekhotna Divizija"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.95
 
 	}
 
@@ -97,7 +122,7 @@ units = {
 		location = 14892 # Plovdiv
 		division_template = "Pekhotna Divizija"
 		start_experience_factor = 0.2
-		start_equipment_factor = 0.3
+		start_equipment_factor = 0.95
 
 	}
 	division = {
@@ -109,7 +134,7 @@ units = {
 		location = 20364 # Stara Zagora
 		division_template = "Pekhotna Divizija"
 		start_experience_factor = 0.2
-		start_equipment_factor = 0.3
+		start_equipment_factor = 0.95
 
 	}
 	division = {
@@ -121,7 +146,7 @@ units = {
 		location = 20362 # Kărdžali
 		division_template = "Pekhotna Divizija"
 		start_experience_factor = 0.2
-		start_equipment_factor = 0.3
+		start_equipment_factor = 0.95
 
 	}
 
@@ -135,7 +160,7 @@ units = {
 		location = 20373  # Sliven
 		division_template = "Pekhotna Divizija"
 		start_experience_factor = 0.2
-		start_equipment_factor = 0.3
+		start_equipment_factor = 0.95
 
 	}
 	division = {
@@ -147,7 +172,7 @@ units = {
 		location = 20363  # Shumen
 		division_template = "Pekhotna Divizija"
 		start_experience_factor = 0.2
-		start_equipment_factor = 0.3
+		start_equipment_factor = 0.95
 
 	}
 
@@ -161,7 +186,7 @@ units = {
 		location = 4965  # Ruse
 		division_template = "Pekhotna Divizija"
 		start_experience_factor = 0.2
-		start_equipment_factor = 0.3
+		start_equipment_factor = 0.95
 
 	}
 	division = {
@@ -173,7 +198,7 @@ units = {
 		location = 20381  # Vraca
 		division_template = "Pekhotna Divizija"
 		start_experience_factor = 0.2
-		start_equipment_factor = 0.3
+		start_equipment_factor = 0.95
 
 	}
 	division = {
@@ -185,7 +210,7 @@ units = {
 		location = 20364  # Pleven
 		division_template = "Pekhotna Divizija"
 		start_experience_factor = 0.2
-		start_equipment_factor = 0.3
+		start_equipment_factor = 0.95
 
 	}
 }

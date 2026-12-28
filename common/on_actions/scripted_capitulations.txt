@@ -93,25 +93,18 @@ on_actions = {
 		effect = {
 			if = {
 				limit = {
-					OR = {
-						ROOT = { tag = LBA }
-						ROOT = { tag = SYR }
-						ROOT = { tag = JOR }
-						ROOT = { tag = ALW }
-						ROOT = { tag = PAL }
-						ROOT = { tag = LEB }
-						ROOT = { tag = JBS }
-						ROOT = { tag = IRQ }
+					ROOT = {
+						tag = JOR
 					}
 					FROM = {
 						tag = FRA
                     }	
 				}
 				FRA = {
-					white_peace = ROOT
-					annex_country = {
-						target = ROOT
-						transfer_troops = no
+					white_peace = JOR
+					set_autonomy = {
+						target = JOR
+						autonomous_state = autonomy_colony
 					}
 				}
 			}
@@ -129,7 +122,10 @@ on_actions = {
 				}
 				FRA = {
 					white_peace = PER
-					puppet = PER 
+					set_autonomy = {
+						target = PER
+						autonomous_state = autonomy_colony
+					}
 				}
 			}
 		}

@@ -2,7 +2,7 @@ state={
 	id=1899
 	name="STATE_1899"
 	history = {
-		owner = PAL		add_core_of = PAL
+		owner = JOR		add_core_of = JOR
 		victory_points = { 21241 2 }
 		buildings = {
 			infrastructure = 3

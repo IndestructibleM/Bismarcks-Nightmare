@@ -5,10 +5,11 @@ state={
 		18642 21287 
 	}
 	history={
-		owner = SYR
-		add_core_of = SYR
+		owner = JOR
+		add_core_of = JOR
 		add_core_of = JDZ
-		owner = JBS		add_core_of = JBS
+		owner = JOR
+		add_core_of = JOR
 		buildings = {
 			infrastructure = 1
 		}

@@ -58,6 +58,7 @@ country_event = {
 			target = BNT
 			type = annex_everything
 		}
+		add_threat = 5
 		BUL = { country_event = { id = balkans.4 days = 8 } }
 	}
 }

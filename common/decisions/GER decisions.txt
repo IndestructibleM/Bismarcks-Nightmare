@@ -1,6 +1,3 @@
-foreign_politics = {
-}
-
 political_actions = {
 	AUS_win_against_hungary_revolts = {
 		icon = GFX_decision_generic_operation

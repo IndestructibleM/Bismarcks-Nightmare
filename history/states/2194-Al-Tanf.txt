@@ -7,7 +7,8 @@ state={
 		owner = TUR
 		victory_points = { 21292 1 }
 		add_core_of = SYR
-		owner = JBS		add_core_of = JBS
+		owner = JOR
+		add_core_of = JOR
 		buildings = {
 			infrastructure = 1
 

@@ -18,7 +18,7 @@ set_technology = {
 #	naval_bomber1 = 1
 }
 
-set_convoys = 20
+set_convoys = 40
 
 
 set_politics = {
@@ -42,41 +42,6 @@ create_country_leader = {
 	traits = {
 		#
 	}
-}
-
-set_autonomy = {
-	target = SYR
-	autonomous_state = autonomy_integrated_puppet
-}
-
-set_autonomy = {
-	target = IRQ
-	autonomous_state = autonomy_integrated_puppet
-}
-
-set_autonomy = {
-	target = LEB
-	autonomous_state = autonomy_integrated_puppet
-}
-
-set_autonomy = {
-	target = PAL
-	autonomous_state = autonomy_integrated_puppet
-}
-
-set_autonomy = {
-	target = JBS
-	autonomous_state = autonomy_integrated_puppet
-}
-
-set_autonomy = {
-	target = HJZ
-	autonomous_state = autonomy_integrated_puppet
-}
-
-set_autonomy = {
-	target = ALW
-	autonomous_state = autonomy_integrated_puppet
 }
 
 create_country_leader = {

@@ -580,9 +580,9 @@
  GER_german_socialism_union_DEF: "the German Volksunion"
  GER_german_socialism_union_communism: "German Socialist Volksunion"
  GER_german_socialism_union_communism_DEF: "the German Socialist Volksunion"
- GER_strasserite_state_ultranationalism: "German Volksreich" # was Strasserite State of Germany
- GER_strasserite_state_ultranationalism_DEF: "the German Volksreich"
- GER_strasserite_state_ultranationalism_ADJ: "Volksdeutsche"
+ GER_strasserite_state_ultranationalism: "Greater German Reich" # was Strasserite State of Germany
+ GER_strasserite_state_ultranationalism_DEF: "the Greater German Reich"
+ GER_strasserite_state_ultranationalism_ADJ: "German"
  PRC_proclaimed_communism:0 "People's Republic of China"
  PRC_proclaimed_communism_DEF:0 "the People's Republic of China"
  PRC_proclaimed_liberalism:0 "Republic of China"
@@ -613,8 +613,8 @@
  JAP_showa_restoration_despotism_DEF:0 "the Empire of Japan"
  JAP_showa_restoration_socialism_DEF:0 "the State of Japan"
  JAP_showa_restoration_communism_DEF:0 "the Japanese People's Republic"
- GER_greater_german_reich_ultranationalism: "Greater Germanic Reich"
- GER_greater_german_reich_ultranationalism_DEF: "the Greater Germanic Reich"
+ GER_greater_german_reich_ultranationalism: "Greater German Reich"
+ GER_greater_german_reich_ultranationalism_DEF: "the Greater German Reich"
  GER_greater_german_reich_ultranationalism_ADJ: "Germanic"
  CHI_warlord_PRC_ultranationalism:0 "Chinese Empire"
  CHI_warlord_PRC_ultranationalism_DEF:0 "the Chinese Empire"

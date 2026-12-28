@@ -3,7 +3,8 @@ state={
 	id=1204
 	name="STATE_1204"
 	history = {
-		owner = LEB		add_core_of = LEB
+		owner = JOR
+		add_core_of = JOR
 		victory_points = { 15659 10 }
 		buildings = {
 			15659 = { naval_base = 1 }

@@ -1313,7 +1313,8 @@
  religion3: "Freedom of Worship"
  religion4: "State Religion"
  religion5: "Theocratic State"
-   #COMMUNISM
+ GER_intervene_in_dutch: "Intervene in the Dutch Civil War"
+   #COMMUNI
       
     GER_communism:0 "Free Socialist Republic of Germany"
     GER_communism_DEF:0 "the Free Socialist Republic of Germany"
@@ -1800,27 +1801,27 @@
 
    #COMMUNISM
 
-    JOR_communism:0 "Socialist Republic of Jordan"
-    JOR_communism_DEF:0 "the Socialist Republic of Jordan"
-    JOR_communism_ADJ:0 "Jordanian"
+    JOR_communism:0 "United Republic of Arabia"
+    JOR_communism_DEF:0 "the United Republic of Arabia"
+    JOR_communism_ADJ:0 "Arabian"
 
    #DEMOCRATIC
 
-    JOR_liberalism:0 "Kingdom of Transjordan"
-    JOR_liberalism_DEF:0 "the Hashemite Kingdom of Transjordan"
-    JOR_liberalism_ADJ:0 "Jordanian"
+    JOR_liberalism:0 "Hashemite Kingdom of Arabia"
+    JOR_liberalism_DEF:0 "the Hashemite Kingdom of Arabia"
+    JOR_liberalism_ADJ:0 "Hashemite"
 
    #FASCISM
 
-    JOR_ultranationalism:0 "Kingdom of Transjordan"
-    JOR_ultranationalism_DEF:0 "the Hashemite Kingdom of Transjordan"
-    JOR_ultranationalism_ADJ:0 "Jordanian"
+    JOR_ultranationalism:0 "Hashemite Kingdom of Arabia"
+    JOR_ultranationalism_DEF:0 "the Hashemite Kingdom of Arabia"
+    JOR_ultranationalism_ADJ:0 "Hashemite"
 
    #NEUTRALITY
 
-    JOR_despotism:0 "Kingdom of Transjordan"
-    JOR_despotism_DEF:0 "the Hashemite Kingdom of Transjordan"
-    JOR_despotism_ADJ:0 "Jordanian"
+    JOR_despotism:0 "Hashemite Kingdom of Arabia"
+    JOR_despotism_DEF:0 "the Hashemite Kingdom of Arabia"
+    JOR_despotism_ADJ:0 "Hashemite"
 
    #TAG
 

@@ -3,9 +3,10 @@ state={
 	id=1262
 	name="STATE_1262"
 	history = {
-		owner = IRQ
-		add_core_of = IRQ
-		owner = JBS		add_core_of = JBS
+		owner = JOR
+		add_core_of = JOR
+		owner = JOR
+		add_core_of = JOR
 		buildings = {
 			infrastructure = 1
 		}

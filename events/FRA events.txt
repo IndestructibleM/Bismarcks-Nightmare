@@ -24,7 +24,6 @@ country_event = {
 		set_cosmetic_tag = FRA_republic
 		release = FLA
 		release = WLN
-		give_military_access = GER
 		GER = {
 			transfer_state = 1756
 			transfer_state = 506
@@ -58,7 +57,7 @@ country_event = {
 			}
 			puppet = FLA
 			puppet = WLN
-			add_to_facton = FRA
+			add_to_faction = FRA
 		}
 		if = {
 			limit = { has_war_with = ITA }

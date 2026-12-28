@@ -241,7 +241,6 @@ add_to_faction = FRA
 add_to_faction = RHN
 add_to_faction = TUN
 add_to_faction = MOR
-add_to_faction = HOL
 add_to_faction = VAT
 
 recruit_character = FRA_Victor_Napoleon

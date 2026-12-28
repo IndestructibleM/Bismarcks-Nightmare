@@ -121,7 +121,10 @@ recruit_character = NLD_pierre_versteegh
 recruit_character = NLD_gerrit_hendrik_kersten
 recruit_character = NLD_hugo_sinclair_de_rochemont
 
-
+declare_war_on = {
+	target = HOL
+	type = annex_everything
+}
 ### VARIANTS ###
 # 1936 Start #
 
