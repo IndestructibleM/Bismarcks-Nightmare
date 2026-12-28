@@ -112,7 +112,6 @@ country_event = {
 	option = { 
 		name = bavaria.6.a
 		trigger = { 
-			despotism > 0.30 
 			ultranationalism < 0.15
 			reactionism < 0.15
 		}
@@ -122,7 +121,7 @@ country_event = {
 	option = { 
 		name = bavaria.6.b
 		trigger = { 
-			reactionism > 0.25
+			reactionism > 0.20
 		}
 		set_country_flag = FinishedRedMarch
 	}
@@ -130,7 +129,7 @@ country_event = {
 	option = { 
 		name = bavaria.6.c
 		trigger = { 
-			ultranationalism > 0.25
+			ultranationalism > 0.20
 		}
 		set_country_flag = FinishedRedMarch
 	}
