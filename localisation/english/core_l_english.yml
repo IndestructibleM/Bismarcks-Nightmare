@@ -2058,3 +2058,4 @@
  CHANGE_DESIGN_FOLDER_POPUP_BODY: "Select an existing folder to move this design to, or enter a name to create a new folder."
  OVERWRITE_EXISTING: "Overwrite the template this was created from?"
  OVERWRITE_EXISTING_DESIGN_DESC: "§GClick§! to toggle overwrite design setting.\nThis design was created from an existing template. If this is checked, then the existing design will be overwritten."
+ ministers_slots: "Ministers"

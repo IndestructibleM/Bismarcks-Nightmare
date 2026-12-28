@@ -25,17 +25,20 @@ set_technology = {
 }
 set_grand_doctrine = grand_battleplan
 
+country_event = { id = bavaria.1 days = 45 }
 
 set_politics = {
 	ruling_party = despotism
-	last_election = "1936.1.1"
+	last_election = "1925.1.1"
 	election_frequency = 48
 	elections_allowed = no
 }
 
 set_popularities = {
 	liberalism = 10
-	ultranationalism = 5
-	communism = 10
-	despotism = 75
+	conservative = 20
+	ultranationalism = 15
+	reactionism = 15
+	communism = 5
+	despotism = 35
 }

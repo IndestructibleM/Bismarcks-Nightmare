@@ -1,0 +1,6 @@
+﻿l_russian:
+ HUN_sieze_szobranc:0 "Захватить Собранце"
+ GER_sieze_danzig:0 "Захватить Данциг"
+ ROM_integrate_transnistria:0 "Интегрировать Транснистрию"
+ ROM_retake_bessarabia:0 "Вернуть Бессарабию"
+ SLO_annex_border_territory:0 "Аннексировать [1440.GetName] и [1441.GetName]"

@@ -5,7 +5,6 @@ country_event = {
 	title = bavaria.1.t
 	desc = desc.temp.d
 
-	fire_only_once = yes
 	is_triggered_only = yes
 
 	option = { 
@@ -20,12 +19,12 @@ country_event = {
 	title = bavaria.2.t
 	desc = desc.temp.d
 
-	fire_only_once = yes
 	is_triggered_only = yes
 
 	option = { 
 		name = bavaria.2.a
 		set_demilitarized_zone = 1790
+		country_event = { id = bavaria.3 days = 3 }
 	}
 
 }
@@ -36,17 +35,21 @@ country_event = {
 	title = bavaria.3.t
 	desc = desc.temp.d
 
-	fire_only_once = yes
 	is_triggered_only = yes
 
 	option = { 
 		name = bavaria.3.a
+		add_popularity = { ideology = reactionism popularity = 0.08 }
+		country_event = { id = bavaria.4 days = 3 }
 	}
 
 	option = { 
 		name = bavaria.3.b
+		add_popularity = { ideology = despotism popularity = 0.02 }
+		add_popularity = { ideology = conservative popularity = 0.02 }
+		country_event = { id = bavaria.4 days = 3 }
 	}
-
+	
 }
 
 country_event = {
@@ -54,17 +57,21 @@ country_event = {
 	title = bavaria.4.t
 	desc = desc.temp.d
 
-	fire_only_once = yes
 	is_triggered_only = yes
 
 	option = { 
 		name = bavaria.4.a
+		add_popularity = { ideology = ultranationalism popularity = 0.08 }
+		country_event = { id = bavaria.5 days = 3 }
 	}
 
 	option = { 
 		name = bavaria.4.b
+		add_popularity = { ideology = despotism popularity = 0.02 }
+		add_popularity = { ideology = conservative popularity = 0.02 }
+		country_event = { id = bavaria.5 days = 3 }
 	}
-
+	
 }
 
 country_event = {
@@ -72,19 +79,25 @@ country_event = {
 	title = bavaria.5.t
 	desc = desc.temp.d
 
-	fire_only_once = yes
 	is_triggered_only = yes
 
 	option = { 
 		name = bavaria.5.a
+		add_popularity = { ideology = reactionism popularity = 0.08 }
+		country_event = { id = bavaria.6 days = 3 }
 	}
 
 	option = { 
 		name = bavaria.5.b
+		add_popularity = { ideology = ultranationalism popularity = 0.08 }
+		country_event = { id = bavaria.6 days = 3 }
 	}
 
 	option = { 
 		name = bavaria.5.c
+		add_popularity = { ideology = despotism popularity = 0.04 }
+		add_popularity = { ideology = conservative popularity = 0.04 }
+		country_event = { id = bavaria.6 days = 3 }
 	}
 
 }
@@ -94,19 +107,31 @@ country_event = {
 	title = bavaria.6.t
 	desc = desc.temp.d
 
-	fire_only_once = yes
 	is_triggered_only = yes
 
 	option = { 
 		name = bavaria.6.a
+		trigger = { 
+			despotism > 0.30 
+			ultranationalism < 0.15
+			reactionism < 0.15
+		}
+		set_country_flag = FinishedRedMarch
 	}
 
 	option = { 
 		name = bavaria.6.b
+		trigger = { 
+			reactionism > 0.25
+		}
+		set_country_flag = FinishedRedMarch
 	}
 
 	option = { 
 		name = bavaria.6.c
+		trigger = { 
+			ultranationalism > 0.25
+		}
+		set_country_flag = FinishedRedMarch
 	}
-
 }

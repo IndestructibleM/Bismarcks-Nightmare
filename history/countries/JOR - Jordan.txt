@@ -1,6 +1,6 @@
 ﻿capital = 1911
 
-#oob = ""
+oob = "IRQ_1936"
 
 # Starting tech
 set_technology = {

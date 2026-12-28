@@ -1,0 +1,37 @@
+ideas = {
+	country = {
+		FRA_the_parliamentary_expirement = {
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				liberalism_drift = 0.02
+				socialism_drift = 0.01
+				conservatism_drift = 0.02
+			}
+			#picture = GER_wage_war_on_capitalism
+		}
+		FRA_eldest_daughter_of_the_church = {
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				stability_factory = 0.075
+				political_power_factor = 0.05
+				drift_defence_factor = 0.15
+				opinion_gain_monthly = 5
+			}
+			#picture = GER_wage_war_on_capitalism
+		}
+		FRA_laurels_of_the_old_guard = {
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				experience_gain_army_factor = -0.35
+				land_doctrine_cost_factor = 1
+			}
+			#picture = GER_wage_war_on_capitalism
+		}
+	}
+}

@@ -1,0 +1,39 @@
+﻿l_russian:
+ 
+  bavaria.1.t: "День короля Рупрехта!"
+  bavaria.1.a: "Вперёд, с честью!"
+
+  bavaria.2.t: "Красный марш в Мюнхене!"
+  bavaria.2.a: "Мы должны остановить этих коммунистов!"
+
+  bavaria.3.t: "Фрайкор предлагает помощь"
+  bavaria.3.a: "Принять их помощь"
+  bavaria.3.b: "Отклонить предложение"
+
+  bavaria.4.t: "Мюнхенский кружок «Шварц» предлагает помощь"
+  bavaria.4.a: "Принять их помощь"
+  bavaria.4.b: "Нет, спасибо"
+
+  bavaria.5.t: "Восстание коммунаров разгорается"
+  bavaria.5.a: "Призвать фрайкор"
+  bavaria.5.b: "Призвать мюнхенский кружок «Шварц»"
+  bavaria.5.c: "Занять город"
+
+ 
+  bavaria.6.t: "Революционеры разгромлены"
+  bavaria.6.a: "Фрайкор свергает парламент"
+  bavaria.6.b: "Марш на Мюнхен"
+  bavaria.6.c: "Всё снова в порядке!"
+
+ BAY_to_banish_prussian_spartakism:0 "Изгнать прусский спартакизм"
+ BAY_stahlpakt:0 "Стальной пакт"
+ BAY_catholics_against_communism:0 "Католики против коммунизма"
+ BAY_all_german_liberation_conference:0 "Всегерманская освободительная конференция"
+ BAY_meeting_with_the_danes:0 "Встреча с датчанами"
+ BAY_vienna_for_victory:0 "Вена — ради победы"
+ BAY_the_industrial_compact:0 "Промышленный договор"
+ BAY_request_rhenish_involvement:0 "Просить Рейнланд об участии"
+ BAY_the_munich_declaration:0 "Мюнхенская декларация"
+ BAY_let_the_freikorps_recruit_freely:0 "Разрешить фрайкору свободный набор"
+ BAY_prepare_the_economy_for_war:0 "Подготовить экономику к войне"
+ BAY_war_for_the_fate_of_the_fatherland:0 "Война за судьбу Отечества"

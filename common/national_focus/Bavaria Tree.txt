@@ -1,0 +1,235 @@
+focus_tree = {
+    id = bavaria
+    country = {
+        factor = 0
+        modifier = {
+            add = 10
+            tag = BAY
+        }
+    }
+    default = no
+
+    shared_focus = shared_gen_economic_modernization
+    shared_focus = shared_gen_militarization
+    shared_focus = shared_gen_skies_and_seas
+
+    allow_branch = {
+        always = yes
+    }
+
+    focus = {
+        id = BAY_to_banish_prussian_spartakism
+        x = 6
+        y = 0
+        icon = GFX_focus_GER_end_european_communism
+        ai_will_do = {
+            factor = 2
+        }
+        available = {
+            has_country_flag = FinishedRedMarch
+        }
+        cost = 5
+        completion_reward = {
+        }
+        mutually_exclusive = {
+            focus = BAY_stahlpakt
+        }
+    }
+
+    focus = {
+        id = BAY_stahlpakt
+        x = 2
+        y = 0
+        icon = GFX_goal_authority
+        ai_will_do = {
+            factor = 2
+        }
+        available = {
+            has_country_flag = FinishedRedMarch
+        }
+        cost = 5
+        completion_reward = {
+        }
+        relative_position_id = BAY_to_banish_prussian_spartakism
+        mutually_exclusive = {
+            focus = BAY_to_banish_prussian_spartakism
+        }
+    }
+
+    focus = {
+        id = BAY_catholics_against_communism
+        x = -1
+        y = 1
+        icon = GFX_BEL_Improve_Catholic_Relations
+        ai_will_do = {
+            factor = 2
+        }
+        cost = 5
+        completion_reward = {
+        }
+        relative_position_id = BAY_to_banish_prussian_spartakism
+        prerequisite = {
+            focus = BAY_to_banish_prussian_spartakism
+        }
+    }
+
+    focus = {
+        id = BAY_all_german_liberation_conference
+        x = 1
+        y = 1
+        icon = GFX_goal_generic_join_faction
+        ai_will_do = {
+            factor = 2
+        }
+        cost = 5
+        completion_reward = {
+        }
+        relative_position_id = BAY_to_banish_prussian_spartakism
+        prerequisite = {
+            focus = BAY_to_banish_prussian_spartakism
+            focus = BAY_stahlpakt
+        }
+    }
+
+    focus = {
+        id = BAY_meeting_with_the_danes
+        x = 3
+        y = 1
+        icon = GFX_focus_DEN_danish_freedom
+        ai_will_do = {
+            factor = 2
+        }
+        cost = 5
+        completion_reward = {
+        }
+        relative_position_id = BAY_to_banish_prussian_spartakism
+        prerequisite = {
+            focus = BAY_stahlpakt
+        }
+    }
+
+    focus = {
+        id = BAY_vienna_for_victory
+        x = -1
+        y = 2
+        icon = GFX_focus_austrian_cooperation
+        ai_will_do = {
+            factor = 2
+        }
+        cost = 5
+        completion_reward = {
+        }
+        relative_position_id = BAY_to_banish_prussian_spartakism
+        prerequisite = {
+            focus = BAY_catholics_against_communism
+        }
+    }
+
+    focus = {
+        id = BAY_the_industrial_compact
+        x = 1
+        y = 2
+        icon = GFX_goal_generic_debt_negotiations
+        ai_will_do = {
+            factor = 2
+        }
+        cost = 5
+        completion_reward = {
+        }
+        relative_position_id = BAY_to_banish_prussian_spartakism
+        prerequisite = {
+            focus = BAY_all_german_liberation_conference
+        }
+    }
+
+    focus = {
+        id = BAY_request_rhenish_involvement
+        x = 3
+        y = 2
+        icon = GFX_focus_chi_reach_out_to_france
+        ai_will_do = {
+            factor = 2
+        }
+        cost = 5
+        completion_reward = {
+        }
+        relative_position_id = BAY_to_banish_prussian_spartakism
+        prerequisite = {
+            focus = BAY_meeting_with_the_danes
+        }
+    }
+
+    focus = {
+        id = BAY_the_munich_declaration
+        x = 1
+        y = 3
+        icon = GFX_focus_GER_defender_of_democracy
+        ai_will_do = {
+            factor = 2
+        }
+        cost = 5
+        completion_reward = {
+        }
+        relative_position_id = BAY_to_banish_prussian_spartakism
+        prerequisite = {
+            focus = BAY_vienna_for_victory focus = BAY_request_rhenish_involvement
+        }
+        prerequisite = {
+            focus = BAY_the_industrial_compact
+        }
+    }
+
+    focus = {
+        id = BAY_let_the_freikorps_recruit_freely
+        x = 0
+        y = 4
+        icon = GFX_focus_generic_limited_social_mobilization
+        ai_will_do = {
+            factor = 2
+        }
+        cost = 5
+        completion_reward = {
+        }
+        relative_position_id = BAY_to_banish_prussian_spartakism
+        prerequisite = {
+            focus = BAY_the_munich_declaration
+        }
+    }
+
+    focus = {
+        id = BAY_prepare_the_economy_for_war
+        x = 2
+        y = 4
+        icon = GFX_focus_generic_military_industry
+        ai_will_do = {
+            factor = 2
+        }
+        cost = 5
+        completion_reward = {
+        }
+        relative_position_id = BAY_to_banish_prussian_spartakism
+        prerequisite = {
+            focus = BAY_the_munich_declaration
+        }
+    }
+
+    focus = {
+        id = BAY_war_for_the_fate_of_the_fatherland
+        x = 1
+        y = 5
+        icon = GFX_focus_ROM_to_the_bitter_end
+        ai_will_do = {
+            factor = 2
+        }
+        cost = 5
+        completion_reward = {
+        }
+        relative_position_id = BAY_to_banish_prussian_spartakism
+        prerequisite = {
+            focus = BAY_let_the_freikorps_recruit_freely
+        }
+        prerequisite = {
+            focus = BAY_prepare_the_economy_for_war
+        }
+    }
+}

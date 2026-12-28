@@ -1,0 +1,4021 @@
+﻿l_russian:
+
+    economy_model: "Экономическая модель"
+    RUS_communism:0 "Российская социалистическая республика"
+    RUS_communism_DEF:0 "Российская социалистическая республика"
+    RUS_communism_ADJ:0 "Русск"
+    RUS_liberalism:0 "Российская республика"
+    RUS_liberalism_DEF:0 "Российская республика"
+    RUS_liberalism_ADJ:0 "Русск" 
+    RUS_ultranationalism:0 "Российская империя"
+    RUS_ultranationalism_DEF:0 "Российская империя"
+    RUS_ultranationalism_ADJ:0 "Русск"
+    RUS_despotism:0 "Российская империя"
+    RUS_despotism_DEF:0 "Российская империя" 
+    RUS_reactionism:0 "Российская империя"
+    RUS_reactionism_DEF:0 "Российская империя"
+    RUS_ADJ:0 "Русск" 
+    ###ABKHAZIA
+    #COMMUNISM
+
+    ABK_communism:0 "Социалистическая Республика Абхазия"
+    ABK_communism_DEF:0 "Социалистическая Республика Абхазия"
+    ABK_communism_ADJ:0 "Абхазск"
+
+   #DEMOCRATIC
+
+    ABK_liberalism:0 "Республика Абхазия"
+    ABK_liberalism_DEF:0 "Республика Абхазия"
+    ABK_liberalism_ADJ:0 "Абхазск"
+
+   #FASCISM
+
+    ABK_ultranationalism:0 "Легионерское государство Абхазия"
+    ABK_ultranationalism_DEF:0 "Легионерское государство Абхазия"
+    ABK_ultranationalism_ADJ:0 "Абхазск"
+
+   #NEUTRALITY
+
+    ABK_despotism:0 "Республика Абхазия"
+    ABK_despotism_DEF:0 "Республика Абхазия"
+    ABK_despotism_ADJ:0 "Абхазск"
+
+   #TAG
+
+    ABK:0 "Абхазия"
+    ABK_DEF:0 "Абхазское государство"
+    ABK_ADJ:0 "Абхазск"
+
+ ###ALBANIA
+
+   #COMMUNISM
+
+    ALB_communism:0 "Народная Республика Албания"
+    ALB_communism_DEF:0 "Народная Республика Албания"
+    ALB_communism_ADJ:0 "Албанск"
+
+   #DEMOCRATIC
+
+    ALB_liberalism:0 "Республика Албания"
+    ALB_liberalism_DEF:0 "Республика Албания"
+    ALB_liberalism_ADJ:0 "Албанск"
+
+   #FASCISM
+
+    ALB_ultranationalism:0 "Албанское государство"
+    ALB_ultranationalism_DEF:0 "Албанское государство"
+    ALB_ultranationalism_ADJ:0 "Албанск"
+
+   #NEUTRALITY
+
+    ALB_despotism:0 "Албанское королевство"
+    ALB_despotism_DEF:0 "Албанское королевство"
+    ALB_despotism_ADJ:0 "Албанск"
+
+   #TAG
+
+    ALB:0 "Албания"
+    ALB_DEF:0 "Албанское государство"
+    ALB_ADJ:0 "Албанск"
+
+ ###ALGERIA
+
+   #COMMUNISM
+
+    ALG_communism:0 "Алжирская Народная Республика"
+    ALG_communism_DEF:0 "Алжирская Народная Республика"
+    ALG_communism_ADJ:0 "Алжирск"
+
+   #DEMOCRATIC
+
+    ALG_liberalism:0 "Алжирская Народная Республика"
+    ALG_liberalism_DEF:0 "Алжирская Народная Республика"
+    ALG_liberalism_ADJ:0 "Алжирск"
+
+   #FASCISM
+
+    ALG_ultranationalism:0 "Алжирская Народная Республика"
+    ALG_ultranationalism_DEF:0 "Алжирская Народная Республика"
+    ALG_ultranationalism_ADJ:0 "Алжирск"
+
+   #NEUTRALITY
+
+    ALG_despotism:0 "Алжирская Народная Республика"
+    ALG_despotism_DEF:0 "Алжирская Народная Республика"
+    ALG_despotism_ADJ:0 "Алжирск"
+
+   #TAG
+
+    ALG:0 "Алжир"
+    ALG_DEF:0 "Алжирское государство"
+    ALG_ADJ:0 "Алжирск"
+
+ ###AMERICA
+
+   #COMMUNISM
+
+    USA_communism:0 "Соединённые Социалистические Штаты Америки"
+    USA_communism_DEF:0 "Соединённые Социалистические Штаты Америки"
+    USA_communism_ADJ:0 "Американск"
+
+   #DEMOCRATIC
+
+    USA_liberalism:0 "Соединённые Штаты Америки"
+    USA_liberalism_DEF:0 "Соединённые Штаты Америки"
+    USA_liberalism_ADJ:0 "Американск"
+
+   #FASCISM
+
+    USA_ultranationalism:0 "Содружество Америки"
+    USA_ultranationalism_DEF:0 "Содружество Америки"
+    USA_ultranationalism_ADJ:0 "Американск"
+
+   #NEUTRALITY
+
+    USA_despotism:0 "Соединённые Штаты Америки"
+    USA_despotism_DEF:0 "Соединённые Штаты Америки"
+    USA_despotism_ADJ:0 "Американск"
+
+   #TAG
+
+    USA:0 "Америка"
+    USA_DEF:0 "Американские штаты"
+    USA_ADJ:0 "Американск"
+
+  ##CONFEDERACY
+
+   #COMMUNISM
+
+    CSA_communism:0 "Союз Южных Социалистических Штатов"
+    CSA_communism_DEF:0 "Союз Южных Социалистических Штатов"
+    CSA_communism_ADJ:0 "Южноамериканск"
+
+   #DEMOCRATIC
+
+    CSA_liberalism:0 "Конфедеративные Штаты Америки"
+    CSA_liberalism_DEF:0 "Конфедеративные Штаты Америки"
+    CSA_liberalism_ADJ:0 "Конфедеративн"
+
+   #FASCISM
+
+    CSA_ultranationalism:0 "Конфедеративные Штаты Америки"
+    CSA_ultranationalism_DEF:0 "Конфедеративные Штаты Америки"
+    CSA_ultranationalism_ADJ:0 "Конфедеративн"
+
+   #NEUTRALITY
+
+    CSA_despotism:0 "Конфедеративные Штаты Америки"
+    CSA_despotism_DEF:0 "Конфедеративные Штаты Америки"
+    CSA_despotism_ADJ:0 "Конфедеративн"
+
+   #TAG
+
+    CSA:0 "Американский Юг"
+    CSA_DEF:0 "Конфедеративные американские штаты"
+    CSA_ADJ:0 "Конфедеративн"
+
+ ###ANDALUSIA
+
+   #COMMUNISM
+
+    ADU_communism:0 "Андалусское социалистическое государство"
+    ADU_communism_DEF:0 "Андалусское социалистическое государство"
+    ADU_communism_ADJ:0 "Андалузск"
+
+   #DEMOCRATIC
+
+    ADU_liberalism:0 "Республика Андалусия"
+    ADU_liberalism_DEF:0 "Республика Андалусия"
+    ADU_liberalism_ADJ:0 "Андалузск"
+
+   #FASCISM
+
+    ADU_ultranationalism:0 "Андалусское государство"
+    ADU_ultranationalism_DEF:0 "Андалусское государство"
+    ADU_ultranationalism_ADJ:0 "Андалузск"
+
+   #NEUTRALITY
+
+    ADU_despotism:0 "Андалусское государство"
+    ADU_despotism_DEF:0 "Андалусское государство"
+    ADU_despotism_ADJ:0 "Андалузск"
+
+   #TAG
+
+    ADU:0 "Андалусия"
+    ADU_DEF:0 "Андалусское государство"
+    ADU_ADJ:0 "Андалузск"
+
+ ###ARMENIA
+
+   #COMMUNISM
+
+    ARM_communism:0 "Армянская социалистическая республика"
+    ARM_communism_DEF:0 "Армянская социалистическая республика"
+    ARM_communism_ADJ:0 "Армянск"
+
+   #DEMOCRATIC
+
+    ARM_liberalism:0 "Республика Армения"
+    ARM_liberalism_DEF:0 "Республика Армения"
+    ARM_liberalism_ADJ:0 "Армянск"
+
+   #FASCISM
+
+    ARM_ultranationalism:0 "Армянское государство"
+    ARM_ultranationalism_DEF:0 "Армянское государство"
+    ARM_ultranationalism_ADJ:0 "Армянск"
+
+   #NEUTRALITY
+
+    ARM_despotism:0 "Республика Армения"
+    ARM_despotism_DEF:0 "Республика Армения"
+    ARM_despotism_ADJ:0 "Армянск"
+
+   #TAG
+
+    ARM:0 "Армения"
+    ARM_DEF:0 "Армянское государство"
+    ARM_ADJ:0 "Армянск"
+
+ ###AUSTRIA
+
+   #COMMUNISM
+
+    AUS_communism:0 "Австрийская Социалистическая Республика"
+    AUS_communism_DEF:0 "Австрийская Социалистическая Республика"
+    AUS_communism_ADJ:0 "Австрийск"
+
+   #DEMOCRATIC
+
+    AUS_liberalism:0 "Австрийская республика"
+    AUS_liberalism_DEF:0 "Австрийская республика"
+    AUS_liberalism_ADJ:0 "Австрийск"
+
+   #FASCISM
+
+    AUS_ultranationalism:0 "Федеративное государство Австрия"
+    AUS_ultranationalism_DEF:0 "Федеративное государство Австрия"
+    AUS_ultranationalism_ADJ:0 "Австрийск"
+
+   #NEUTRALITY
+
+    AUS_despotism:0 "Австро-Венгерская империя"
+    AUS_despotism_DEF:0 "Австро-Венгерская империя"
+    AUS_despotism_ADJ:0 "Австро-венгерск"
+
+   #TAG
+
+    AUS:0 "Австрия"
+    AUS_DEF:0 "Австрийское государство"
+    AUS_ADJ:0 "Австрийск"
+
+ ###AZERBAIJAN
+
+   #COMMUNISM
+
+    AZR_communism:0 "Азербайджанская социалистическая республика"
+    AZR_communism_DEF:0 "Азербайджанская социалистическая республика"
+    AZR_communism_ADJ:0 "Азербайджанск"
+
+   #DEMOCRATIC
+
+    AZR_liberalism:0 "Демократическая республика Азербайджан"
+    AZR_liberalism_DEF:0 "Демократическая республика Азербайджан"
+    AZR_liberalism_ADJ:0 "Азербайджанск"
+
+   #FASCISM
+
+    AZR_ultranationalism:0 "Легионерское государство Азербайджан"
+    AZR_ultranationalism_DEF:0 "Легионерское государство Азербайджан"
+    AZR_ultranationalism_ADJ:0 "Азербайджанск"
+
+   #NEUTRALITY
+
+    AZR_despotism:0 "Демократическая республика Азербайджан"
+    AZR_despotism_DEF:0 "Демократическая республика Азербайджан"
+    AZR_despotism_ADJ:0 "Азербайджанск"
+
+   #TAG
+
+    AZR:0 "Азербайджан"
+    AZR_DEF:0 "Азербайджанское государство"
+    AZR_ADJ:0 "Азербайджанск"
+    
+    BNT_socialism:0 "Банатская республика"
+    BNT_socialism_DEF:0 "Банатская республика"
+
+ ###BASHKORTOSTAN
+
+   #COMMUNISM
+
+    BSK_communism:0 "Башкирская Социалистическая Республика"
+    BSK_communism_DEF:0 "Башкирская Социалистическая Республика"
+    BSK_communism_ADJ:0 "Башкирск"
+
+   #DEMOCRATIC
+
+    BSK_liberalism:0 "Республика Башкортостан"
+    BSK_liberalism_DEF:0 "Республика Башкортостан"
+    BSK_liberalism_ADJ:0 "Башкирск"
+
+   #FASCISM
+
+    BSK_ultranationalism:0 "Башкирское государство"
+    BSK_ultranationalism_DEF:0 "Башкирское государство"
+    BSK_ultranationalism_ADJ:0 "Башкирск"
+
+   #NEUTRALITY
+
+    BSK_despotism:0 "Республика Башкортостан"
+    BSK_despotism_DEF:0 "Республика Башкортостан"
+    BSK_despotism_ADJ:0 "Башкирск"
+
+   #TAG
+
+    BSK:0 "Башкортостан"
+    BSK_DEF:0 "Башкирское государство"
+    BSK_ADJ:0 "Башкирск"
+
+ ###BASQUE COUNTRY
+
+   #COMMUNISM
+
+    NAV_communism:0 "Баскская коммуна"
+    NAV_communism_DEF:0 "Баскская коммуна"
+    NAV_communism_ADJ:0 "Баскск"
+
+   #DEMOCRATIC
+
+    NAV_liberalism:0 "Баскская республика"
+    NAV_liberalism_DEF:0 "Баскская республика"
+    NAV_liberalism_ADJ:0 "Баскск"
+
+   #FASCISM
+
+    NAV_ultranationalism:0 "Баскское государство"
+    NAV_ultranationalism_DEF:0 "Баскское государство"
+    NAV_ultranationalism_ADJ:0 "Баскск"
+
+   #NEUTRALITY
+
+    NAV_despotism:0 "Королевство Наварра"
+    NAV_despotism_DEF:0 "Королевство Наварра"
+    NAV_despotism_ADJ:0 "Наваррск"
+
+   #TAG
+
+    NAV:0 "Страна Басков"
+    NAV_DEF:0 "Баскское государство"
+    NAV_ADJ:0 "Баскск"
+
+ ###BAVARIA
+
+   #COMMUNISM
+
+    BAY_communism:0 "Баварская Советская Республика"
+    BAY_communism_DEF:0 "Баварская Советская Республика"
+    BAY_communism_ADJ:0 "Баварск"
+
+   #DEMOCRATIC
+
+    BAY_liberalism:0 "Свободное государство Бавария"
+    BAY_liberalism_DEF:0 "Свободное государство Бавария"
+    BAY_liberalism_ADJ:0 "Баварск"
+
+   #FASCISM
+
+    BAY_ultranationalism:0 "Баварское государство"
+    BAY_ultranationalism_DEF:0 "Баварское государство"
+    BAY_ultranationalism_ADJ:0 "Баварск"
+
+   #NEUTRALITY
+
+    BAY_despotism:0 "Королевство Бавария"
+    BAY_despotism_DEF:0 "Королевство Бавария"
+    BAY_despotism_ADJ:0 "Баварск"
+
+   #TAG
+
+    BAY:0 "Бавария"
+    BAY_DEF:0 "Баварское государство"
+    BAY_ADJ:0 "Баварск"
+
+ ###BELGIUM
+
+   #COMMUNISM
+
+    BEL_communism:0 "Бельгийская Социалистическая Республика"
+    BEL_communism_DEF:0 "Бельгийская Социалистическая Республика"
+    BEL_communism_ADJ:0 "Бельгийск"
+
+   #DEMOCRATIC
+
+    BEL_liberalism:0 "Королевство Бельгия"
+    BEL_liberalism_DEF:0 "Королевство Бельгия"
+    BEL_liberalism_ADJ:0 "Бельгийск"
+
+   #FASCISM
+
+    BEL_ultranationalism:0 "Королевство Бельгия"
+    BEL_ultranationalism_DEF:0 "Королевство Бельгия"
+    BEL_ultranationalism_ADJ:0 "Бельгийск"
+
+   #NEUTRALITY
+
+    BEL_despotism:0 "Королевство Бельгия"
+    BEL_despotism_DEF:0 "Королевство Бельгия"
+    BEL_despotism_ADJ:0 "Бельгийск"
+
+   #TAG
+
+    BEL:0 "Бельгия"
+    BEL_DEF:0 "Бельгийское государство"
+    BEL_ADJ:0 "Бельгийск"
+
+ ###BOSNIA
+
+   #COMMUNISM
+
+    BOS_communism:0 "Демократическая Республика Босния и Герцеговина"
+    BOS_communism_DEF:0 "Демократическая Республика Босния и Герцеговина"
+    BOS_communism_ADJ:0 "Боснийск"
+
+   #DEMOCRATIC
+
+    BOS_liberalism:0 "Республика Босния и Герцеговина"
+    BOS_liberalism_DEF:0 "Республика Босния и Герцеговина"
+    BOS_liberalism_ADJ:0 "Боснийск"
+
+   #FASCISM
+
+    BOS_ultranationalism:0 "Независимое государство Босния и Герцеговина"
+    BOS_ultranationalism_DEF:0 "Независимое государство Босния и Герцеговина"
+    BOS_ultranationalism_ADJ:0 "Боснийск"
+
+   #NEUTRALITY
+
+    BOS_despotism:0 "Республика Босния и Герцеговина"
+    BOS_despotism_DEF:0 "Республика Босния и Герцеговина"
+    BOS_despotism_ADJ:0 "Боснийск"
+
+   #TAG
+
+    BOS:0 "Босния и Герцеговина"
+    BOS_DEF:0 "Государство Босния и Герцеговина"
+    BOS_ADJ:0 "Боснийск"
+
+ ###BRITAIN
+
+   #COMMUNISM
+
+    ENG_communism:0 "Британский союз"
+    ENG_communism_DEF:0 "Британский cоюз"
+    ENG_communism_ADJ:0 "Британск"
+
+   #DEMOCRATIC
+
+    ENG_liberalism:0 "Соединённое Королевство"
+    ENG_liberalism_DEF:0 "Соединённое Королевство"
+    ENG_liberalism_ADJ:0 "Британск"
+
+   #FASCISM
+
+    ENG_ultranationalism:0 "Британская империя"
+    ENG_ultranationalism_DEF:0 "Британская империя"
+    ENG_ultranationalism_ADJ:0 "Британск"
+
+   #NEUTRALITY
+
+    ENG_despotism:0 "Соединённое Королевство"
+    ENG_despotism_DEF:0 "Соединённое Королевство"
+    ENG_despotism_ADJ:0 "Британск"
+
+   #TAG
+
+    ENG:0 "Великобритания"
+    ENG_DEF:0 "Британское государство"
+    ENG_ADJ:0 "Британск"
+
+ ###BRITTANY
+
+   #COMMUNISM
+
+    BRI_communism:0 "Бретонская Социалистическая Республика"
+    BRI_communism_DEF:0 "Бретонская Социалистическая Республика"
+    BRI_communism_ADJ:0 "Бретонск"
+
+   #DEMOCRATIC
+
+    BRI_liberalism:0 "Бретонская республика"
+    BRI_liberalism_DEF:0 "Бретонская республика"
+    BRI_liberalism_ADJ:0 "Бретонск"
+
+   #FASCISM
+
+    BRI_ultranationalism:0 "Бретонское национальное государство"
+    BRI_ultranationalism_DEF:0 "Бретонское национальное государство"
+    BRI_ultranationalism_ADJ:0 "Бретонск"
+
+   #NEUTRALITY
+
+    BRI_despotism:0 "Бретонская республика"
+    BRI_despotism_DEF:0 "Бретонская республика"
+    BRI_despotism_ADJ:0 "Бретонск"
+
+   #TAG
+
+    BRI:0 "Бретань"
+    BRI_DEF:0 "Бретонское государство"
+    BRI_ADJ:0 "Бретонск"
+
+ ###BULGARIA
+
+   #COMMUNISM
+
+    BUL_communism:0 "Народная республика Болгария"
+    BUL_communism_DEF:0 "Народная республика Болгария"
+    BUL_communism_ADJ:0 "Болгарск"
+    
+    BUL_socialism:0 "Болгарская республика"
+    BUL_socialism_DEF:0 "Болгарская республика"
+    BUL_socialism_ADJ:0 "Болгарск"
+    BUL_aleksandar_stamboliyski: "Александр Стамболийский"
+   #DEMOCRATIC
+
+    BUL_liberalism:0 "Республика Болгария"
+    BUL_liberalism_DEF:0 "Республика Болгария"
+    BUL_liberalism_ADJ:0 "Болгарск"
+
+   #FASCISM
+
+    BUL_ultranationalism:0 "Болгарское национальное государство"
+    BUL_ultranationalism_DEF:0 "Болгарское национальное государство"
+    BUL_ultranationalism_ADJ:0 "Болгарск"
+
+   #NEUTRALITY
+
+    BUL_despotism:0 "Болгарское царство"
+    BUL_despotism_DEF:0 "Болгарское царство"
+    BUL_despotism_ADJ:0 "Болгарск"
+
+   #TAG
+
+    BUL:0 "Болгария"
+    BUL_DEF:0 "Болгарское государство"
+    BUL_ADJ:0 "Болгарск"
+
+ ###BYELORUSSIA
+
+   #COMMUNISM
+
+    BLR_communism:0 "Белорусская Социалистическая Республика"
+    BLR_communism_DEF:0 "Белорусская Социалистическая Республика"
+    BLR_communism_ADJ:0 "Белорусск"
+
+   #DEMOCRATIC
+
+    BLR_liberalism:0 "Белорусская Народная Республика"
+    BLR_liberalism_DEF:0 "Белорусская Народная Республика"
+    BLR_liberalism_ADJ:0 "Белорусск"
+
+   #FASCISM
+
+    BLR_ultranationalism:0 "Белорусское государство"
+    BLR_ultranationalism_DEF:0 "Белорусское государство"
+    BLR_ultranationalism_ADJ:0 "Белорусск"
+
+   #NEUTRALITY
+
+    BLR_despotism:0 "Белорусская Народная Республика"
+    BLR_despotism_DEF:0 "Белорусская Народная Республика"
+    BLR_despotism_ADJ:0 "Белорусск"
+
+   #TAG
+
+    BLR:0 "Белоруссия"
+    BLR_DEF:0 "Белорусское государство"
+    BLR_ADJ:0 "Белорусск"
+
+ ###CANADA
+
+   #COMMUNISM
+
+    CAN_communism:0 "Канадская Народная Республика"
+    CAN_communism_DEF:0 "Канадская Народная Республика"
+    CAN_communism_ADJ:0 "Канадск"
+
+   #DEMOCRATIC
+
+    CAN_liberalism:0 "Канада"
+    CAN_liberalism_DEF:0 "Канада"
+    CAN_liberalism_ADJ:0 "Канадск"
+
+   #FASCISM
+
+    CAN_ultranationalism:0 "Унитарное Канадское государство"
+    CAN_ultranationalism_DEF:0 "Унитарное Канадское государство"
+    CAN_ultranationalism_ADJ:0 "Канадск"
+
+   #NEUTRALITY
+
+    CAN_despotism:0 "Канада"
+    CAN_despotism_DEF:0 "Канада"
+    CAN_despotism_ADJ:0 "Канадск"
+
+   #TAG
+
+    CAN:0 "Канада"
+    CAN_DEF:0 "Канадское государство"
+    CAN_ADJ:0 "Канадск"
+
+ ###CATALONIA
+
+   #COMMUNISM
+
+    CAT_communism:0 "Союз Каталонии"
+    CAT_communism_DEF:0 "Союз Каталонии"
+    CAT_communism_ADJ:0 "Каталонск"
+
+   #DEMOCRATIC
+
+    CAT_liberalism:0 "Каталонская республика"
+    CAT_liberalism_DEF:0 "Каталонская республика"
+    CAT_liberalism_ADJ:0 "Каталонск"
+
+   #FASCISM
+
+    CAT_ultranationalism:0 "Каталанское государство"
+    CAT_ultranationalism_DEF:0 "Каталанское государство"
+    CAT_ultranationalism_ADJ:0 "Каталонск"
+
+   #NEUTRALITY
+
+    CAT_despotism:0 "Каталонская республика"
+    CAT_despotism_DEF:0 "Каталонская республика"
+    CAT_despotism_ADJ:0 "Каталонск"
+
+   #TAG
+
+    CAT:0 "Каталония"
+    CAT_DEF:0 "Каталанское государство"
+    CAT_ADJ:0 "Каталонск"
+
+ ###CHECHNYA-INGUSHETIA
+
+   #COMMUNISM
+
+    CIN_communism:0 "Чечено-Ингушская Народная Республика"
+    CIN_communism_DEF:0 "Чечено-Ингушская Народная Республика"
+    CIN_communism_ADJ:0 "Чечено-ингушск"
+
+   #DEMOCRATIC
+
+    CIN_liberalism:0 "Чечено-Ингушская республика"
+    CIN_liberalism_DEF:0 "Чечено-Ингушская республика"
+    CIN_liberalism_ADJ:0 "Чечено-ингушск"
+
+   #FASCISM
+
+    CIN_ultranationalism:0 "Чечено-Ингушский эмират"
+    CIN_ultranationalism_DEF:0 "Чечено-Ингушский эмират"
+    CIN_ultranationalism_ADJ:0 "Чечено-ингушск"
+
+   #NEUTRALITY
+
+    CIN_despotism:0 "Чечено-Ингушский эмират"
+    CIN_despotism_DEF:0 "Чечено-Ингушский эмират"
+    CIN_despotism_ADJ:0 "Чечено-ингушск"
+
+   #TAG
+
+    CIN:0 "Чечено-Ингушетия"
+    CIN_DEF:0 "Чечено-Ингушское государство"
+    CIN_ADJ:0 "Чечено-ингушск"
+
+ ###CHUVASHIA
+
+   #COMMUNISM
+
+    CHU_communism:0 "Чувашская Социалистическая Республика"
+    CHU_communism_DEF:0 "Чувашская Социалистическая Республика"
+    CHU_communism_ADJ:0 "Чувашск"
+
+   #DEMOCRATIC
+
+    CHU_liberalism:0 "Чувашская республика"
+    CHU_liberalism_DEF:0 "Чувашская республика"
+    CHU_liberalism_ADJ:0 "Чувашск"
+
+   #FASCISM
+
+    CHU_ultranationalism:0 "Чувашское государство"
+    CHU_ultranationalism_DEF:0 "Чувашское государство"
+    CHU_ultranationalism_ADJ:0 "Чувашск"
+
+   #NEUTRALITY
+
+    CHU_despotism:0 "Чувашская республика"
+    CHU_despotism_DEF:0 "Чувашская республика"
+    CHU_despotism_ADJ:0 "Чувашск"
+
+   #TAG
+
+    CHU:0 "Чувашия"
+    CHU_DEF:0 "Чувашское государство"
+    CHU_ADJ:0 "Чувашск"
+
+ ###CORSICA
+
+   #COMMUNISM
+
+    COR_communism:0 "Корсиканская Народная Республика"
+    COR_communism_DEF:0 "Корсиканская Народная Республика"
+    COR_communism_ADJ:0 "Корсиканск"
+
+   #DEMOCRATIC
+
+    COR_liberalism:0 "Корсиканская Республика"
+    COR_liberalism_DEF:0 "Корсиканская Республика"
+    COR_liberalism_ADJ:0 "Корсиканск"
+
+   #FASCISM
+
+    COR_ultranationalism:0 "Корсиканское государство"
+    COR_ultranationalism_DEF:0 "Корсиканское государство"
+    COR_ultranationalism_ADJ:0 "Корсиканск"
+
+   #NEUTRALITY
+
+    COR_despotism:0 "Корсиканская Республика"
+    COR_despotism_DEF:0 "Корсиканская Республика"
+    COR_despotism_ADJ:0 "Корсиканск"
+
+   #TAG
+
+    COR:0 "Корсика"
+    COR_DEF:0 "Корсиканское государство"
+    COR_ADJ:0 "Корсиканск"
+
+ ###CRIMEA
+
+   #COMMUNISM
+
+    CRI_communism:0 "Народная республика Крым"
+    CRI_communism_DEF:0 "Народная республика Крым"
+    CRI_communism_ADJ:0 "Крымск"
+
+   #DEMOCRATIC
+
+    CRI_liberalism:0 "Народная республика Крым"
+    CRI_liberalism_DEF:0 "Народная республика Крым"
+    CRI_liberalism_ADJ:0 "Крымск"
+
+   #FASCISM
+
+    CRI_ultranationalism:0 "Крымское государство"
+    CRI_ultranationalism_DEF:0 "Крымское государство"
+    CRI_ultranationalism_ADJ:0 "Крымск"
+
+   #NEUTRALITY
+
+    CRI_despotism:0 "Народная республика Крым"
+    CRI_despotism_DEF:0 "Народная республика Крым"
+    CRI_despotism_ADJ:0 "Крымск"
+
+   #TAG
+
+    CRI:0 "Крым"
+    CRI_DEF:0 "Крымское государство"
+    CRI_ADJ:0 "Крымск"
+
+ ###CROATIA
+
+   #COMMUNISM
+
+    CRO_communism:0 "Народная Республика Хорватия"
+    CRO_communism_DEF:0 "Народная Республика Хорватия"
+    CRO_communism_ADJ:0 "Хорватск"
+
+   #DEMOCRATIC
+
+    CRO_liberalism:0 "Республика Хорватия"
+    CRO_liberalism_DEF:0 "Республика Хорватия"
+    CRO_liberalism_ADJ:0 "Хорватск"
+
+   #FASCISM
+
+    CRO_ultranationalism:0 "Свободное государство Хорватия"
+    CRO_ultranationalism_DEF:0 "Свободное государство Хорватия"
+    CRO_ultranationalism_ADJ:0 "Хорватск"
+
+   #NEUTRALITY
+
+    CRO_despotism:0 "Королевство Хорватия"
+    CRO_despotism_DEF:0 "Королевство Хорватия"
+    CRO_despotism_ADJ:0 "Хорватск"
+
+   #TAG
+
+    CRO:0 "Хорватия"
+    CRO_DEF:0 "Хорватское государство"
+    CRO_ADJ:0 "Хорватск"
+
+ ###CYPRUS
+
+   #COMMUNISM
+
+    CYP_communism:0 "Кипрская Демократическая Республика"
+    CYP_communism_DEF:0 "Кипрская Демократическая Республика"
+    CYP_communism_ADJ:0 "Кипрск"
+
+   #DEMOCRATIC
+
+    CYP_liberalism:0 "Кипрская республика"
+    CYP_liberalism_DEF:0 "Кипрская республика"
+    CYP_liberalism_ADJ:0 "Кипрск"
+
+   #FASCISM
+
+    CYP_ultranationalism:0 "Национальное Кипрское государство"
+    CYP_ultranationalism_DEF:0 "Национальное Кипрское государство"
+    CYP_ultranationalism_ADJ:0 "Кипрск"
+
+   #NEUTRALITY
+
+    CYP_despotism:0 "Кипрское государство"
+    CYP_despotism_DEF:0 "Кипрское государство"
+    CYP_despotism_ADJ:0 "Кипрск"
+
+   #TAG
+
+    CYP:0 "Кипр"
+    CYP_DEF:0 "Кипрское государство"
+    CYP_ADJ:0 "Киприотск"
+
+ ###CZECHIA
+
+   #COMMUNISM
+
+    CZE_communism:0 "Чешская республика"
+    CZE_communism_DEF:0 "Чешская республика"
+    CZE_communism_ADJ:0 "Чешск"
+
+   #DEMOCRATIC
+
+    CZE_liberalism:0 "Чешская республика"
+    CZE_liberalism_DEF:0 "Чешская республика"
+    CZE_liberalism_ADJ:0 "Чешск"
+
+   #FASCISM
+
+    CZE_ultranationalism:0 "Чешское государство"
+    CZE_ultranationalism_DEF:0 "Чешское государство"
+    CZE_ultranationalism_ADJ:0 "Чешск"
+
+   #NEUTRALITY
+
+    CZE_despotism:0 "Чешское государство"
+    CZE_despotism_DEF:0 "Чешское государство"
+    CZE_despotism_ADJ:0 "Чешск"
+
+   #TAG
+
+    CZE:0 "Чехия"
+    CZE_DEF:0 "Чешское государство"
+    CZE_ADJ:0 "Чешск"
+
+ ###DAGESTAN
+
+   #COMMUNISM
+
+    DAG_communism:0 "Дагестанская Горская Советская Республика"
+    DAG_communism_DEF:0 "Дагестанская Горская Советская Республика"
+    DAG_communism_ADJ:0 "Дагестанск"
+
+   #DEMOCRATIC
+
+    DAG_liberalism:0 "Горная республика Дагестан"
+    DAG_liberalism_DEF:0 "Горная республика Дагестан"
+    DAG_liberalism_ADJ:0 "Дагестанск"
+
+   #FASCISM
+
+    DAG_ultranationalism:0 "Легионерское государство Дагестан"
+    DAG_ultranationalism_DEF:0 "Легионерское государство Дагестан"
+    DAG_ultranationalism_ADJ:0 "Дагестанск"
+
+   #NEUTRALITY
+
+    DAG_despotism:0 "Горная республика Дагестан"
+    DAG_despotism_DEF:0 "Горная республика Дагестан"
+    DAG_despotism_ADJ:0 "Дагестанск"
+
+   #TAG
+
+    DAG:0 "Дагестан"
+    DAG_DEF:0 "Дагестанское государство"
+    DAG_ADJ:0 "Дагестанск"
+
+ ###DALMATIA
+
+   #COMMUNISM
+
+    DLM_communism:0 "Народная Республика Далмация"
+    DLM_communism_DEF:0 "Народная Республика Далмация"
+    DLM_communism_ADJ:0 "Далматск"
+
+   #DEMOCRATIC
+
+    DLM_liberalism:0 "Далматская республика"
+    DLM_liberalism_DEF:0 "Далматская республика"
+    DLM_liberalism_ADJ:0 "Далматск"
+
+   #FASCISM
+
+    DLM_ultranationalism:0 "Независимое государство Далмация"
+    DLM_ultranationalism_DEF:0 "Независимое государство Далмация"
+    DLM_ultranationalism_ADJ:0 "Далматск"
+
+   #NEUTRALITY
+
+    DLM_despotism:0 "Государство Далмация"
+    DLM_despotism_DEF:0 "Государство Далмация"
+    DLM_despotism_ADJ:0 "Далматск"
+
+   #TAG
+
+    DLM:0 "Далмация"
+    DLM_DEF:0 "Далматинское государство"
+    DLM_ADJ:0 "Далматск"
+
+ ###DANZIG
+
+   #COMMUNISM
+
+    DNZ_communism:0 "Данцигская Советская Республика"
+    DNZ_communism_DEF:0 "Данцигская Советская Республика"
+    DNZ_communism_ADJ:0 "Данцигск"
+
+   #DEMOCRATIC
+
+    DNZ_liberalism:0 "Свободный город Данциг"
+    DNZ_liberalism_DEF:0 "Свободный город Данциг"
+    DNZ_liberalism_ADJ:0 "Данцигск"
+
+   #FASCISM
+
+    DNZ_ultranationalism:0 "Свободный город Данциг"
+    DNZ_ultranationalism_DEF:0 "Свободный город Данциг"
+    DNZ_ultranationalism_ADJ:0 "Данцигск"
+
+   #NEUTRALITY
+
+    DNZ_despotism:0 "Свободный город Данциг"
+    DNZ_despotism_DEF:0 "Свободный город Данциг"
+    DNZ_despotism_ADJ:0 "Данцигск"
+
+   #TAG
+
+    DNZ:0 "Данциг"
+    DNZ_DEF:0 "Данцигское государство"
+    DNZ_ADJ:0 "Данцигск"
+
+ ###DENMARK
+
+   #COMMUNISM
+
+    DEN_communism:0 "Датская Народная Республика"
+    DEN_communism_DEF:0 "Датская Народная Республика"
+    DEN_communism_ADJ:0 "Датск"
+
+   #DEMOCRATIC
+
+    DEN_liberalism:0 "Королевство Дания"
+    DEN_liberalism_DEF:0 "Королевство Дания"
+    DEN_liberalism_ADJ:0 "Датск"
+    DEN_conservative:0 "Королевство Дания"
+    DEN_conservative_DEF:0 "Королевство Дания"
+    DEN_conservative_ADJ:0 "Датск"
+
+   #FASCISM
+
+    DEN_ultranationalism:0 "Королевство Дания"
+    DEN_ultranationalism_DEF:0 "Королевство Дания"
+    DEN_ultranationalism_ADJ:0 "Датск"
+
+   #NEUTRALITY
+
+    DEN_despotism:0 "Королевство Дания"
+    DEN_despotism_DEF:0 "Королевство Дания"
+    DEN_despotism_ADJ:0 "Датск"
+
+   #TAG
+
+    DEN:0 "Дания"
+    DEN_DEF:0 "Датское государство"
+    DEN_ADJ:0 "Датск"
+
+ ###DON
+
+   #COMMUNISM
+
+    DON_communism:0 "Донская советская республика"
+    DON_communism_DEF:0 "Донская советская республика"
+    DON_communism_ADJ:0 "Донск"
+
+   #DEMOCRATIC
+
+    DON_liberalism:0 "Донская республика"
+    DON_liberalism_DEF:0 "Донская республика"
+    DON_liberalism_ADJ:0 "Донск"
+
+   #FASCISM
+
+    DON_ultranationalism:0 "Всевеликое войско Донское"
+    DON_ultranationalism_DEF:0 "Всевеликое войско Донское"
+    DON_ultranationalism_ADJ:0 "Донск"
+
+   #NEUTRALITY
+
+    DON_despotism:0 "Всевеликое войско Донское"
+    DON_despotism_DEF:0 "Всевеликое войско Донское"
+    DON_despotism_ADJ:0 "Донск"
+
+   #TAG
+
+    DON:0 "Дон"
+    DON_DEF:0 "Донское государство"
+    DON_ADJ:0 "Донск"
+
+ ###EGYPT
+
+   #COMMUNISM
+
+    EGY_communism:0 "Республика Египет"
+    EGY_communism_DEF:0 "Республика Египет"
+    EGY_communism_ADJ:0 "Египетск"
+
+   #DEMOCRATIC
+
+    EGY_liberalism:0 "Королевство Египет"
+    EGY_liberalism_DEF:0 "Королевство Египет"
+    EGY_liberalism_ADJ:0 "Египетск"
+
+   #FASCISM
+
+    EGY_ultranationalism:0 "Государство Молодой Египет"
+    EGY_ultranationalism_DEF:0 "Государство Молодой Египет"
+    EGY_ultranationalism_ADJ:0 "Египетск"
+
+   #NEUTRALITY
+
+    EGY_despotism:0 "Королевство Египет"
+    EGY_despotism_DEF:0 "Королевство Египет"
+    EGY_despotism_ADJ:0 "Египетск"
+
+   #TAG
+
+    EGY:0 "Египет"
+    EGY_DEF:0 "Египетское государство"
+    EGY_ADJ:0 "Египетск"
+
+ ###ESTONIA
+
+   #COMMUNISM
+
+    EST_communism:0 "Эстонская народная республика"
+    EST_communism_DEF:0 "Эстонская народная республика"
+    EST_communism_ADJ:0 "Эстонск"
+
+   #DEMOCRATIC
+
+    EST_liberalism:0 "Эстонская республика"
+    EST_liberalism_DEF:0 "Эстонская республика"
+    EST_liberalism_ADJ:0 "Эстонск"
+
+   #FASCISM
+
+    EST_ultranationalism:0 "Эстонская республика"
+    EST_ultranationalism_DEF:0 "Эстонская республика"
+    EST_ultranationalism_ADJ:0 "Эстонск"
+
+   #NEUTRALITY
+
+    EST_despotism:0 "Эстонская республика"
+    EST_despotism_DEF:0 "Эстонская республика"
+    EST_despotism_ADJ:0 "Эстонск"
+
+   #TAG
+
+    EST:0 "Эстония"
+    EST_DEF:0 "Эстонское государство"
+    EST_ADJ:0 "Эстонск"
+
+ ###FINLAND
+
+   #COMMUNISM
+
+    FIN_communism:0 "Финляндская Социалистическая Рабочая Республика"
+    FIN_communism_DEF:0 "Финляндская Социалистическая Рабочая Республика"
+    FIN_communism_ADJ:0 "Финск"
+
+   #DEMOCRATIC
+
+    FIN_liberalism:0 "Республика Финляндия"
+    FIN_liberalism_DEF:0 "Республика Финляндия"
+    FIN_liberalism_ADJ:0 "Финск"
+
+   #FASCISM
+
+    FIN_ultranationalism:0 "Республика Финляндия"
+    FIN_ultranationalism_DEF:0 "Республика Финляндия"
+    FIN_ultranationalism_ADJ:0 "Финск"
+
+   #NEUTRALITY
+
+    FIN_despotism:0 "Республика Финляндия"
+    FIN_despotism_DEF:0 "Республика Финляндия"
+    FIN_despotism_ADJ:0 "Финск"
+
+   #TAG
+
+    FIN:0 "Финляндия"
+    FIN_DEF:0 "Финское государство"
+    FIN_ADJ:0 "Финск"
+
+ ###FRANCE
+
+    WST:0 "Социал-демократия Уэстралии"
+    WST_DEF:0 "Социал-демократия Уэстралии"
+    WST_ADJ:0 "Уэстралийск"
+    
+    AST:0 "Гитлеровская нация ненависти Канберра"
+    AST:0 "Гитлеровская нация ненависти Канберра"
+    AST:0 "ЗЛАЯ Канберра"
+    
+
+    SPT:0 "Гитлеровская нация, где запрещён Spotify"
+    SPT_DEF:0 "Гитлеровская нация, где запрещён Spotify"
+    SPT_ADJ:0 "Гитлеровско-безспотифайск"
+   #COMMUNISM
+
+    FRA_communism:0 "Французская Социалистическая Республика"
+    FRA_communism_DEF:0 "Французская Социалистическая Республика"
+    FRA_communism_ADJ:0 "Французск"
+    FRA_socialism:0 "Французская республика"
+    FRA_socialism_DEF:0 "Французская республика"
+    FRA_socialism_ADJ:0 "Французск"
+
+   #DEMOCRATIC
+    FRA:0 "Французская империя"
+    FRA_liberalism:0 "Французская империя"
+    FRA_liberalism_DEF:0 "Французская империя"
+    FRA_liberalism_ADJ:0 "Французск"
+    FRA_conservative:0 "Французская империя"
+    FRA_conservative_DEF:0 "Французская империя"
+    FRA_conservative_ADJ:0 "Французск"
+
+   #FASCISM
+
+    FRA_ultranationalism:0 "Французское государство"
+    FRA_ultranationalism_DEF:0 "Французское государство"
+    FRA_ultranationalism_ADJ:0 "Французск"
+
+   #NEUTRALITY
+
+    FRA_despotism:0 "Королевство Франция"
+    FRA_despotism_DEF:0 "Королевство Франция"
+    FRA_despotism_ADJ:0 "Французск"
+
+   #TAG
+
+    FRA:0 "Франция"
+    FRA_DEF:0 "Французское государство"
+    FRA_ADJ:0 "Французск"
+
+ ###GALICIA
+
+   #COMMUNISM
+
+    GLC_communism:0 "Галисийское социалистическое государство"
+    GLC_communism_DEF:0 "Галисийское социалистическое государство"
+    GLC_communism_ADJ:0 "Галисийск"
+
+   #DEMOCRATIC
+
+    GLC_liberalism:0 "Галисийское государство"
+    GLC_liberalism_DEF:0 "Галисийское государство"
+    GLC_liberalism_ADJ:0 "Галисийск"
+
+   #FASCISM
+
+    GLC_ultranationalism:0 "Галисийское государство"
+    GLC_ultranationalism_DEF:0 "Галисийское государство"
+    GLC_ultranationalism_ADJ:0 "Галисийск"
+
+   #NEUTRALITY
+
+    GLC_despotism:0 "Галисийское государство"
+    GLC_despotism_DEF:0 "Галисийское государство"
+    GLC_despotism_ADJ:0 "Галисийск"
+
+   #TAG
+
+    GLC:0 "Галисия"
+    GLC_DEF:0 "Галисийское государство"
+    GLC_ADJ:0 "Галисийск"
+
+ ###GEORGIA
+
+   #COMMUNISM
+
+    GEO_communism:0 "Грузинская социалистическая республика"
+    GEO_communism_DEF:0 "Грузинская социалистическая республика"
+    GEO_communism_ADJ:0 "Грузинск"
+
+   #DEMOCRATIC
+
+    GEO_liberalism:0 "Демократическая Республика Грузия"
+    GEO_liberalism_DEF:0 "Демократическая Республика Грузия"
+    GEO_liberalism_ADJ:0 "Грузинск"
+
+   #FASCISM
+
+    GEO_ultranationalism:0 "Легионерское государство Грузия"
+    GEO_ultranationalism_DEF:0 "Легионерское государство Грузия"
+    GEO_ultranationalism_ADJ:0 "Грузинск"
+
+   #NEUTRALITY
+
+    GEO_despotism:0 "Демократическая Республика Грузия"
+    GEO_despotism_DEF:0 "Демократическая Республика Грузия"
+    GEO_despotism_ADJ:0 "Грузинск"
+
+   #TAG
+
+    GEO:0 "Грузия"
+    GEO_DEF:0 "Грузинское государство"
+    GEO_ADJ:0 "Грузинск"
+
+ ###GERMANY
+ assorted_laws: "Прочие законы"
+
+ oligarchy: "Олигархия"
+ tratocracy: "Стратократия"
+ warlordism: "Милитаристская вольница"
+ colonial_gov: "Колониальное правительство"
+ abs_monarchy: "Абсолютная монархия"
+ con_monarchy: "Конституционная монархия"
+ liberal_republic: "Либеральная республика"
+ soviet_democracy: "Советская республика"
+ partystate: "Партийное государство"
+ totalitarianism: "Тоталитаризм"
+
+ taxation: "Налоговая политика"
+ taxation1: "Низкие налоги"
+ taxation2: "Умеренные налоги"
+ taxation3: "Расширенное налогообложение"
+ taxation4: "Высокие налоги"
+ taxation5: "Чрезвычайные налоги"
+
+ segregation: "Состояние сегрегации"
+ segregation1: "Правовое и экономическое равенство"
+ segregation2: "Избирательные права меньшинств"
+ segregation3: "Разделённые, но равные"
+ segregation4: "Институциональная сегрегация"
+ segregation5: "Расовый апартеид"
+
+ education_development: "Развитие образования"
+ education1: "Слабая система образования"
+ education2: "Базовые государственные школы"
+ education3: "Расширенное национальное образование"
+ education4: "Передовые научные учреждения"
+ education5: "Субсидируемое высшее образование"
+
+ labor_regulations: "Регулирование труда"
+ labor1: "Минимальное регулирование труда"
+ labor2: "Базовые трудовые нормы"
+ labor3: "Единая система охраны труда"
+ labor4: "Расширенный трудовой кодекс"
+ labor5: "Всеобъемлющие права трудящихся"
+
+ welfare: "Социальная политика"
+ welfare1: "Минимальная социальная помощь"
+ welfare2: "Базовые социальные программы"
+ welfare3: "Расширенная социальная защита"
+ welfare4: "Развитое социальное государство"
+ welfare5: "Всеобъемлющее социальное государство"
+
+ religion_status: "Положение религии"
+ religion1: "Государственный атеизм"
+ religion2: "Государственный секуляризм"
+ religion3: "Свобода вероисповедания"
+ religion4: "Государственная религия"
+ religion5: "Теократическое государство"
+ GER_intervene_in_dutch: "Вмешаться в гражданскую войну в Нидерландах"
+   #COMMUNI
+      
+    GER_communism:0 "Свободная Социалистическая Республика Германия"
+    GER_communism_DEF:0 "Свободная Социалистическая Республика Германия"
+    GER_communism_ADJ:0 "Германск"  
+    GER_socialism:0 "Свободная Социалистическая Республика Германия"
+    GER_socialism_DEF:0 "Свободная Социалистическая Республика Германия"
+    GER_socialism_ADJ:0 "Германск"
+
+   #DEMOCRATIC
+
+    GER_liberalism:0 "Свободная Республика Германия"
+    GER_liberalism_DEF:0 "Свободная Республика Германия"
+    GER_liberalism_ADJ:0 "Германск"
+
+   #FASCISM
+
+    GER_ultranationalism:0 "Германский рейх"
+    GER_ultranationalism_DEF:0 "Германский рейх"
+    GER_ultranationalism_ADJ:0 "Германск"
+
+   #NEUTRALITY
+
+    GER_despotism:0 "Германский рейх"
+    GER_despotism_DEF:0 "Германский рейх"
+    GER_despotism_ADJ:0 "Германск"
+
+   #TAG
+
+    GER:0 "Германия"
+    GER_DEF:0 "Германское государство"
+    GER_ADJ:0 "Германск"
+
+  ##EAST GERMANY
+
+    #COMMUNISM
+
+     DDR_communism:0 "Германская Демократическая Республика"
+     DDR_communism_DEF:0 "Германская Демократическая Республика"
+     DDR_communism_ADJ:0 "Германск"
+
+    #DEMOCRATIC
+
+     DDR_liberalism:0 "Республика Германия"
+     DDR_liberalism_DEF:0 "Республика Германия"
+     DDR_liberalism_ADJ:0 "Германск"
+
+    #FASCISM
+
+     DDR_ultranationalism:0 "Германский рейх"
+     DDR_ultranationalism_DEF:0 "Германский рейх"
+     DDR_ultranationalism_ADJ:0 "Германск"
+
+    #NEUTRALITY
+
+     DDR_despotism:0 "Германский рейх"
+     DDR_despotism_DEF:0 "Германский рейх"
+     DDR_despotism_ADJ:0 "Германск"
+
+    #TAG
+
+     DDR:0 "Восточная Германия"
+     DDR_DEF:0 "Восточногерманское государство"
+     DDR_ADJ:0 "Восточногерманск"
+
+  ##WEST GERMANY
+
+   #COMMUNISM
+
+    WGR_communism:0 "Германская Социалистическая Республика"
+    WGR_communism_DEF:0 "Германская Социалистическая Республика"
+    WGR_communism_ADJ:0 "Германск"
+
+   #DEMOCRATIC
+
+    WGR_liberalism:0 "Федеративная республика Германия"
+    WGR_liberalism_DEF:0 "Федеративная республика Германия"
+    WGR_liberalism_ADJ:0 "Германск"
+
+   #FASCISM
+
+    WGR_ultranationalism:0 "Германское государство"
+    WGR_ultranationalism_DEF:0 "Германское государство"
+    WGR_ultranationalism_ADJ:0 "Германск"
+
+   #NEUTRALITY
+
+    WGR_despotism:0 "Республика Германия"
+    WGR_despotism_DEF:0 "Республика Германия"
+    WGR_despotism_ADJ:0 "Германск"
+
+   #TAG
+
+    WGR:0 "Западная Германия"
+    WGR_DEF:0 "Западногерманское государство"
+    WGR_ADJ:0 "Западногерманск"
+
+ ###GREECE
+
+   #COMMUNISM
+
+    GRE_communism:0 "Демократическая Республика Греция"
+    GRE_communism_DEF:0 "Демократическая Республика Греция"
+    GRE_communism_ADJ:0 "Греческ"
+
+   #DEMOCRATIC
+
+    GRE_liberalism:0 "Греческая республика"
+    GRE_liberalism_DEF:0 "Греческая республика"
+    GRE_liberalism_ADJ:0 "Эллинск"
+
+   #FASCISM
+
+    GRE_ultranationalism:0 "Эллинское государство"
+    GRE_ultranationalism_DEF:0 "Эллинское государство"
+    GRE_ultranationalism_ADJ:0 "Эллинск"
+
+   #NEUTRALITY
+
+    GRE_despotism:0 "Королевство Греция"
+    GRE_despotism_DEF:0 "Королевство Греция"
+    GRE_despotism_ADJ:0 "Греческ"
+
+   #TAG
+
+    GRE:0 "Греция"
+    GRE_DEF:0 "Греческое государство"
+    GRE_ADJ:0 "Греческ"
+
+ ###HANOVER
+
+   #COMMUNISM
+
+    HAN_communism:0 "Ганноверская Советская Республика"
+    HAN_communism_DEF:0 "Ганноверская Советская Республика"
+    HAN_communism_ADJ:0 "Ганноверск"
+
+   #DEMOCRATIC
+
+    HAN_liberalism:0 "Свободное государство Ганновер"
+    HAN_liberalism_DEF:0 "Свободное государство Ганновер"
+    HAN_liberalism_ADJ:0 "Ганноверск"
+
+   #FASCISM
+
+    HAN_ultranationalism:0 "Государство Ганновер"
+    HAN_ultranationalism_DEF:0 "Государство Ганновер"
+    HAN_ultranationalism_ADJ:0 "Ганноверск"
+
+   #NEUTRALITY
+
+    HAN_despotism:0 "Государство Ганновер"
+    HAN_despotism_DEF:0 "Государство Ганновер"
+    HAN_despotism_ADJ:0 "Ганноверск"
+
+   #TAG
+
+    HAN:0 "Ганновер"
+    HAN_DEF:0 "Ганноверское государство"
+    HAN_ADJ:0 "Ганноверск"
+
+ ###HERZEGOVINA
+
+   #COMMUNISM
+
+    HRZ_communism:0 "Демократическая Республика Герцеговина"
+    HRZ_communism_DEF:0 "Демократическая Республика Герцеговина"
+    HRZ_communism_ADJ:0 "Герцеговинск"
+
+   #DEMOCRATIC
+
+    HRZ_liberalism:0 "Республика Герцеговина"
+    HRZ_liberalism_DEF:0 "Республика Герцеговина"
+    HRZ_liberalism_ADJ:0 "Герцеговинск"
+
+   #FASCISM
+
+    HRZ_ultranationalism:0 "Государство Герцеговина"
+    HRZ_ultranationalism_DEF:0 "Государство Герцеговина"
+    HRZ_ultranationalism_ADJ:0 "Герцеговинск"
+
+   #NEUTRALITY
+
+    HRZ_despotism:0 "Республика Герцеговина"
+    HRZ_despotism_DEF:0 "Республика Герцеговина"
+    HRZ_despotism_ADJ:0 "Герцеговинск"
+
+   #TAG
+
+    HRZ:0 "Герцеговина"
+    HRZ_DEF:0 "Герцеговинское государство"
+    HRZ_ADJ:0 "Герцеговинск"
+
+ ###HUNGARY
+
+   #COMMUNISM
+
+    HUN_communism:0 "Венгерская Социалистическая Советская Республика"
+    HUN_communism_DEF:0 "Венгерская Социалистическая Советская Республика"
+    HUN_communism_ADJ:0 "Венгерск"
+
+   #DEMOCRATIC
+
+    HUN_liberalism:0 "Венгерская республика"
+    HUN_liberalism_DEF:0 "Венгерская республика"
+    HUN_liberalism_ADJ:0 "Венгерск"
+
+   #FASCISM
+
+    HUN_ultranationalism:0 "Национальное Венгерское государство"
+    HUN_ultranationalism_DEF:0 "Национальное Венгерское государство"
+    HUN_ultranationalism_ADJ:0 "Венгерск"
+
+   #NEUTRALITY
+
+    HUN_despotism:0 "Королевство Венгрия"
+    HUN_despotism_DEF:0 "Королевство Венгрия"
+    HUN_despotism_ADJ:0 "Венгерск"
+
+   #TAG
+
+    HUN:0 "Венгрия"
+    HUN_DEF:0 "Венгерское государство"
+    HUN_ADJ:0 "Венгерск"
+
+ ###ICELAND
+
+   #COMMUNISM
+
+    ICE_communism:0 "Рабочая Республика Исландия"
+    ICE_communism_DEF:0 "Рабочая Республика Исландия"
+    ICE_communism_ADJ:0 "Исландск"
+
+   #DEMOCRATIC
+
+    ICE_liberalism:0 "Королевство Исландия"
+    ICE_liberalism_DEF:0 "Королевство Исландия"
+    ICE_liberalism_ADJ:0 "Исландск"
+
+   #FASCISM
+
+    ICE_ultranationalism:0 "Государство Исландия"
+    ICE_ultranationalism_DEF:0 "Государство Исландия"
+    ICE_ultranationalism_ADJ:0 "Исландск"
+
+   #NEUTRALITY
+
+    ICE_despotism:0 "Королевство Исландия"
+    ICE_despotism_DEF:0 "Королевство Исландия"
+    ICE_despotism_ADJ:0 "Исландск"
+
+   #TAG
+
+    ICE:0 "Исландия"
+    ICE_DEF:0 "Исландское государство"
+    ICE_ADJ:0 "Исландск"
+
+ ###IRAN
+
+   #COMMUNISM
+
+    PER_communism:0 "Иранская Народная Социалистическая Республика"
+    PER_communism_DEF:0 "Иранская Народная Социалистическая Республика"
+    PER_communism_ADJ:0 "Иранск"
+
+   #DEMOCRATIC
+
+    PER_liberalism:0 "Республика Иран"
+    PER_liberalism_DEF:0 "Республика Иран"
+    PER_liberalism_ADJ:0 "Иранск"
+
+   #FASCISM
+
+    PER_ultranationalism:0 "Иранское государство"
+    PER_ultranationalism_DEF:0 "Иранское государство"
+    PER_ultranationalism_ADJ:0 "Иранск"
+
+   #NEUTRALITY
+
+    PER_despotism:0 "Имперское государство Иран"
+    PER_despotism_DEF:0 "Имперское государство Иран"
+    PER_despotism_ADJ:0 "Иранск"
+
+   #TAG
+
+    PER:0 "Иран"
+    PER_DEF:0 "Иранское государство"
+    PER_ADJ:0 "Иранск"
+
+ ###IRAQ
+
+   #COMMUNISM
+
+    IRQ_communism:0 "Иракская Народная Республика"
+    IRQ_communism_DEF:0 "Иракская Народная Республика"
+    IRQ_communism_ADJ:0 "Иракск"
+
+   #DEMOCRATIC
+
+    IRQ_liberalism:0 "Иракская республика"
+    IRQ_liberalism_DEF:0 "Иракская республика"
+    IRQ_liberalism_ADJ:0 "Иракск"
+
+   #FASCISM
+
+    IRQ_ultranationalism:0 "Иракское государство"
+    IRQ_ultranationalism_DEF:0 "Иракское государство"
+    IRQ_ultranationalism_ADJ:0 "Иракск"
+
+   #NEUTRALITY
+
+    IRQ_despotism:0 "Хашимитское королевство Ирак"
+    IRQ_despotism_DEF:0 "Хашимитское королевство Ирак"
+    IRQ_despotism_ADJ:0 "Иракск"
+
+   #TAG
+
+    IRQ:0 "Ирак"
+    IRQ_DEF:0 "Иракское государство"
+    IRQ_ADJ:0 "Иракск"
+
+ ###IRELAND
+
+   #COMMUNISM
+
+    IRE_communism:0 "Республика Ирландия"
+    IRE_communism_DEF:0 "Республика Ирландия"
+    IRE_communism_ADJ:0 "Ирландск"
+
+   #DEMOCRATIC
+
+    IRE_liberalism:0 "Республика Ирландия"
+    IRE_liberalism_DEF:0 "Республика Ирландия"
+    IRE_liberalism_ADJ:0 "Ирландск"
+
+   #FASCISM
+
+    IRE_ultranationalism:0 "Ирландское государство"
+    IRE_ultranationalism_DEF:0 "Ирландское государство"
+    IRE_ultranationalism_ADJ:0 "Ирландск"
+
+   #NEUTRALITY
+
+    IRE_despotism:0 "Республика Ирландия"
+    IRE_despotism_DEF:0 "Республика Ирландия"
+    IRE_despotism_ADJ:0 "Ирландск"
+
+   #TAG
+
+    IRE:0 "Ирландия"
+    IRE_DEF:0 "Ирландское государство"
+    IRE_ADJ:0 "Ирландск"
+
+ ###ISRAEL
+
+   #COMMUNISM
+
+    ISR_communism:0 "Социалистическое государство Израиль"
+    ISR_communism_DEF:0 "Социалистическое государство Израиль"
+    ISR_communism_ADJ:0 "Израильск"
+
+   #DEMOCRATIC
+
+    ISR_liberalism:0 "Государство Израиль"
+    ISR_liberalism_DEF:0 "Государство Израиль"
+    ISR_liberalism_ADJ:0 "Израильск"
+
+   #FASCISM
+
+    ISR_ultranationalism:0 "Государство Израиль"
+    ISR_ultranationalism_DEF:0 "Государство Израиль"
+    ISR_ultranationalism_ADJ:0 "Израильск"
+
+   #NEUTRALITY
+
+    ISR_despotism:0 "Государство Израиль"
+    ISR_despotism_DEF:0 "Государство Израиль"
+    ISR_despotism_ADJ:0 "Израильск"
+
+   #TAG
+
+    ISR:0 "Израиль"
+    ISR_DEF:0 "Израильское государство"
+    ISR_ADJ:0 "Израильск"
+
+ ###ITALY
+
+   #COMMUNISM
+
+    ITA_socialist:0 "Итальянская Республика"
+    ITA_socialist_DEF:0 "Итальянская Республика"
+    ITA_communism:0 "Итальянская Социалистическая Республика"
+    ITA_communism_DEF:0 "Итальянская Социалистическая Республика"
+    ITA_communism_ADJ:0 "Итальянск"
+
+   #DEMOCRATIC
+
+    ITA_liberalism:0 "Итальянская Республика"
+    ITA_liberalism_DEF:0 "Итальянская Республика"
+    ITA_liberalism_ADJ:0 "Итальянск"
+
+   #FASCISM
+
+    ITA_ultranationalism:0 "Итальянская социалистическая республика"
+    ITA_ultranationalism_DEF:0 "Итальянская социалистическая республика"
+    ITA_ultranationalism_ADJ:0 "Итальянск"
+
+   #NEUTRALITY
+
+    ITA_despotism:0 "Королевство Италия"
+    ITA_despotism_DEF:0 "Королевство Италия"
+    ITA_despotism_ADJ:0 "Итальянск"
+
+   #TAG
+
+    ITA:0 "Италия"
+    ITA_DEF:0 "Итальянское государство"
+    ITA_ADJ:0 "Итальянск"
+
+  ##NORTH ITALY
+
+   #COMMUNISM
+
+    RSI_communism:0 "Итальянская Демократическая Республика"
+    RSI_communism_DEF:0 "Итальянская Демократическая Республика"
+    RSI_communism_ADJ:0 "Итальянск"
+
+   #DEMOCRATIC
+
+    RSI_liberalism:0 "Итальянская Республика"
+    RSI_liberalism_DEF:0 "Итальянская Республика"
+    RSI_liberalism_ADJ:0 "Итальянск"
+
+   #FASCISM
+
+    RSI_ultranationalism:0 "Итальянская социалистическая республика"
+    RSI_ultranationalism_DEF:0 "Итальянская социалистическая республика"
+    RSI_ultranationalism_ADJ:0 "Итальянск"
+
+   #NEUTRALITY
+
+    RSI_despotism:0 "Королевство Италия"
+    RSI_despotism_DEF:0 "Королевство Италия"
+    RSI_despotism_ADJ:0 "Итальянск"
+
+   #TAG
+
+    RSI:0 "Италия"
+    RSI_DEF:0 "Италия"
+    RSI_ADJ:0 "Итальянск"
+
+  ##SOUTH ITALY
+
+   #COMMUNISM
+
+    RDS_communism:0 "Итальянская Социалистическая Республика"
+    RDS_communism_DEF:0 "Итальянская Социалистическая Республика"
+    RDS_communism_ADJ:0 "Итальянск"
+
+   #DEMOCRATIC
+
+    RDS_liberalism:0 "Республика Италия"
+    RDS_liberalism_DEF:0 "Республика Италия"
+    RDS_liberalism_ADJ:0 "Итальянск"
+
+   #FASCISM
+
+    RDS_ultranationalism:0 "Итальянское национальное государство"
+    RDS_ultranationalism_DEF:0 "Итальянское национальное государство"
+    RDS_ultranationalism_ADJ:0 "Итальянск"
+
+   #NEUTRALITY
+
+    RDS_despotism:0 "Королевство Италия"
+    RDS_despotism_DEF:0 "Королевство Италия"
+    RDS_despotism_ADJ:0 "Итальянск"
+
+   #TAG
+
+    RDS:0 "Италия"
+    RDS_DEF:0 "Италия"
+    RDS_ADJ:0 "Итальянск"
+
+ ###JORDAN
+
+   #COMMUNISM
+
+    JOR_communism:0 "Объединённая Республика Аравия"
+    JOR_communism_DEF:0 "Объединённая Республика Аравия"
+    JOR_communism_ADJ:0 "Арабск"
+
+   #DEMOCRATIC
+
+    JOR_liberalism:0 "Хашимитское королевство Аравия"
+    JOR_liberalism_DEF:0 "Хашимитское королевство Аравия"
+    JOR_liberalism_ADJ:0 "Хашимитск"
+
+   #FASCISM
+
+    JOR_ultranationalism:0 "Хашимитское королевство Аравия"
+    JOR_ultranationalism_DEF:0 "Хашимитское королевство Аравия"
+    JOR_ultranationalism_ADJ:0 "Хашимитск"
+
+   #NEUTRALITY
+
+    JOR_despotism:0 "Хашимитское королевство Аравия"
+    JOR_despotism_DEF:0 "Хашимитское королевство Аравия"
+    JOR_despotism_ADJ:0 "Хашимитск"
+
+   #TAG
+
+    JOR:0 "Иордания"
+    JOR_DEF:0 "Иорданское государство"
+    JOR_ADJ:0 "Иорданск"
+
+ ###KABARDINO-BALKARIA
+
+   #COMMUNISM
+
+    KBK_communism:0 "Кабардино-Балкарская Социалистическая Республика"
+    KBK_communism_DEF:0 "Кабардино-Балкарская Социалистическая Республика"
+    KBK_communism_ADJ:0 "Кабардино-балкарск"
+
+   #DEMOCRATIC
+
+    KBK_liberalism:0 "Кабардино-Балкарская республика"
+    KBK_liberalism_DEF:0 "Кабардино-Балкарская республика"
+    KBK_liberalism_ADJ:0 "Кабардино-балкарск"
+
+   #FASCISM
+
+    KBK_ultranationalism:0 "Кабардино-Балкарское государство"
+    KBK_ultranationalism_DEF:0 "Кабардино-Балкарское государство"
+    KBK_ultranationalism_ADJ:0 "Кабардино-балкарск"
+
+   #NEUTRALITY
+
+    KBK_despotism:0 "Кабардино-Балкарская горная республика"
+    KBK_despotism_DEF:0 "Кабардино-Балкарская горная республика"
+    KBK_despotism_ADJ:0 "Кабардино-балкарск"
+
+   #TAG
+
+    KBK:0 "Кабардино-Балкария"
+    KBK_DEF:0 "Кабардино-Балкарское государство"
+    KBK_ADJ:0 "Кабардино-балкарск"
+
+ ###KALMYKIA
+
+   #COMMUNISM
+
+    KAL_communism:0 "Социалистическое государство Калмыкия"
+    KAL_communism_DEF:0 "Социалистическое государство Калмыкия"
+    KAL_communism_ADJ:0 "Калмыцк"
+
+   #DEMOCRATIC
+
+    KAL_liberalism:0 "Республика Калмыкия"
+    KAL_liberalism_DEF:0 "Республика Калмыкия"
+    KAL_liberalism_ADJ:0 "Калмыцк"
+
+   #FASCISM
+
+    KAL_ultranationalism:0 "Государство Калмыкия"
+    KAL_ultranationalism_DEF:0 "Государство Калмыкия"
+    KAL_ultranationalism_ADJ:0 "Калмыцк"
+
+   #NEUTRALITY
+
+    KAL_despotism:0 "Государство Калмыкия"
+    KAL_despotism_DEF:0 "Государство Калмыкия"
+    KAL_despotism_ADJ:0 "Калмыцк"
+
+   #TAG
+
+    KAL:0 "Калмыкия"
+    KAL_DEF:0 "Калмыцкое государство"
+    KAL_ADJ:0 "Калмыцк"
+
+ ###KARAKALPAKSTAN
+
+   #COMMUNISM
+
+    KKP_communism:0 "Каракалпакская Социалистическая Республика"
+    KKP_communism_DEF:0 "Каракалпакская Социалистическая Республика"
+    KKP_communism_ADJ:0 "Каракалпакск"
+
+   #DEMOCRATIC
+
+    KKP_liberalism:0 "Республика Каракалпакстан"
+    KKP_liberalism_DEF:0 "Республика Каракалпакстан"
+    KKP_liberalism_ADJ:0 "Каракалпакск"
+
+   #FASCISM
+
+    KKP_ultranationalism:0 "Каракалпакское национальное государство"
+    KKP_ultranationalism_DEF:0 "Каракалпакское национальное государство"
+    KKP_ultranationalism_ADJ:0 "Каракалпакск"
+
+   #NEUTRALITY
+
+    KKP_despotism:0 "Республика Каракалпакстан"
+    KKP_despotism_DEF:0 "Республика Каракалпакстан"
+    KKP_despotism_ADJ:0 "Каракалпакск"
+
+   #TAG
+
+    KKP:0 "Каракалпакстан"
+    KKP_DEF:0 "Каракалпакское государство"
+    KKP_ADJ:0 "Каракалпакск"
+
+ ###KARELIA
+
+   #COMMUNISM
+
+    KAR_communism:0 "Карельская Демократическая Республика"
+    KAR_communism_DEF:0 "Карельская Демократическая Республика"
+    KAR_communism_ADJ:0 "Карельск"
+
+   #DEMOCRATIC
+
+    KAR_liberalism:0 "Республика Карелия"
+    KAR_liberalism_DEF:0 "Республика Карелия"
+    KAR_liberalism_ADJ:0 "Карельск"
+
+   #FASCISM
+
+    KAR_ultranationalism:0 "Карельское государство"
+    KAR_ultranationalism_DEF:0 "Карельское государство"
+    KAR_ultranationalism_ADJ:0 "Карельск"
+
+   #NEUTRALITY
+
+    KAR_despotism:0 "Республика Карелия"
+    KAR_despotism_DEF:0 "Республика Карелия"
+    KAR_despotism_ADJ:0 "Карельск"
+
+   #TAG
+
+    KAR:0 "Карелия"
+    KAR_DEF:0 "Карельское государство"
+    KAR_ADJ:0 "Карельск"
+
+ ###KASHUBIA
+
+   #COMMUNISM
+
+    KSH_communism:0 "Кашубская Народная Республика"
+    KSH_communism_DEF:0 "Кашубская Народная Республика"
+    KSH_communism_ADJ:0 "Кашубск"
+
+   #DEMOCRATIC
+
+    KSH_liberalism:0 "Республика Кашубия"
+    KSH_liberalism_DEF:0 "Республика Кашубия"
+    KSH_liberalism_ADJ:0 "Кашубск"
+
+   #FASCISM
+
+    KSH_ultranationalism:0 "Кашубское государство"
+    KSH_ultranationalism_DEF:0 "Кашубское государство"
+    KSH_ultranationalism_ADJ:0 "Кашубск"
+
+   #NEUTRALITY
+
+    KSH_despotism:0 "Республика Кашубия"
+    KSH_despotism_DEF:0 "Республика Кашубия"
+    KSH_despotism_ADJ:0 "Кашубск"
+
+   #TAG
+
+    KSH:0 "Кашубия"
+    KSH_DEF:0 "Кашубское государство"
+    KSH_ADJ:0 "Кашубск"
+
+ ###KAZAKHSTAN
+
+   #COMMUNISM
+
+    KAZ_communism:0 "Казахская Социалистическая Республика"
+    KAZ_communism_DEF:0 "Казахская Социалистическая Республика"
+    KAZ_communism_ADJ:0 "Казахстанск"
+
+   #DEMOCRATIC
+
+    KAZ_liberalism:0 "Алашская республика"
+    KAZ_liberalism_DEF:0 "Алашская республика"
+    KAZ_liberalism_ADJ:0 "Алашск"
+
+   #FASCISM
+
+    KAZ_ultranationalism:0 "Национальное государство Туркестан"
+    KAZ_ultranationalism_DEF:0 "Национальное государство Туркестан"
+    KAZ_ultranationalism_ADJ:0 "Туркестанск"
+
+   #NEUTRALITY
+
+    KAZ_despotism:0 "Алашская республика"
+    KAZ_despotism_DEF:0 "Алашская республика"
+    KAZ_despotism_ADJ:0 "Алашск"
+
+   #TAG
+
+    KAZ:0 "Казахстан"
+    KAZ_DEF:0 "Казахское государство"
+    KAZ_ADJ:0 "Казахстанск"
+
+ ###KHIVA
+
+   #COMMUNISM
+
+    KHI_communism:0 "Хорезмская народная советская республика"
+    KHI_communism_DEF:0 "Хорезмская народная республика"
+    KHI_communism_ADJ:0 "Хорезмск"
+
+   #DEMOCRATIC
+
+    KHI_liberalism:0 "Хорезмская Народная Республика"
+    KHI_liberalism_DEF:0 "Хорезмская Народная Республика"
+    KHI_liberalism_ADJ:0 "Хорезмск"
+
+   #FASCISM
+
+    KHI_ultranationalism:0 "Хорезмская Народная Республика"
+    KHI_ultranationalism_DEF:0 "Хорезмская Народная Республика"
+    KHI_ultranationalism_ADJ:0 "Хорезмск"
+
+   #NEUTRALITY
+
+    KHI_despotism:0 "Хивинское ханство"
+    KHI_despotism_DEF:0 "Хивинское ханство"
+    KHI_despotism_ADJ:0 "Хиванск"
+
+   #TAG
+
+    KHI:0 "Хива"
+    KHI_DEF:0 "Хивинское государство"
+    KHI_ADJ:0 "Хиванск"
+
+ ###KOMI
+
+   #COMMUNISM
+
+    KOM_communism:0 "Коми Социалистическая Республика"
+    KOM_communism_DEF:0 "Коми Социалистическая Республика"
+    KOM_communism_ADJ:0 "Комийск"
+
+   #DEMOCRATIC
+
+    KOM_liberalism:0 "Республика Коми"
+    KOM_liberalism_DEF:0 "Республика Коми"
+    KOM_liberalism_ADJ:0 "Комийск"
+
+   #FASCISM
+
+    KOM_ultranationalism:0 "Пермское государство"
+    KOM_ultranationalism_DEF:0 "Пермское государство"
+    KOM_ultranationalism_ADJ:0 "Пермяцк"
+
+   #NEUTRALITY
+
+    KOM_despotism:0 "Республика Коми"
+    KOM_despotism_DEF:0 "Республика Коми"
+    KOM_despotism_ADJ:0 "Комийск"
+
+   #TAG
+
+    KOM:0 "Коми"
+    KOM_DEF:0 "Государство Коми"
+    KOM_ADJ:0 "Комийск"
+
+ ###KOSOVO
+
+   #COMMUNISM
+
+    KOS_communism:0 "Демократическая Республика Косово"
+    KOS_communism_DEF:0 "Демократическая Республика Косово"
+    KOS_communism_ADJ:0 "Косовск"
+
+   #DEMOCRATIC
+
+    KOS_liberalism:0 "Республика Косово"
+    KOS_liberalism_DEF:0 "Республика Косово"
+    KOS_liberalism_ADJ:0 "Косовск"
+
+   #FASCISM
+
+    KOS_ultranationalism:0 "Национальное Косовское государство"
+    KOS_ultranationalism_DEF:0 "Национальное Косовское государство"
+    KOS_ultranationalism_ADJ:0 "Косовск"
+
+   #NEUTRALITY
+
+    KOS_despotism:0 "Республика Косово"
+    KOS_despotism_DEF:0 "Республика Косово"
+    KOS_despotism_ADJ:0 "Косовск"
+
+   #TAG
+
+    KOS:0 "Косово"
+    KOS_DEF:0 "Косовское государство"
+    KOS_ADJ:0 "Косовск"
+
+ ###KUBAN
+
+   #COMMUNISM
+
+    KUB_communism:0 "Кубанская советская республика"
+    KUB_communism_DEF:0 "Кубанская советская республика"
+    KUB_communism_ADJ:0 "Кубанск"
+
+   #DEMOCRATIC
+
+    KUB_liberalism:0 "Кубанская народная республика"
+    KUB_liberalism_DEF:0 "Кубанская народная республика"
+    KUB_liberalism_ADJ:0 "Кубанск"
+
+   #FASCISM
+
+    KUB_ultranationalism:0 "Всевеликое войско Кубанское"
+    KUB_ultranationalism_DEF:0 "Всевеликое войско Кубанское"
+    KUB_ultranationalism_ADJ:0 "Кубанск"
+
+   #NEUTRALITY
+
+    KUB_despotism:0 "Кубанская народная республика"
+    KUB_despotism_DEF:0 "Кубанская народная республика"
+    KUB_despotism_ADJ:0 "Кубанск"
+
+   #TAG
+
+    KUB:0 "Кубань"
+    KUB_DEF:0 "Кубанское государство"
+    KUB_ADJ:0 "Кубанск"
+
+ ###KURDISTAN
+
+   #COMMUNISM
+
+    KUR_communism:0 "Народная Республика Курдистан"
+    KUR_communism_DEF:0 "Народная Республика Курдистан"
+    KUR_communism_ADJ:0 "Курдистанск"
+
+   #DEMOCRATIC
+
+    KUR_liberalism:0 "Республика Курдистан"
+    KUR_liberalism_DEF:0 "Республика Курдистан"
+    KUR_liberalism_ADJ:0 "Курдистанск"
+
+   #FASCISM
+
+    KUR_ultranationalism:0 "Курдское государство"
+    KUR_ultranationalism_DEF:0 "Курдское государство"
+    KUR_ultranationalism_ADJ:0 "Курдистанск"
+
+   #NEUTRALITY
+
+    KUR_despotism:0 "Королевство Курдистан"
+    KUR_despotism_DEF:0 "Королевство Курдистан"
+    KUR_despotism_ADJ:0 "Курдистанск"
+
+   #TAG
+
+    KUR:0 "Курдистан"
+    KUR_DEF:0 "Курдистанское государство"
+    KUR_ADJ:0 "Курдистанск"
+
+ ###KUWAIT
+
+   #COMMUNISM
+
+    KUW_communism:0 "Народная Республика Кувейт"
+    KUW_communism_DEF:0 "Народная Республика Кувейт"
+    KUW_communism_ADJ:0 "Кувейтск"
+
+   #DEMOCRATIC
+
+    KUW_liberalism:0 "Республика Кувейт"
+    KUW_liberalism_DEF:0 "Республика Кувейт"
+    KUW_liberalism_ADJ:0 "Кувейтск"
+
+   #FASCISM
+
+    KUW_ultranationalism:0 "Республика Кувейт"
+    KUW_ultranationalism_DEF:0 "Республика Кувейт"
+    KUW_ultranationalism_ADJ:0 "Кувейтск"
+
+   #NEUTRALITY
+
+    KUW_despotism:0 "Шейхство Кувейт"
+    KUW_despotism_DEF:0 "Шейхство Кувейт"
+    KUW_despotism_ADJ:0 "Кувейтск"
+
+   #TAG
+
+    KUW:0 "Кувейт"
+    KUW_DEF:0 "Кувейтское государство"
+    KUW_ADJ:0 "Кувейтск"
+
+ ###LATVIA
+
+   #COMMUNISM
+
+    LAT_communism:0 "Латвийская Социалистическая Республика"
+    LAT_communism_DEF:0 "Латвийская Социалистическая Республика"
+    LAT_communism_ADJ:0 "Латвийск"
+
+   #DEMOCRATIC
+
+    LAT_liberalism:0 "Латвийская республика"
+    LAT_liberalism_DEF:0 "Латвийская республика"
+    LAT_liberalism_ADJ:0 "Латвийск"
+
+   #FASCISM
+
+    LAT_ultranationalism:0 "Латвийское государство"
+    LAT_ultranationalism_DEF:0 "Латвийское государство"
+    LAT_ultranationalism_ADJ:0 "Латвийск"
+
+   #NEUTRALITY
+
+    LAT_despotism:0 "Латвийская республика"
+    LAT_despotism_DEF:0 "Латвийская республика"
+    LAT_despotism_ADJ:0 "Латвийск"
+
+   #TAG
+
+    LAT:0 "Латвия"
+    LAT_DEF:0 "Латвийское государство"
+    LAT_ADJ:0 "Латвийск"
+
+ ###LEBANON
+
+   #COMMUNISM
+
+    LEB_communism:0 "Ливанская социалистическая республика"
+    LEB_communism_DEF:0 "Ливанская социалистическая республика"
+    LEB_communism_ADJ:0 "Ливанск"
+
+   #DEMOCRATIC
+
+    LEB_liberalism:0 "Ливанская Республика"
+    LEB_liberalism_DEF:0 "Ливанская Республика"
+    LEB_liberalism_ADJ:0 "Ливанск"
+
+   #FASCISM
+
+    LEB_ultranationalism:0 "Ливанское государство"
+    LEB_ultranationalism_DEF:0 "Ливанское государство"
+    LEB_ultranationalism_ADJ:0 "Ливанск"
+
+   #NEUTRALITY
+
+    LEB_despotism:0 "Ливанская Республика"
+    LEB_despotism_DEF:0 "Ливанская Республика"
+    LEB_despotism_ADJ:0 "Ливанск"
+
+   #TAG
+
+    LEB:0 "Ливан"
+    LEB_DEF:0 "Ливанское государство"
+    LEB_ADJ:0 "Ливанск"
+
+ ###LIBYA
+
+   #COMMUNISM
+
+    LBA_communism:0 "Ливийская социалистическая республика"
+    LBA_communism_DEF:0 "Ливийская социалистическая республика"
+    LBA_communism_ADJ:0 "Ливийск"
+
+   #DEMOCRATIC
+
+    LBA_liberalism:0 "Ливийская республика"
+    LBA_liberalism_DEF:0 "Ливийская республика"
+    LBA_liberalism_ADJ:0 "Ливийск"
+
+   #FASCISM
+
+    LBA_ultranationalism:0 "Ливийское государство"
+    LBA_ultranationalism_DEF:0 "Ливийское государство"
+    LBA_ultranationalism_ADJ:0 "Ливийск"
+
+   #NEUTRALITY
+
+    LBA_despotism:0 "Соединённое Королевство Ливия"
+    LBA_despotism_DEF:0 "Соединённое Королевство Ливия"
+    LBA_despotism_ADJ:0 "Ливийск"
+
+   #TAG
+
+    LBA:0 "Ливия"
+    LBA_DEF:0 "Ливийское государство"
+    LBA_ADJ:0 "Ливийск"
+
+ ###LITHUANIA
+
+   #COMMUNISM
+
+    LIT_communism:0 "Литовская народная республика"
+    LIT_communism_DEF:0 "Литовская народная республика"
+    LIT_communism_ADJ:0 "Литовск"
+
+   #DEMOCRATIC
+
+    LIT_liberalism:0 "Литовская республика"
+    LIT_liberalism_DEF:0 "Литовская республика"
+    LIT_liberalism_ADJ:0 "Литовск"
+
+   #FASCISM
+
+    LIT_ultranationalism:0 "Литовское государство"
+    LIT_ultranationalism_DEF:0 "Литовское государство"
+    LIT_ultranationalism_ADJ:0 "Литовск"
+
+   #NEUTRALITY
+
+    LIT_despotism:0 "Литовская республика"
+    LIT_despotism_DEF:0 "Литовская республика"
+    LIT_despotism_ADJ:0 "Литовск"
+
+   #TAG
+
+    LIT:0 "Литва"
+    LIT_DEF:0 "Литовское государство"
+    LIT_ADJ:0 "Литовск"
+
+ ###LUXEMBOURG
+
+   #COMMUNISM
+
+    LUX_communism:0 "Народная Республика Люксембург"
+    LUX_communism_DEF:0 "Народная Республика Люксембург"
+    LUX_communism_ADJ:0 "Люксембургск"
+
+   #DEMOCRATIC
+
+    LUX_liberalism:0 "Великое герцогство Люксембург"
+    LUX_liberalism_DEF:0 "Великое герцогство Люксембург"
+    LUX_liberalism_ADJ:0 "Люксембургск"
+
+   #FASCISM
+
+    LUX_ultranationalism:0 "Государство Люксембург"
+    LUX_ultranationalism_DEF:0 "Государство Люксембург"
+    LUX_ultranationalism_ADJ:0 "Люксембургск"
+
+   #NEUTRALITY
+
+    LUX_despotism:0 "Великое герцогство Люксембург"
+    LUX_despotism_DEF:0 "Великое герцогство Люксембург"
+    LUX_despotism_ADJ:0 "Люксембургск"
+
+   #TAG
+
+    LUX:0 "Люксембург"
+    LUX_DEF:0 "Люксембургское государство"
+    LUX_ADJ:0 "Люксембургск"
+
+ ###MACEDONIA
+
+   #COMMUNISM
+
+    MAC_communism:0 "Демократическая Республика Македония"
+    MAC_communism_DEF:0 "Демократическая Республика Македония"
+    MAC_communism_ADJ:0 "Македонск"
+
+   #DEMOCRATIC
+
+    MAC_liberalism:0 "Республика Македония"
+    MAC_liberalism_DEF:0 "Республика Македония"
+    MAC_liberalism_ADJ:0 "Македонск"
+
+   #FASCISM
+
+    MAC_ultranationalism:0 "Македонское государство"
+    MAC_ultranationalism_DEF:0 "Македонское государство"
+    MAC_ultranationalism_ADJ:0 "Македонск"
+
+   #NEUTRALITY
+
+    MAC_despotism:0 "Республика Македония"
+    MAC_despotism_DEF:0 "Республика Македония"
+    MAC_despotism_ADJ:0 "Македонск"
+
+   #TAG
+
+    MAC:0 "Македония"
+    MAC_DEF:0 "Македонское государство"
+    MAC_ADJ:0 "Македонск"
+
+ ###MALTA
+
+   #COMMUNISM
+
+    MLT_communism:0 "Народная Республика Мальта"
+    MLT_communism_DEF:0 "Народная Республика Мальта"
+    MLT_communism_ADJ:0 "Мальтийск"
+
+   #DEMOCRATIC
+
+    MLT_liberalism:0 "Республика Мальта"
+    MLT_liberalism_DEF:0 "Республика Мальта"
+    MLT_liberalism_ADJ:0 "Мальтийск"
+
+   #FASCISM
+
+    MLT_ultranationalism:0 "Мальтийская Социальная Республика"
+    MLT_ultranationalism_DEF:0 "Мальтийская Социальная Республика"
+    MLT_ultranationalism_ADJ:0 "Мальтийск"
+
+   #NEUTRALITY
+
+    MLT_despotism:0 "Государство Мальта"
+    MLT_despotism_DEF:0 "Государство Мальта"
+    MLT_despotism_ADJ:0 "Мальтийск"
+
+   #TAG
+
+    MLT:0 "Мальта"
+    MLT_DEF:0 "Мальтийское государство"
+    MLT_ADJ:0 "Мальтийск"
+
+ ###MARI EL
+
+   #COMMUNISM
+
+    MEL_communism:0 "Марийская Социалистическая Республика"
+    MEL_communism_DEF:0 "Марийская Социалистическая Республика"
+    MEL_communism_ADJ:0 "Марийск"
+
+   #DEMOCRATIC
+
+    MEL_liberalism:0 "Республика Марий Эл"
+    MEL_liberalism_DEF:0 "Республика Марий Эл"
+    MEL_liberalism_ADJ:0 "Марийск"
+
+   #FASCISM
+
+    MEL_ultranationalism:0 "Марийское государство"
+    MEL_ultranationalism_DEF:0 "Марийское государство"
+    MEL_ultranationalism_ADJ:0 "Марийск"
+
+   #NEUTRALITY
+
+    MEL_despotism:0 "Республика Марий Эл"
+    MEL_despotism_DEF:0 "Республика Марий Эл"
+    MEL_despotism_ADJ:0 "Марийск"
+
+   #TAG
+
+    MEL:0 "Марий Эл"
+    MEL_DEF:0 "Марийское государство"
+    MEL_ADJ:0 "Марийск"
+
+ ###MAURITANIA
+
+   #COMMUNISM
+
+    MRT_communism:0 "Социалистическая Республика Мавритания"
+    MRT_communism_DEF:0 "Социалистическая Республика Мавритания"
+    MRT_communism_ADJ:0 "Мавританск"
+
+   #DEMOCRATIC
+
+    MRT_liberalism:0 "Исламская Республика Мавритания"
+    MRT_liberalism_DEF:0 "Исламская Республика Мавритания"
+    MRT_liberalism_ADJ:0 "Мавританск"
+
+   #FASCISM
+
+    MRT_ultranationalism:0 "Мавританское государство"
+    MRT_ultranationalism_DEF:0 "Мавританское государство"
+    MRT_ultranationalism_ADJ:0 "Мавританск"
+
+   #NEUTRALITY
+
+    MRT_despotism:0 "Исламская Республика Мавритания"
+    MRT_despotism_DEF:0 "Исламская Республика Мавритания"
+    MRT_despotism_ADJ:0 "Мавританск"
+
+   #TAG
+
+    MRT:0 "Мавритания"
+    MRT_DEF:0 "Мавританское государство"
+    MRT_ADJ:0 "Мавританск"
+
+ ###MOLDAVIA
+
+   #COMMUNISM
+
+    MOL_communism:0 "Молдавская Социалистическая Республика"
+    MOL_communism_DEF:0 "Молдавская Социалистическая Республика"
+    MOL_communism_ADJ:0 "Молдавск"
+
+   #DEMOCRATIC
+
+    MOL_liberalism:0 "Молдавская Демократическая Республика"
+    MOL_liberalism_DEF:0 "Молдавская Демократическая Республика"
+    MOL_liberalism_ADJ:0 "Молдавск"
+
+   #FASCISM
+
+    MOL_ultranationalism:0 "Легионерское государство Молдавия"
+    MOL_ultranationalism_DEF:0 "Легионерское государство Молдавия"
+    MOL_ultranationalism_ADJ:0 "Молдавск"
+
+   #NEUTRALITY
+
+    MOL_despotism:0 "Молдавское княжество"
+    MOL_despotism_DEF:0 "Молдавское княжество"
+    MOL_despotism_ADJ:0 "Молдавск"
+
+   #TAG
+
+    MOL:0 "Молдавия"
+    MOL_DEF:0 "Молдавское государство"
+    MOL_ADJ:0 "Молдавск"
+
+ ###MONTENEGRO
+
+   #COMMUNISM
+
+    MNT_communism:0 "Народное государство Черногория"
+    MNT_communism_DEF:0 "Народное государство Черногория"
+    MNT_communism_ADJ:0 "Черногорск"
+
+   #DEMOCRATIC
+
+    MNT_liberalism:0 "Государство Черногория"
+    MNT_liberalism_DEF:0 "Государство Черногория"
+    MNT_liberalism_ADJ:0 "Черногорск"
+
+   #FASCISM
+
+    MNT_ultranationalism:0 "Черногорское государство"
+    MNT_ultranationalism_DEF:0 "Черногорское государство"
+    MNT_ultranationalism_ADJ:0 "Черногорск"
+
+   #NEUTRALITY
+
+    MNT_despotism:0 "Королевство Черногория"
+    MNT_despotism_DEF:0 "Королевство Черногория"
+    MNT_despotism_ADJ:0 "Черногорск"
+
+   #TAG
+
+    MNT:0 "Черногория"
+    MNT_DEF:0 "Черногорское государство"
+    MNT_ADJ:0 "Черногорск"
+
+ ###MOROCCO
+
+   #COMMUNISM
+
+    MOR_communism:0 "Республика Марокко"
+    MOR_communism_DEF:0 "Республика Марокко"
+    MOR_communism_ADJ:0 "Марокканск"
+
+   #DEMOCRATIC
+
+    MOR_liberalism:0 "Республика Марокко"
+    MOR_liberalism_DEF:0 "Республика Марокко"
+    MOR_liberalism_ADJ:0 "Марокканск"
+
+   #FASCISM
+
+    MOR_ultranationalism:0 "Марокканское государство"
+    MOR_ultranationalism_DEF:0 "Марокканское государство"
+    MOR_ultranationalism_ADJ:0 "Марокканск"
+
+   #NEUTRALITY
+
+    MOR_despotism:0 "Королевство Марокко"
+    MOR_despotism_DEF:0 "Королевство Марокко"
+    MOR_despotism_ADJ:0 "Марокканск"
+
+   #TAG
+
+    MOR:0 "Марокко"
+    MOR_DEF:0 "Марокканское государство"
+    MOR_ADJ:0 "Марокканск"
+
+ ###NENETSIA
+
+  #COMMUNISM
+
+   NEN_communism:0 "Ненецкая народная республика"
+   NEN_communism_DEF:0 "Ненецкая народная республика"
+   NEN_communism_ADJ:0 "Ненецк"
+
+  #DEMOCRATIC
+
+   NEN_liberalism:0 "Ненецкая республика"
+   NEN_liberalism_DEF:0 "Ненецкая республика"
+   NEN_liberalism_ADJ:0 "Ненецк"
+
+  #FASCISM
+
+   NEN_ultranationalism:0 "Ненецкое государство"
+   NEN_ultranationalism_DEF:0 "Ненецкое государство"
+   NEN_ultranationalism_ADJ:0 "Ненецк"
+
+  #NEUTRALITY
+
+   NEN_despotism:0 "Ненецкое государство"
+   NEN_despotism_DEF:0 "Ненецкое государство"
+   NEN_despotism_ADJ:0 "Ненецк"
+
+  #TAG
+
+   NEN:0 "Ненеция"
+   NEN_DEF:0 "Ненецкое государство"
+   NEN_ADJ:0 "Ненецк"
+
+ ###NETHERLANDS
+
+  #COMMUNISM
+
+   HOL_communism:0 "Нидерландская Народная Республика"
+   HOL_communism_DEF:0 "Нидерландская Народная Республика"
+   HOL_communism_ADJ:0 "Голландск"
+
+  #DEMOCRATIC
+
+   HOL_liberalism:0 "Королевство Нидерланды"
+   HOL_liberalism_DEF:0 "Королевство Нидерланды"
+   HOL_liberalism_ADJ:0 "Голландск"
+
+  #FASCISM
+
+   HOL_ultranationalism:0 "Голландское королевство"
+   HOL_ultranationalism_DEF:0 "Голландское королевство"
+   HOL_ultranationalism_ADJ:0 "Голландск"
+
+  #NEUTRALITY
+
+   HOL_despotism:0 "Королевство Нидерланды"
+   HOL_despotism_DEF:0 "Королевство Нидерланды"
+   HOL_despotism_ADJ:0 "Голландск"
+
+  #TAG
+
+   HOL:0 "Нидерланды"
+   HOL_DEF:0 "Нидерландское государство"
+   HOL_ADJ:0 "Голландск"
+
+ ###NORTH OSSETIA
+
+   #COMMUNISM
+
+    NOA_communism:0 "Северо-Осетинская Социалистическая Республика"
+    NOA_communism_DEF:0 "Северо-Осетинская Социалистическая Республика"
+    NOA_communism_ADJ:0 "Северо-американск"
+
+   #DEMOCRATIC
+
+    NOA_liberalism:0 "Северо-Осетинская республика"
+    NOA_liberalism_DEF:0 "Северо-Осетинская республика"
+    NOA_liberalism_ADJ:0 "Северо-американск"
+
+   #FASCISM
+
+    NOA_ultranationalism:0 "Северо-Осетинское государство"
+    NOA_ultranationalism_DEF:0 "Северо-Осетинское государство"
+    NOA_ultranationalism_ADJ:0 "Северо-американск"
+
+   #NEUTRALITY
+
+    NOA_despotism:0 "Северо-Осетинское государство"
+    NOA_despotism_DEF:0 "Северо-Осетинское государство"
+    NOA_despotism_ADJ:0 "Северо-американск"
+
+   #TAG
+
+    NOA:0 "Северная Осетия"
+    NOA_DEF:0 "Северо-Осетинское государство"
+    NOA_ADJ:0 "Северо-американск"
+
+ ###NORTHERN IRELAND
+
+   #COMMUNISM
+
+    NIR_communism:0 "Североирландская Социалистическая Республика"
+    NIR_communism_DEF:0 "Североирландская Социалистическая Республика"
+    NIR_communism_ADJ:0 "Североирландск"
+
+   #DEMOCRATIC
+
+    NIR_liberalism:0 "Республика Северная Ирландия"
+    NIR_liberalism_DEF:0 "Республика Северная Ирландия"
+    NIR_liberalism_ADJ:0 "Североирландск"
+
+   #FASCISM
+
+    NIR_ultranationalism:0 "Республика Ольстер"
+    NIR_ultranationalism_DEF:0 "Республика Ольстер"
+    NIR_ultranationalism_ADJ:0 "Ольстерск"
+
+   #NEUTRALITY
+
+    NIR_despotism:0 "Государство Северная Ирландия"
+    NIR_despotism_DEF:0 "Государство Северная Ирландия"
+    NIR_despotism_ADJ:0 "Североирландск"
+
+   #TAG
+
+    NIR:0 "Северная Ирландия"
+    NIR_DEF:0 "Североирландское государство"
+    NIR_ADJ:0 "Североирландск"
+
+ ###NORWAY
+
+   #COMMUNISM
+
+    NOR_communism:0 "Социалистическая Республика Норвегия"
+    NOR_communism_DEF:0 "Социалистическая Республика Норвегия"
+    NOR_communism_ADJ:0 "Норвежск"
+
+   #DEMOCRATIC
+
+    NOR_liberalism:0 "Королевство Норвегия"
+    NOR_liberalism_DEF:0 "Королевство Норвегия"
+    NOR_liberalism_ADJ:0 "Норвежск"
+
+   #FASCISM
+
+    NOR_ultranationalism:0 "Национальное государство Норвегия"
+    NOR_ultranationalism_DEF:0 "Национальное государство Норвегия"
+    NOR_ultranationalism_ADJ:0 "Норвежск"
+
+   #NEUTRALITY
+
+    NOR_despotism:0 "Королевство Норвегия"
+    NOR_despotism_DEF:0 "Королевство Норвегия"
+    NOR_despotism_ADJ:0 "Норвежск"
+
+   #TAG
+
+    NOR:0 "Норвегия"
+    NOR_DEF:0 "Норвежское государство"
+    NOR_ADJ:0 "Норвежск"
+
+ ###OCCITANIA
+
+   #COMMUNISM
+
+    OCC_communism:0 "Союз окситанских коммун"
+    OCC_communism_DEF:0 "Союз окситанских коммун"
+    OCC_communism_ADJ:0 "Окситанск"
+
+   #DEMOCRATIC
+
+    OCC_liberalism:0 "Окситанская Республика"
+    OCC_liberalism_DEF:0 "Окситанская Республика"
+    OCC_liberalism_ADJ:0 "Окситанск"
+
+   #FASCISM
+
+    OCC_ultranationalism:0 "Окситанская Социальная Республика"
+    OCC_ultranationalism_DEF:0 "Окситанская Социальная Республика"
+    OCC_ultranationalism_ADJ:0 "Окситанск"
+
+   #NEUTRALITY
+
+    OCC_despotism:0 "Окситанское государство"
+    OCC_despotism_DEF:0 "Окситанское государство"
+    OCC_despotism_ADJ:0 "Окситанск"
+
+   #TAG
+
+    OCC:0 "Окситания"
+    OCC_DEF:0 "Окситанское государство"
+    OCC_ADJ:0 "Окситанск"
+
+ ###OMAN
+
+   #COMMUNISM
+
+    OMA_communism:0 "Народная республика Оман"
+    OMA_communism_DEF:0 "Народная республика Оман"
+    OMA_communism_ADJ:0 "Оманск"
+
+   #DEMOCRATIC
+
+    OMA_liberalism:0 "Республика Оман"
+    OMA_liberalism_DEF:0 "Республика Оман"
+    OMA_liberalism_ADJ:0 "Оманск"
+
+   #FASCISM
+
+    OMA_ultranationalism:0 "Оманское государство"
+    OMA_ultranationalism_DEF:0 "Оманское государство"
+    OMA_ultranationalism_ADJ:0 "Оманск"
+
+   #NEUTRALITY
+
+    OMA_despotism:0 "Султанат Маскат и Оман"
+    OMA_despotism_DEF:0 "Султанат Маскат и Оман"
+    OMA_despotism_ADJ:0 "Оманск"
+
+   #TAG
+
+    OMA:0 "Оман"
+    OMA_DEF:0 "Оманское государство"
+    OMA_ADJ:0 "Оманск"
+
+ ###PALESTINE
+
+   #COMMUNISM
+
+    PAL_communism:0 "Социалистическая Республика Палестина"
+    PAL_communism_DEF:0 "Социалистическая Республика Палестина"
+    PAL_communism_ADJ:0 "Палестинск"
+
+   #DEMOCRATIC
+
+    PAL_liberalism:0 "Государство Палестина"
+    PAL_liberalism_DEF:0 "Государство Палестина"
+    PAL_liberalism_ADJ:0 "Палестинск"
+
+   #FASCISM
+
+    PAL_ultranationalism:0 "Государство Палестина"
+    PAL_ultranationalism_DEF:0 "Государство Палестина"
+    PAL_ultranationalism_ADJ:0 "Палестинск"
+
+   #NEUTRALITY
+
+    PAL_despotism:0 "Государство Палестина"
+    PAL_despotism_DEF:0 "Государство Палестина"
+    PAL_despotism_ADJ:0 "Палестинск"
+
+   #TAG
+
+    PAL:0 "Палестина"
+    PAL_DEF:0 "Палестинское государство"
+    PAL_ADJ:0 "Палестинск"
+
+ ###POLAND
+
+   #COMMUNISM
+
+    POL_communism:0 "Польская Социалистическая Республика"
+    POL_communism_DEF:0 "Польская Социалистическая Республика"
+    POL_communism_ADJ:0 "Польск"
+
+   #DEMOCRATIC
+
+    POL_liberalism:0 "Республика Польша"
+    POL_liberalism_DEF:0 "Республика Польша"
+    POL_liberalism_ADJ:0 "Польск"
+
+   #FASCISM
+    POL_RUS_subject: "Королевство Польша"
+    POL_ultranationalism:0 "Национальное государство Польша"
+    POL_ultranationalism_DEF:0 "Национальное государство Польша"
+    POL_ultranationalism_ADJ:0 "Польск"
+
+   #NEUTRALITY
+
+    POL_despotism:0 "Республика Польша"
+    POL_despotism_DEF:0 "Республика Польша"
+    POL_despotism_ADJ:0 "Польск"
+
+   #TAG
+
+    POL:0 "Польша"
+    POL_DEF:0 "Польское государство"
+    POL_ADJ:0 "Польск"
+
+ ###PORTUGAL
+
+   #COMMUNISM
+
+    POR_communism:0 "Народная Республика Португалия"
+    POR_communism_DEF:0 "Народная Республика Португалия"
+    POR_communism_ADJ:0 "Португальск"
+
+   #DEMOCRATIC
+
+    POR_liberalism:0 "Португальская республика"
+    POR_liberalism_DEF:0 "Португальская республика"
+    POR_liberalism_ADJ:0 "Португальск"
+
+   #FASCISM
+
+    POR_ultranationalism:0 "Португальская Национальная Республика"
+    POR_ultranationalism_DEF:0 "Португальская Национальная Республика"
+    POR_ultranationalism_ADJ:0 "Португальск"
+
+   #NEUTRALITY
+
+    POR_despotism:0 "Португальская республика"
+    POR_despotism_DEF:0 "Португальская республика"
+    POR_despotism_ADJ:0 "Португальск"
+
+   #TAG
+
+    POR:0 "Португалия"
+    POR_DEF:0 "Португальское государство"
+    POR_ADJ:0 "Португальск"
+
+ ###PRUSSIA
+
+   #COMMUNISM
+
+    PRE_communism:0 "Германская Социалистическая Советская Республика"
+    PRE_communism_DEF:0 "Прусская Советская Республика"
+    PRE_communism_ADJ:0 "Прусск"
+
+   #DEMOCRATIC
+
+    PRE_liberalism:0 "Свободное государство Пруссия"
+    PRE_liberalism_DEF:0 "Свободное государство Пруссия"
+    PRE_liberalism_ADJ:0 "Прусск"
+
+   #FASCISM
+
+    PRE_ultranationalism:0 "Прусский рейх"
+    PRE_ultranationalism_DEF:0 "Прусский рейх"
+    PRE_ultranationalism_ADJ:0 "Прусск"
+
+   #NEUTRALITY
+
+    PRE_despotism:0 "Королевство Пруссия"
+    PRE_despotism_DEF:0 "Королевство Пруссия"
+    PRE_despotism_ADJ:0 "Прусск"
+
+   #TAG
+
+    PRE:0 "Пруссия"
+    PRE_DEF:0 "Прусское государство"
+    PRE_ADJ:0 "Прусск"
+
+ ###QATAR
+
+   #COMMUNISM
+
+    QAT_communism:0 "Государство Катар"
+    QAT_communism_DEF:0 "Государство Катар"
+    QAT_communism_ADJ:0 "Катарск"
+
+   #DEMOCRATIC
+
+    QAT_liberalism:0 "Республика Катар"
+    QAT_liberalism_DEF:0 "Республика Катар"
+    QAT_liberalism_ADJ:0 "Катарск"
+
+   #FASCISM
+
+    QAT_ultranationalism:0 "Государство Катар"
+    QAT_ultranationalism_DEF:0 "Государство Катар"
+    QAT_ultranationalism_ADJ:0 "Катарск"
+
+   #NEUTRALITY
+
+    QAT_despotism:0 "Государство Катар"
+    QAT_despotism_DEF:0 "Государство Катар"
+    QAT_despotism_ADJ:0 "Катарск"
+
+   #TAG
+
+    QAT:0 "Катар"
+    QAT_DEF:0 "Катарское государство"
+    QAT_ADJ:0 "Катарск"
+
+ ###RIF
+
+   #COMMUNISM
+
+    RIF_communism:0 "Социалистическая Республика Риф"
+    RIF_communism_DEF:0 "Социалистическая Республика Риф"
+    RIF_communism_ADJ:0 "Рифск"
+
+   #DEMOCRATIC
+
+    RIF_liberalism:0 "Республика Риф"
+    RIF_liberalism_DEF:0 "Республика Риф"
+    RIF_liberalism_ADJ:0 "Рифск"
+
+   #FASCISM
+
+    RIF_ultranationalism:0 "Рифское государство"
+    RIF_ultranationalism_DEF:0 "Рифское государство"
+    RIF_ultranationalism_ADJ:0 "Рифск"
+
+   #NEUTRALITY
+
+    RIF_despotism:0 "Республика Риф"
+    RIF_despotism_DEF:0 "Республика Риф"
+    RIF_despotism_ADJ:0 "Рифск"
+
+   #TAG
+
+    RIF:0 "Риф"
+    RIF_DEF:0 "Рифское государство"
+    RIF_ADJ:0 "Рифск"
+
+ ###RUMANIA
+
+   #COMMUNISM
+
+    ROM_communism:0 "Румынская народная республика"
+    ROM_communism_DEF:0 "Румынская народная республика"
+    ROM_communism_ADJ:0 "Румынск"
+
+   #DEMOCRATIC
+
+    ROM_liberalism:0 "Королевство Румыния"
+    ROM_liberalism_DEF:0 "Королевство Румыния"
+    ROM_conservative:0 "Королевство Румыния"
+    ROM_conservative_DEF:0 "Королевство Румыния"
+    ROM_liberalism_ADJ:0 "Румынск"
+
+   #FASCISM
+
+    ROM_ultranationalism:0 "Румынское национал-легионерское государство"
+    ROM_ultranationalism_DEF:0 "Румынское национал-легионерское государство"
+    ROM_ultranationalism_ADJ:0 "Румынск"
+
+   #NEUTRALITY
+
+    ROM_despotism:0 "Королевство Румыния"
+    ROM_despotism_DEF:0 "Королевство Румыния"
+    ROM_despotism_ADJ:0 "Румынск"
+
+   #TAG
+
+    ROM:0 "Румыния"
+    ROM_DEF:0 "Румынское государство"
+    ROM_ADJ:0 "Румынск"
+
+ ###SAUDI ARABIA
+
+   #COMMUNISM
+
+    SAU_communism:0 "Аравийская Народная Республика"
+    SAU_communism_DEF:0 "Аравийская Народная Республика"
+    SAU_communism_ADJ:0 "Арабск"
+
+   #DEMOCRATIC
+
+    SAU_liberalism:0 "Арабская республика"
+    SAU_liberalism_DEF:0 "Арабская республика"
+    SAU_liberalism_ADJ:0 "Арабск"
+
+   #FASCISM
+
+    SAU_ultranationalism:0 "Арабское государство"
+    SAU_ultranationalism_DEF:0 "Арабское государство"
+    SAU_ultranationalism_ADJ:0 "Арабск"
+
+   #NEUTRALITY
+
+    SAU_despotism:0 "Саудовское Арабское Королевство"
+    SAU_despotism_DEF:0 "Саудовское Арабское Королевство"
+    SAU_despotism_ADJ:0 "Арабск"
+
+   #TAG
+
+    SAU:0 "Саудовская Аравия"
+    SAU_DEF:0 "Саудовское Арабское государство"
+    SAU_ADJ:0 "Арабск"
+
+ ###SAXONY
+
+   #COMMUNISM
+
+    SAX_communism:0 "Саксонская Советская Республика"
+    SAX_communism_DEF:0 "Саксонская Советская Республика"
+    SAX_communism_ADJ:0 "Саксонск"
+
+   #DEMOCRATIC
+
+    SAX_liberalism:0 "Свободное государство Саксония"
+    SAX_liberalism_DEF:0 "Свободное государство Саксония"
+    SAX_liberalism_ADJ:0 "Саксонск"
+
+   #FASCISM
+
+    SAX_ultranationalism:0 "Саксонское государство"
+    SAX_ultranationalism_DEF:0 "Саксонское государство"
+    SAX_ultranationalism_ADJ:0 "Саксонск"
+
+   #NEUTRALITY
+
+    SAX_despotism:0 "Королевство Саксония"
+    SAX_despotism_DEF:0 "Королевство Саксония"
+    SAX_despotism_ADJ:0 "Саксонск"
+
+   #TAG
+
+    SAX:0 "Саксония"
+    SAX_DEF:0 "Саксонское государство"
+    SAX_ADJ:0 "Саксонск"
+
+ ###SCHLESWIG-HOLSTEIN
+
+   #COMMUNISM
+
+    SHL_communism:0 "Шлезвиг-Гольштейнская Советская Республика"
+    SHL_communism_DEF:0 "Шлезвиг-Гольштейнская Советская Республика"
+    SHL_communism_ADJ:0 "Шлезвиг-гольштейнск"
+
+   #DEMOCRATIC
+
+    SHL_liberalism:0 "Свободное государство Шлезвиг-Гольштейн"
+    SHL_liberalism_DEF:0 "Свободное государство Шлезвиг-Гольштейн"
+    SHL_liberalism_ADJ:0 "Шлезвиг-гольштейнск"
+    SHL_conservative:0 "Свободное государство Шлезвиг-Гольштейн"
+    SHL_conservative_DEF:0 "Свободное государство Шлезвиг-Гольштейн"
+    SHL_conservative_ADJ:0 "Шлезвиг-гольштейнск"
+
+   #FASCISM
+
+    SHL_ultranationalism:0 "Государство Шлезвиг-Гольштейн"
+    SHL_ultranationalism_DEF:0 "Государство Шлезвиг-Гольштейн"
+    SHL_ultranationalism_ADJ:0 "Шлезвиг-гольштейнск"
+
+   #NEUTRALITY
+
+    SHL_despotism:0 "Герцогство Шлезвиг-Гольштейн"
+    SHL_despotism_DEF:0 "Герцогство Шлезвиг-Гольштейн"
+    SHL_despotism_ADJ:0 "Шлезвиг-гольштейнск"
+
+   #TAG
+
+    SHL:0 "Шлезвиг-Гольштейн"
+    SHL_DEF:0 "Шлезвиг-Гольштейнское государство"
+    SHL_ADJ:0 "Шлезвиг-гольштейнск"
+
+ ###SCOTLAND
+
+   #COMMUNISM
+
+    SCO_communism:0 "Социалистическая Республика Шотландия"
+    SCO_communism_DEF:0 "Социалистическая Республика Шотландия"
+    SCO_communism_ADJ:0 "Шотландск"
+
+   #DEMOCRATIC
+
+    SCO_liberalism:0 "Республика Шотландия"
+    SCO_liberalism_DEF:0 "Республика Шотландия"
+    SCO_liberalism_ADJ:0 "Шотландск"
+
+   #FASCISM
+
+    SCO_ultranationalism:0 "Шотландское Содружество"
+    SCO_ultranationalism_DEF:0 "Шотландское Содружество"
+    SCO_ultranationalism_ADJ:0 "Шотландск"
+
+   #NEUTRALITY
+
+    SCO_despotism:0 "Шотландское Содружество"
+    SCO_despotism_DEF:0 "Шотландское Содружество"
+    SCO_despotism_ADJ:0 "Шотландск"
+
+   #TAG
+
+    SCO:0 "Шотландия"
+    SCO_DEF:0 "Шотландское государство"
+    SCO_ADJ:0 "Шотландск"
+
+ ###SERBIA
+
+   #COMMUNISM
+
+    SER_communism:0 "Народная Республика Сербия"
+    SER_communism_DEF:0 "Народная Республика Сербия"
+    SER_communism_ADJ:0 "Сербск"
+
+   #DEMOCRATIC
+
+    SER_liberalism:0 "Республика Сербия"
+    SER_liberalism_DEF:0 "Республика Сербия"
+    SER_liberalism_ADJ:0 "Сербск"
+
+   #FASCISM
+
+    SER_ultranationalism:0 "Национальное государство Сербия"
+    SER_ultranationalism_DEF:0 "Национальное государство Сербия"
+    SER_ultranationalism_ADJ:0 "Сербск"
+
+   #NEUTRALITY
+
+    SER_despotism:0 "Королевство Сербия"
+    SER_despotism_DEF:0 "Королевство Сербия"
+    SER_despotism_ADJ:0 "Сербск"
+
+   #TAG
+
+    SER:0 "Сербия"
+    SER_DEF:0 "Сербское государство"
+    SER_ADJ:0 "Сербск"
+
+ ###SILESIA
+
+   #COMMUNISM
+
+    SIL_communism:0 "Силезская Советская Республика"
+    SIL_communism_DEF:0 "Силезская Советская Республика"
+    SIL_communism_ADJ:0 "Силезск"
+
+   #DEMOCRATIC
+
+    SIL_liberalism:0 "Свободное государство Силезия"
+    SIL_liberalism_DEF:0 "Свободное государство Силезия"
+    SIL_liberalism_ADJ:0 "Силезск"
+
+   #FASCISM
+
+    SIL_ultranationalism:0 "Силезское государство"
+    SIL_ultranationalism_DEF:0 "Силезское государство"
+    SIL_ultranationalism_ADJ:0 "Силезск"
+
+   #NEUTRALITY
+
+    SIL_despotism:0 "Герцогство Силезия"
+    SIL_despotism_DEF:0 "Герцогство Силезия"
+    SIL_despotism_ADJ:0 "Силезск"
+
+   #TAG
+
+    SIL:0 "Силезия"
+    SIL_DEF:0 "Силезское государство"
+    SIL_ADJ:0 "Силезск"
+
+ ###SLOVAKIA
+
+   #COMMUNISM
+
+    SLO_communism:0 "Словацкая социалистическая республика"
+    SLO_communism_DEF:0 "Словацкая социалистическая республика"
+    SLO_communism_ADJ:0 "Словацк"
+
+   #DEMOCRATIC
+
+    SLO_liberalism:0 "Словацкая республика"
+    SLO_liberalism_DEF:0 "Словацкая республика"
+    SLO_liberalism_ADJ:0 "Словацк"
+
+    SLO_conservative:0 "Словацкая республика"
+    SLO_conservative_DEF:0 "Словацкая республика"
+    SLO_conservative_ADJ:0 "Словацк"
+
+   #FASCISM
+
+    SLO_ultranationalism:0 "Словацкая республика"
+    SLO_ultranationalism_DEF:0 "Словацкая республика"
+    SLO_ultranationalism_ADJ:0 "Словацк"
+
+   #NEUTRALITY
+
+    SLO_despotism:0 "Словацкая республика"
+    SLO_despotism_DEF:0 "Словацкая республика"
+    SLO_despotism_ADJ:0 "Словацк"
+
+   #TAG
+
+    SLO:0 "Словакия"
+    SLO_DEF:0 "Словацкое государство"
+    SLO_ADJ:0 "Словацк"
+
+ ###SLOVENIA
+
+   #COMMUNISM
+
+    SLV_communism:0 "Народная Республика Словения"
+    SLV_communism_DEF:0 "Народная Республика Словения"
+    SLV_communism_ADJ:0 "Словенск"
+
+   #DEMOCRATIC
+
+    SLV_liberalism:0 "Республика Словения"
+    SLV_liberalism_DEF:0 "Республика Словения"
+    SLV_liberalism_ADJ:0 "Словенск"
+
+   #FASCISM
+
+    SLV_ultranationalism:0 "Словенское государство"
+    SLV_ultranationalism_DEF:0 "Словенское государство"
+    SLV_ultranationalism_ADJ:0 "Словенск"
+
+   #NEUTRALITY
+
+    SLV_despotism:0 "Государство Словения"
+    SLV_despotism_DEF:0 "Государство Словения"
+    SLV_despotism_ADJ:0 "Словенск"
+
+   #TAG
+
+    SLV:0 "Словения"
+    SLV_DEF:0 "Словенское государство"
+    SLV_ADJ:0 "Словенск"
+
+ ###SOVIET UNION
+
+   #COMMUNISM
+
+    SOV_communism:0 "Союз Советских Социалистических Республик"
+    SOV_communism_DEF:0 "Союз Советских Социалистических Республик"
+    SOV_communism_ADJ:0 "Советск"
+
+   #DEMOCRATIC
+
+    SOV_liberalism:0 "Российская Демократическая Федеративная Республика"
+    SOV_liberalism_DEF:0 "Российская Демократическая Федеративная Республика"
+    SOV_liberalism_ADJ:0 "Русск"
+
+   #FASCISM
+
+    SOV_ultranationalism:0 "Российская империя"
+    SOV_ultranationalism_DEF:0 "Российское национальное государство"
+    SOV_ultranationalism_ADJ:0 "Русск"
+
+   #NEUTRALITY
+
+    SOV_despotism:0 "Российское государство"
+    SOV_despotism_DEF:0 "Российское государство"
+    SOV_despotism_ADJ:0 "Русск"
+
+   #TAG
+
+    SOV:0 "Советский Союз"
+    SOV_DEF:0 "Советское государство"
+    SOV_ADJ:0 "Советск"
+
+ ###SPAIN
+
+  ##SPR - Original
+
+   #COMMUNISM
+
+    SPR_communism:0 "Народная Республика Испания"
+    SPR_communism_DEF:0 "Народная Республика Испания"
+    SPR_communism_ADJ:0 "Испанск"
+
+   #DEMOCRATIC
+
+    SPR_liberalism:0 "Испанская республика"
+    SPR_liberalism_DEF:0 "Испанская республика"
+    SPR_liberalism_ADJ:0 "Испанск"
+
+   #FASCISM
+
+    SPR_ultranationalism:0 "Испанское государство"
+    SPR_ultranationalism_DEF:0 "Испанское государство"
+    SPR_ultranationalism_ADJ:0 "Испанск"
+
+   #NEUTRALITY
+
+    SPR_despotism:0 "Королевство Испания"
+    SPR_despotism_DEF:0 "Королевство Испания"
+    SPR_despotism_ADJ:0 "Испанск"
+
+   #TAG
+
+    SPR:0 "Испания"
+    SPR_DEF:0 "Испанское государство"
+    SPR_ADJ:0 "Испанск"
+
+  ##SPA - Nationalist
+
+   #TAG
+
+    SPA:0 "Испанское государство"
+    SPA_DEF:0 "Испанское государство"
+    SPA_ADJ:0 "Националистическ"
+
+  ##SPB - Carlist
+
+   #TAG
+
+    SPB:0 "Королевство Испания"
+    SPB_DEF:0 "Королевство Испания"
+    SPB_ADJ:0 "Испанск"
+
+  ##SPC - Anarchist
+
+   #TAG
+
+    SPC:0 "Иберийская федерация"
+    SPC_DEF:0 "Иберийская федерация"
+    SPC_ADJ:0 "Иберийск"
+
+  ##SPD - Republican
+
+   #TAG
+
+    SPD:0 "Испанская республика"
+    SPD_DEF:0 "Испанская республика"
+    SPD_ADJ:0 "Испанск"
+
+ ###SWEDEN
+
+   #COMMUNISM
+
+    SWE_communism:0 "Республика Швеция"
+    SWE_communism_DEF:0 "Республика Швеция"
+    SWE_communism_ADJ:0 "Шведск"
+
+   #DEMOCRATIC
+
+    SWE_liberalism:0 "Королевство Швеция"
+    SWE_liberalism_DEF:0 "Королевство Швеция"
+    SWE_liberalism_ADJ:0 "Шведск"
+
+   #FASCISM
+
+    SWE_ultranationalism:0 "Шведское государство"
+    SWE_ultranationalism_DEF:0 "Шведское государство"
+    SWE_ultranationalism_ADJ:0 "Шведск"
+
+   #NEUTRALITY
+
+    SWE_despotism:0 "Королевство Швеция"
+    SWE_despotism_DEF:0 "Королевство Швеция"
+    SWE_despotism_ADJ:0 "Шведск"
+
+   #TAG
+
+    SWE:0 "Швеция"
+    SWE_DEF:0 "Шведское государство"
+    SWE_ADJ:0 "Шведск"
+
+ ###SWITZERLAND
+ 
+   #COMMUNISM
+
+    SWI_communism:0 "Союз Гельвеции"
+    SWI_communism_DEF:0 "Союз Гельвеции"
+    SWI_communism_ADJ:0 "Швейцарск"
+
+   #DEMOCRATIC
+
+    SWI_liberalism:0 "Швейцарская конфедерация"
+    SWI_liberalism_DEF:0 "Швейцарская конфедерация"
+    SWI_liberalism_ADJ:0 "Швейцарск"
+
+   #FASCISM
+
+    SWI_ultranationalism:0 "Швейцарское государство"
+    SWI_ultranationalism_DEF:0 "Швейцарское государство"
+    SWI_ultranationalism_ADJ:0 "Швейцарск"
+
+   #NEUTRALITY
+
+    SWI_despotism:0 "Швейцарская конфедерация"
+    SWI_despotism_DEF:0 "Швейцарская конфедерация"
+    SWI_despotism_ADJ:0 "Швейцарск"
+
+   #TAG
+
+    SWI:0 "Швейцария"
+    SWI_DEF:0 "Швейцарское государство"
+    SWI_ADJ:0 "Швейцарск"
+
+ ###SYRIA
+
+   #COMMUNISM
+
+    SYR_communism:0 "Социалистическая Республика Сирия"
+    SYR_communism_DEF:0 "Социалистическая Республика Сирия"
+    SYR_communism_ADJ:0 "Сирийск"
+
+   #DEMOCRATIC
+
+    SYR_liberalism:0 "Сирийская республика"
+    SYR_liberalism_DEF:0 "Сирийская республика"
+    SYR_liberalism_ADJ:0 "Сирийск"
+
+   #FASCISM
+
+    SYR_ultranationalism:0 "Социал-националистическая Республика Сирия"
+    SYR_ultranationalism_DEF:0 "Социал-националистическая Республика Сирия"
+    SYR_ultranationalism_ADJ:0 "Сирийск"
+
+   #NEUTRALITY
+
+    SYR_despotism:0 "Королевство Сирия"
+    SYR_despotism_DEF:0 "Королевство Сирия"
+    SYR_despotism_ADJ:0 "Сирийск"
+
+   #TAG
+
+    SYR:0 "Сирия"
+    SYR_DEF:0 "Сирийское государство"
+    SYR_ADJ:0 "Сирийск"
+
+ ###TATARIA
+
+   #COMMUNISM
+
+    TAT_communism:0 "Татарская Социалистическая Республика"
+    TAT_communism_DEF:0 "Татарская Социалистическая Республика"
+    TAT_communism_ADJ:0 "Татарск"
+
+   #DEMOCRATIC
+
+    TAT_liberalism:0 "Татарская республика"
+    TAT_liberalism_DEF:0 "Татарская республика"
+    TAT_liberalism_ADJ:0 "Татарск"
+
+   #FASCISM
+
+    TAT_ultranationalism:0 "Татарская Национальная Республика"
+    TAT_ultranationalism_DEF:0 "Татарская Национальная Республика"
+    TAT_ultranationalism_ADJ:0 "Татарск"
+
+   #NEUTRALITY
+
+    TAT_despotism:0 "Татарское государство"
+    TAT_despotism_DEF:0 "Татарское государство"
+    TAT_despotism_ADJ:0 "Татарск"
+
+   #TAG
+
+    TAT:0 "Татария"
+    TAT_DEF:0 "Татарское государство"
+    TAT_ADJ:0 "Татарск"
+
+ ###TRANSYLVANIA
+
+   #COMMUNISM
+
+    TRA_communism:0 "Трансильванская Народная Республика"
+    TRA_communism_DEF:0 "Трансильванская Народная Республика"
+    TRA_communism_ADJ:0 "Трансильванск"
+
+   #DEMOCRATIC
+
+    TRA_liberalism:0 "Республика Трансильвания"
+    TRA_liberalism_DEF:0 "Республика Трансильвания"
+    TRA_liberalism_ADJ:0 "Трансильванск"
+
+   #FASCISM
+
+    TRA_ultranationalism:0 "Национал-легионерское государство Трансильвания"
+    TRA_ultranationalism_DEF:0 "Национал-легионерское государство Трансильвания"
+    TRA_ultranationalism_ADJ:0 "Трансильванск"
+
+   #NEUTRALITY
+
+    TRA_despotism:0 "Великое княжество Трансильвания"
+    TRA_despotism_DEF:0 "Великое княжество Трансильвания"
+    TRA_despotism_ADJ:0 "Трансильванск"
+
+   #TAG
+
+    TRA:0 "Трансильвания"
+    TRA_DEF:0 "Трансильванское государство"
+    TRA_ADJ:0 "Трансильванск"
+
+ ###TRUCIAL STATES
+
+   #COMMUNISM
+
+    UAE_communism:0 "Народный Арабский Союз"
+    UAE_communism_DEF:0 "Народный Арабский Союз"
+    UAE_communism_ADJ:0 "Арабск"
+
+   #DEMOCRATIC
+
+    UAE_liberalism:0 "Объединённые Арабские Эмираты"
+    UAE_liberalism_DEF:0 "Объединённые Арабские Эмираты"
+    UAE_liberalism_ADJ:0 "Эмиратск"
+
+   #FASCISM
+
+    UAE_ultranationalism:0 "Договорные государства"
+    UAE_ultranationalism_DEF:0 "Договорные государства"
+    UAE_ultranationalism_ADJ:0 "Договорн"
+
+   #NEUTRALITY
+
+    UAE_despotism:0 "Договорные государства"
+    UAE_despotism_DEF:0 "Договорные государства"
+    UAE_despotism_ADJ:0 "Договорн"
+
+   #TAG
+
+    UAE:0 "Договорные государства"
+    UAE_DEF:0 "Договорные государства"
+    UAE_ADJ:0 "Договорн"
+
+ ###TUNISIA
+
+   #COMMUNISM
+
+    TUN_communism:0 "Народная Республика Тунис"
+    TUN_communism_DEF:0 "Народная Республика Тунис"
+    TUN_communism_ADJ:0 "Тунисск"
+
+   #DEMOCRATIC
+
+    TUN_liberalism:0 "Республика Тунис"
+    TUN_liberalism_DEF:0 "Республика Тунис"
+    TUN_liberalism_ADJ:0 "Тунисск"
+
+   #FASCISM
+
+    TUN_ultranationalism:0 "Королевство Тунис"
+    TUN_ultranationalism_DEF:0 "Королевство Тунис"
+    TUN_ultranationalism_ADJ:0 "Тунисск"
+
+   #NEUTRALITY
+
+    TUN_despotism:0 "Королевство Тунис"
+    TUN_despotism_DEF:0 "Королевство Тунис"
+    TUN_despotism_ADJ:0 "Тунисск"
+
+   #TAG
+
+    TUN:0 "Тунис"
+    TUN_DEF:0 "Тунисское государство"
+    TUN_ADJ:0 "Тунисск"
+
+ ###TURKEY
+
+   #COMMUNISM
+
+    TUR_communism:0 "Турецкая социалистическая республика"
+    TUR_communism_DEF:0 "Турецкая социалистическая республика"
+    TUR_communism_ADJ:0 "Турецк"
+
+   #DEMOCRATIC
+
+    TUR_liberalism:0 "Турецкая республика"
+    TUR_liberalism_DEF:0 "Турецкая республика"
+    TUR_liberalism_ADJ:0 "Турецк"
+
+   #FASCISM
+
+    TUR_ultranationalism:0 "Турецкое государство"
+    TUR_ultranationalism_DEF:0 "Турецкое государство"
+    TUR_ultranationalism_ADJ:0 "Турецк"
+
+   #NEUTRALITY
+
+    TUR_despotism:0 "Турецкая республика"
+    TUR_despotism_DEF:0 "Турецкая республика"
+    TUR_despotism_ADJ:0 "Турецк"
+
+   #TAG
+
+    TUR:0 "Турция"
+    TUR_DEF:0 "Турецкое государство"
+    TUR_ADJ:0 "Турецк"
+
+ ###TURKMENISTAN
+
+   #COMMUNISM
+
+    TMS_communism:0 "Туркменская Социалистическая Республика"
+    TMS_communism_DEF:0 "Туркменская Социалистическая Республика"
+    TMS_communism_ADJ:0 "Туркменск"
+
+   #DEMOCRATIC
+
+    TMS_liberalism:0 "Республика Туркменистан"
+    TMS_liberalism_DEF:0 "Республика Туркменистан"
+    TMS_liberalism_ADJ:0 "Туркменск"
+
+   #FASCISM
+
+    TMS_ultranationalism:0 "Туркменское государство"
+    TMS_ultranationalism_DEF:0 "Туркменское государство"
+    TMS_ultranationalism_ADJ:0 "Туркменск"
+
+   #NEUTRALITY
+
+    TMS_despotism:0 "Туркменское государство"
+    TMS_despotism_DEF:0 "Туркменское государство"
+    TMS_despotism_ADJ:0 "Туркменск"
+
+   #TAG
+
+    TMS:0 "Туркменистан"
+    TMS_DEF:0 "Туркменистанское государство"
+    TMS_ADJ:0 "Туркменск"
+
+ ###TUSCANY
+
+   #COMMUNISM
+
+    TUS_communism:0 "Тосканская Социалистическая Республика"
+    TUS_communism_DEF:0 "Тосканская Социалистическая Республика"
+    TUS_communism_ADJ:0 "Тосканск"
+
+   #DEMOCRATIC
+
+    TUS_liberalism:0 "Тосканская республика"
+    TUS_liberalism_DEF:0 "Тосканская республика"
+    TUS_liberalism_ADJ:0 "Тосканск"
+
+   #FASCISM
+
+    TUS_ultranationalism:0 "Тосканское государство"
+    TUS_ultranationalism_DEF:0 "Тосканское государство"
+    TUS_ultranationalism_ADJ:0 "Тосканск"
+
+   #NEUTRALITY
+
+    TUS_despotism:0 "Великое княжество Тосканское"
+    TUS_despotism_DEF:0 "Великое княжество Тосканское"
+    TUS_despotism_ADJ:0 "Тосканск"
+
+   #TAG
+
+    TUS:0 "Тоскана"
+    TUS_DEF:0 "Тосканское государство"
+    TUS_ADJ:0 "Тосканск"
+
+ ###UDMURTIA
+
+   #COMMUNISM
+
+    UDM_communism:0 "Удмуртская Социалистическая Республика"
+    UDM_communism_DEF:0 "Удмуртская Социалистическая Республика"
+    UDM_communism_ADJ:0 "Удмуртск"
+
+   #DEMOCRATIC
+
+    UDM_liberalism:0 "Удмуртская республика"
+    UDM_liberalism_DEF:0 "Удмуртская республика"
+    UDM_liberalism_ADJ:0 "Удмуртск"
+
+   #FASCISM
+
+    UDM_ultranationalism:0 "Удмуртское государство"
+    UDM_ultranationalism_DEF:0 "Удмуртское государство"
+    UDM_ultranationalism_ADJ:0 "Удмуртск"
+
+   #NEUTRALITY
+
+    UDM_despotism:0 "Удмуртская республика"
+    UDM_despotism_DEF:0 "Удмуртская республика"
+    UDM_despotism_ADJ:0 "Удмуртск"
+
+   #TAG
+
+    UDM:0 "Удмуртия"
+    UDM_DEF:0 "Удмуртское государство"
+    UDM_ADJ:0 "Удмуртск"
+
+ ###UKRAINE
+
+   #COMMUNISM
+
+    UKR_communism:0 "Украинская народная республика"
+    UKR_communism_DEF:0 "Украинская народная республика"
+    UKR_communism_ADJ:0 "Украинск"
+    
+    UKR_socialism:0 "Украинская народная республика"
+    UKR_socialism_DEF:0 "Украинская народная республика"
+    UKR_socialism_ADJ:0 "Украинск"
+
+   #DEMOCRATIC
+
+    UKR_liberalism:0 "Украинская республика"
+    UKR_liberalism_DEF:0 "Украинская республика"
+    UKR_liberalism_ADJ:0 "Украинск"
+
+   #FASCISM
+
+    UKR_ultranationalism:0 "Украинское национальное государство"
+    UKR_ultranationalism_DEF:0 "Украинское национальное государство"
+    UKR_ultranationalism_ADJ:0 "Украинск"
+
+   #NEUTRALITY
+
+    UKR_despotism:0 "Украинское государство"
+    UKR_despotism_DEF:0 "Украинское государство"
+    UKR_despotism_ADJ:0 "Украинск"
+
+   #TAG
+
+    UKR:0 "Украина"
+    UKR_DEF:0 "Украинское государство"
+    UKR_ADJ:0 "Украинск"
+
+ ###UZBEKISTAN
+
+   #COMMUNISM
+
+    UZB_communism:0 "Узбекская Социалистическая Республика"
+    UZB_communism_DEF:0 "Узбекская Социалистическая Республика"
+    UZB_communism_ADJ:0 "Узбекск"
+
+   #DEMOCRATIC
+
+    UZB_liberalism:0 "Республика Узбекистан"
+    UZB_liberalism_DEF:0 "Республика Узбекистан"
+    UZB_liberalism_ADJ:0 "Узбекск"
+
+   #FASCISM
+
+    UZB_ultranationalism:0 "Узбекское национальное унитарное государство"
+    UZB_ultranationalism_DEF:0 "Узбекское национальное унитарное государство"
+    UZB_ultranationalism_ADJ:0 "Узбекск"
+
+   #NEUTRALITY
+
+    UZB_despotism:0 "Республика Узбекистан"
+    UZB_despotism_DEF:0 "Республика Узбекистан"
+    UZB_despotism_ADJ:0 "Узбекск"
+
+   #TAG
+
+    UZB:0 "Узбекистан"
+    UZB_DEF:0 "Узбекское государство"
+    UZB_ADJ:0 "Узбекск"
+
+ ###VOJVODINA
+
+   #COMMUNISM
+
+    VJV_communism:0 "Народная Республика Воеводина"
+    VJV_communism_DEF:0 "Народная Республика Воеводина"
+    VJV_communism_ADJ:0 "Воеводинск"
+
+   #DEMOCRATIC
+
+    VJV_liberalism:0 "Республика Воеводина"
+    VJV_liberalism_DEF:0 "Республика Воеводина"
+    VJV_liberalism_ADJ:0 "Воеводинск"
+
+   #FASCISM
+
+    VJV_ultranationalism:0 "Государство Воеводина"
+    VJV_ultranationalism_DEF:0 "Государство Воеводина"
+    VJV_ultranationalism_ADJ:0 "Воеводинск"
+
+   #NEUTRALITY
+
+    VJV_despotism:0 "Государство Воеводина"
+    VJV_despotism_DEF:0 "Государство Воеводина"
+    VJV_despotism_ADJ:0 "Воеводинск"
+
+   #TAG
+
+    VJV:0 "Воеводина"
+    VJV_DEF:0 "Воеводинское государство"
+    VJV_ADJ:0 "Воеводинск"
+
+ ###VOLGA GERMANY
+
+   #COMMUNISM
+
+    VGE_communism:0 "Трудовая коммуна немцев Поволжья"
+    VGE_communism_DEF:0 "Трудовая коммуна немцев Поволжья"
+    VGE_communism_ADJ:0 "Поволжско-немецк"
+
+   #DEMOCRATIC
+
+    VGE_liberalism:0 "Республика немцев Поволжья"
+    VGE_liberalism_DEF:0 "Республика немцев Поволжья"
+    VGE_liberalism_ADJ:0 "Поволжско-немецк"
+
+   #FASCISM
+
+    VGE_ultranationalism:0 "Поволжско-немецкий рейх"
+    VGE_ultranationalism_DEF:0 "Поволжско-немецкий рейх"
+    VGE_ultranationalism_ADJ:0 "Поволжско-немецк"
+
+   #NEUTRALITY
+
+    VGE_despotism:0 "Государство немцев Поволжья"
+    VGE_despotism_DEF:0 "Государство немцев Поволжья"
+    VGE_despotism_ADJ:0 "Поволжско-немецк"
+
+   #TAG
+
+    VGE:0 "Немецкое Поволжье"
+    VGE_DEF:0 "Поволжско-немецкое государство"
+    VGE_ADJ:0 "Поволжско-немецк"
+
+ ###WALES
+
+   #COMMUNISM
+
+    WLS_communism:0 "Социалистическая Республика Уэльс"
+    WLS_communism_DEF:0 "Социалистическая Республика Уэльс"
+    WLS_communism_ADJ:0 "Валлийск"
+
+   #DEMOCRATIC
+
+    WLS_liberalism:0 "Республика Уэльс"
+    WLS_liberalism_DEF:0 "Республика Уэльс"
+    WLS_liberalism_ADJ:0 "Валлийск"
+
+   #FASCISM
+
+    WLS_ultranationalism:0 "Валлийский союз"
+    WLS_ultranationalism_DEF:0 "Валлийский союз"
+    WLS_ultranationalism_ADJ:0 "Валлийск"
+
+   #NEUTRALITY
+
+    WLS_despotism:0 "Княжество Уэльс"
+    WLS_despotism_DEF:0 "Княжество Уэльс"
+    WLS_despotism_ADJ:0 "Валлийск"
+
+   #TAG
+
+    WLS:0 "Уэльс"
+    WLS_DEF:0 "Валлийское государство"
+    WLS_ADJ:0 "Валлийск"
+
+ ###WESTERN SAHARA
+
+   #COMMUNISM
+
+    WES_communism:0 "Сахарская Демократическая Республика"
+    WES_communism_DEF:0 "Сахарская Демократическая Республика"
+    WES_communism_ADJ:0 "Сахарск"
+
+   #DEMOCRATIC
+
+    WES_liberalism:0 "Сахарская Республика"
+    WES_liberalism_DEF:0 "Сахарская Республика"
+    WES_liberalism_ADJ:0 "Сахарск"
+
+   #FASCISM
+
+    WES_ultranationalism:0 "Сахарская Республика"
+    WES_ultranationalism_DEF:0 "Сахарская Республика"
+    WES_ultranationalism_ADJ:0 "Сахарск"
+
+   #NEUTRALITY
+
+    WES_despotism:0 "Сахарская Республика"
+    WES_despotism_DEF:0 "Сахарская Республика"
+    WES_despotism_ADJ:0 "Сахарск"
+
+   #TAG
+
+    WES:0 "Западная Сахара"
+    WES_DEF:0 "Сахарское государство"
+    WES_ADJ:0 "Сахарск"
+
+ ###WÜRTTEMBERG
+
+   #COMMUNISM
+
+    WUR_communism:0 "Вюртембергская Советская Республика"
+    WUR_communism_DEF:0 "Вюртембергская Советская Республика"
+    WUR_communism_ADJ:0 "Вюртембергск"
+
+   #DEMOCRATIC
+
+    WUR_liberalism:0 "Свободное народное государство Вюртемберг"
+    WUR_liberalism_DEF:0 "Свободное народное государство Вюртемберг"
+    WUR_liberalism_ADJ:0 "Вюртембергск"
+
+   #FASCISM
+
+    WUR_ultranationalism:0 "Вюртембергское государство"
+    WUR_ultranationalism_DEF:0 "Вюртембергское государство"
+    WUR_ultranationalism_ADJ:0 "Вюртембергск"
+
+   #NEUTRALITY
+
+    WUR_despotism:0 "Королевство Вюртемберг"
+    WUR_despotism_DEF:0 "Королевство Вюртемберг"
+    WUR_despotism_ADJ:0 "Вюртембергск"
+
+   #TAG
+
+    WUR:0 "Вюртемберг"
+    WUR_DEF:0 "Вюртембергское государство"
+    WUR_ADJ:0 "Вюртембергск"
+
+ ###YUGOSLAVIA
+
+   #COMMUNISM
+
+    YUG_communism:0 "Демократическая Федеративная Югославия"
+    YUG_communism_DEF:0 "Демократическая Федеративная Югославия"
+    YUG_communism_ADJ:0 "Югославск"
+
+   #DEMOCRATIC
+
+    YUG_liberalism:0 "Королевство Югославия"
+    YUG_liberalism_DEF:0 "Королевство Югославия"
+    YUG_liberalism_ADJ:0 "Югославск"
+
+   #FASCISM
+
+    YUG_ultranationalism:0 "Королевство Югославия"
+    YUG_ultranationalism_DEF:0 "Королевство Югославия"
+    YUG_ultranationalism_ADJ:0 "Югославск"
+
+   #NEUTRALITY
+
+    YUG_despotism:0 "Королевство Югославия"
+    YUG_despotism_DEF:0 "Королевство Югославия"
+    YUG_despotism_ADJ:0 "Югославск"
+
+   #TAG
+
+    YUG:0 "Югославия"
+    YUG_DEF:0 "Югославское государство"
+    YUG_ADJ:0 "Югославск"

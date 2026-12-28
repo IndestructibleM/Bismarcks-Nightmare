@@ -3,14 +3,14 @@ characters={
 		name="Rupprecht"
 		portraits={
 			civilian={
-				large="GFX_Portrait_Germany_Rupprecht_Bayern_kr"
+				large="gfx/leaders/BAY/portrait_BAY_rupprecht_of_bavaria_1.png"
 			}	
 			army={
-				large="GFX_Portrait_Germany_Rupprecht_Bayern_kr"
+				large="gfx/leaders/BAY/portrait_BAY_rupprecht_of_bavaria.png"
 			}	
 		}
 		country_leader={
-			ideology=oligarchism
+			ideology=monarchism
 			traits={  }
 			expire="1965.1.1.1"
 			id=-1

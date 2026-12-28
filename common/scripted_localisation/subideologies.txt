@@ -110,7 +110,7 @@ defined_text = {
 		trigger = {
 			has_country_leader_ideology = monarchism
 		}
-		localization_key = "Monarchism"
+		localization_key = "Semi-Constitutional Monarchism"
 		
 	}
 	text = {
