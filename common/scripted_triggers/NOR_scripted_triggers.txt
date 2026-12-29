@@ -117,18 +117,18 @@ NOR_valid_fascist_tank_seller = {
 NOR_broken_gun_trigger = {
 	if = {
 		limit = {
-			has_idea = NOR_broken_gun_ns_3
+			always = no # BN_MISSING_IDEA: NOR_broken_gun_ns_3
 		}
-		NOT = { has_idea = NOR_broken_gun_ns_3 }
+		NOT = { always = no } # BN_MISSING_IDEA: NOR_broken_gun_ns_3
 	}
 	else_if = {
 		limit = {
-			has_idea = NOR_broken_gun_ns_2
+			always = no # BN_MISSING_IDEA: NOR_broken_gun_ns_2
 		}
-		NOT = { has_idea = NOR_broken_gun_ns_2 }
+		NOT = { always = no } # BN_MISSING_IDEA: NOR_broken_gun_ns_2
 	}
 	else = {
-		NOT = { has_idea = NOR_broken_gun_ns }
+		NOT = { always = no } # BN_MISSING_IDEA: NOR_broken_gun_ns
 	}
 }
 

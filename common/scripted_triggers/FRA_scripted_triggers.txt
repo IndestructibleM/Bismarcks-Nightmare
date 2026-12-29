@@ -118,17 +118,17 @@ FRA_controls_central_africa = {
 }
 FRA_has_inefficient_economy = {
 	if = {
-		limit = { has_idea = FRA_inefficient_economy_2 }
-		has_idea = FRA_inefficient_economy_2
+		limit = { always = no } # BN_MISSING_IDEA: FRA_inefficient_economy_2
+		always = no # BN_MISSING_IDEA: FRA_inefficient_economy_2
 	}
 	else = {
-		has_idea = FRA_inefficient_economy_1
+		always = no # BN_MISSING_IDEA: FRA_inefficient_economy_1
 	}
 }
 FRA_has_worker_shortage = {
 	OR = {
-		has_idea = FRA_full_employment
-		has_idea = FRA_worker_shortage
+		always = no # BN_MISSING_IDEA: FRA_full_employment
+		always = no # BN_MISSING_IDEA: FRA_worker_shortage
 	}
 }
 
@@ -156,10 +156,10 @@ USA_can_sell_weapons_trigger = {
 
 has_any_occupation_cost_trigger = {
 	OR = {
-		has_idea = FRA_occupation_costs_1
-		has_idea = FRA_occupation_costs_2
-		has_idea = FRA_occupation_costs_3
-		has_idea = FRA_occupation_costs_4
+		always = no # BN_MISSING_IDEA: FRA_occupation_costs_1
+		always = no # BN_MISSING_IDEA: FRA_occupation_costs_2
+		always = no # BN_MISSING_IDEA: FRA_occupation_costs_3
+		always = no # BN_MISSING_IDEA: FRA_occupation_costs_4
 	}
 }
 

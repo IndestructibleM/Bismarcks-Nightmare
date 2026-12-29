@@ -1,0 +1,16 @@
+spriteTypes = {
+	# BN: art for 8 resources (vanilla has 7)
+	spriteType = {
+		name = "GFX_bn_trade_header_bg"
+		texturefile = "gfx/interface/tradeview/bn_trade_header_bg.dds"
+	}
+	spriteType = {
+		name = "GFX_bn_country_trade_entry_bg_wide"
+		texturefile = "gfx/interface/tradeview/bn_country_trade_entry_bg_wide.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_bn_resource_item_bg"
+		texturefile = "gfx/interface/bn_resource_item_bg.dds"
+	}
+}

@@ -39,7 +39,7 @@ FIN_state_is_valid_for_motti_tactics = {
 
 FIN_is_lone_wolf_finland = {
 	original_tag = FIN
-	has_idea = FIN_the_lone_wolf
+	always = no # BN_MISSING_IDEA: FIN_the_lone_wolf
 }
 
 FIN_country_can_be_invited_into_faction_socialist = {

@@ -3757,7 +3757,7 @@ prospect_for_resources = {
 				limit = {
 					original_tag = TUR
 				}
-				has_idea = petrol_ofisi
+				always = no # BN_MISSING_IDEA: petrol_ofisi
 			}
 			num_of_civilian_factories_available_for_projects > 15
 			owns_state = 1062
@@ -3851,7 +3851,7 @@ prospect_for_resources = {
 				limit = {
 					original_tag = TUR
 				}
-				has_idea = petrol_ofisi
+				always = no # BN_MISSING_IDEA: petrol_ofisi
 			}
 			num_of_civilian_factories_available_for_projects > 24
 			owns_state = 1062

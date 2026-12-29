@@ -250,7 +250,7 @@ political_actions = {
 					tag = SPR
 				}
 				NOT = {
-					has_idea = SPR_political_violence
+					always = no # BN_MISSING_IDEA: SPR_political_violence
 				}
 			}
 		}
@@ -304,7 +304,7 @@ political_actions = {
 					tag = SPR
 				}
 				NOT = {
-					has_idea = SPR_political_violence
+					always = no # BN_MISSING_IDEA: SPR_political_violence
 				}
 			}
 		}
@@ -669,7 +669,7 @@ economy_decisions = {
 			}
 			if = {
 				limit = {
-					has_idea = FRA_protected_by_the_maginot_line
+					always = no # BN_MISSING_IDEA: FRA_protected_by_the_maginot_line
 				}
 				remove_ideas = FRA_protected_by_the_maginot_line
 			}
@@ -763,7 +763,7 @@ propaganda_efforts = {
 					has_dlc = "La Resistance"
 				}
 				NOT = {
-					has_idea = SPR_political_violence
+					always = no # BN_MISSING_IDEA: SPR_political_violence
 				}
 			}
 			if = {
@@ -1062,7 +1062,7 @@ propaganda_efforts = {
 					has_dlc = "La Resistance"
 				}
 				NOT = {
-					has_idea = SPR_political_violence
+					always = no # BN_MISSING_IDEA: SPR_political_violence
 				}
 			}
 			if = {
@@ -1121,7 +1121,7 @@ propaganda_efforts = {
 					has_dlc = "La Resistance"
 				}
 				NOT = {
-					has_idea = SPR_political_violence
+					always = no # BN_MISSING_IDEA: SPR_political_violence
 				}
 			}
 			if = {

@@ -33,7 +33,7 @@ SWE_hungershield_cat = {
 
 	visible = {
 		has_dlc = "Arms Against Tyranny"
-		has_idea = SWE_hungershield		
+		always = no # BN_MISSING_IDEA: SWE_hungershield
 	}
 }
 
@@ -164,8 +164,8 @@ SWE_ball_bearings_cat ={
 				has_capitulated = no
 			}
 
-			has_idea = SWE_ball_bearing_idea_food_partner
-			has_idea = SWE_ball_bearing_idea_research_partner
+			always = no # BN_MISSING_IDEA: SWE_ball_bearing_idea_food_partner
+			always = no # BN_MISSING_IDEA: SWE_ball_bearing_idea_research_partner
 		}
 
 		exists = yes

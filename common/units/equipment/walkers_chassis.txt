@@ -11,12 +11,12 @@ equipments = {
 					has_dlc = "Arms Against Tyranny"
 				}
 				NOT = {
-					has_idea = BUL_army_restrictions_aat
+					always = no # BN_MISSING_IDEA: BUL_army_restrictions_aat
 				}
 			}
 			else = {
 				NOT = {
-					has_idea = BUL_army_restrictions
+					always = no # BN_MISSING_IDEA: BUL_army_restrictions
 				}
 			}
 		}

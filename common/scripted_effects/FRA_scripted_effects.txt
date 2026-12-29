@@ -20,35 +20,35 @@
 
 remove_worker_shortage_effect = {	
 	if = {
-		limit = { has_idea = FRA_worker_shortage }
+		limit = { always = no } # BN_MISSING_IDEA: FRA_worker_shortage
 		remove_ideas = FRA_worker_shortage
 	}
 	else_if = {
-		limit = { has_idea = FRA_full_employment }
+		limit = { always = no } # BN_MISSING_IDEA: FRA_full_employment
 		remove_ideas = FRA_full_employment
 	}
 }
 
 remove_occupation_cost_effect = {
 	if = {
-		limit = { has_idea = FRA_occupation_costs_1 }
+		limit = { always = no } # BN_MISSING_IDEA: FRA_occupation_costs_1
 		remove_ideas = FRA_occupation_costs_1
 	}
 	else_if = {
 		limit = {
-			has_idea = FRA_occupation_costs_2
+			always = no # BN_MISSING_IDEA: FRA_occupation_costs_2
 		}
 		remove_ideas = FRA_occupation_costs_2
 	}
 	else_if = {
 		limit = {
-			has_idea = FRA_occupation_costs_3
+			always = no # BN_MISSING_IDEA: FRA_occupation_costs_3
 		}
 		remove_ideas = FRA_occupation_costs_3
 	}
 	else_if = {
 		limit = {
-			has_idea = FRA_occupation_costs_4
+			always = no # BN_MISSING_IDEA: FRA_occupation_costs_4
 		}
 		remove_ideas = FRA_occupation_costs_4
 	}
@@ -56,12 +56,12 @@ remove_occupation_cost_effect = {
 
 reduce_occupation_cost_effect = {
 	if = {
-		limit = { has_idea = FRA_occupation_costs_1 }
+		limit = { always = no } # BN_MISSING_IDEA: FRA_occupation_costs_1
 		remove_ideas = FRA_occupation_costs_1
 	}
 	else_if = {
 		limit = {
-			has_idea = FRA_occupation_costs_2
+			always = no # BN_MISSING_IDEA: FRA_occupation_costs_2
 		}
 		swap_ideas = {
 			remove_idea = FRA_occupation_costs_2
@@ -70,7 +70,7 @@ reduce_occupation_cost_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = FRA_occupation_costs_3
+			always = no # BN_MISSING_IDEA: FRA_occupation_costs_3
 		}
 		swap_ideas = {
 			remove_idea = FRA_occupation_costs_3
@@ -79,7 +79,7 @@ reduce_occupation_cost_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = FRA_occupation_costs_4
+			always = no # BN_MISSING_IDEA: FRA_occupation_costs_4
 		}
 		swap_ideas = {
 			remove_idea = FRA_occupation_costs_4
@@ -91,7 +91,7 @@ reduce_occupation_cost_effect = {
 increase_occupation_cost_effect = {
 	if = {
 		limit = {
-			has_idea = FRA_occupation_costs_3
+			always = no # BN_MISSING_IDEA: FRA_occupation_costs_3
 		}
 		swap_ideas = {
 			remove_idea = FRA_occupation_costs_3
@@ -100,7 +100,7 @@ increase_occupation_cost_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = FRA_occupation_costs_2
+			always = no # BN_MISSING_IDEA: FRA_occupation_costs_2
 		}
 		swap_ideas = {
 			remove_idea = FRA_occupation_costs_2
@@ -109,7 +109,7 @@ increase_occupation_cost_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = FRA_occupation_costs_1
+			always = no # BN_MISSING_IDEA: FRA_occupation_costs_1
 		}
 		swap_ideas = {
 			remove_idea = FRA_occupation_costs_1
@@ -119,10 +119,10 @@ increase_occupation_cost_effect = {
 	else_if = {
 		limit = { 
 			NOT = { 
-				has_idea = FRA_occupation_costs_1
-				has_idea = FRA_occupation_costs_2
-				has_idea = FRA_occupation_costs_3
-				has_idea = FRA_occupation_costs_4 
+				always = no # BN_MISSING_IDEA: FRA_occupation_costs_1
+				always = no # BN_MISSING_IDEA: FRA_occupation_costs_2
+				always = no # BN_MISSING_IDEA: FRA_occupation_costs_3
+				always = no # BN_MISSING_IDEA: FRA_occupation_costs_4
 			}
 		}
 		add_ideas = FRA_occupation_costs_1
@@ -158,7 +158,7 @@ FRA_congress_of_paris_portugese_claims_setup_effect = {#UNUSED
 FRA_right_wing_riot_effect = {
 	if = {
 		limit = {
-			has_idea = FRA_political_violence
+			always = no # BN_MISSING_IDEA: FRA_political_violence
 		}
 		country_event = lar_france_political_violence.1
 	}
@@ -166,7 +166,7 @@ FRA_right_wing_riot_effect = {
 FRA_communism_riot_effect = {
 	if = {
 		limit = {
-			has_idea = FRA_political_violence
+			always = no # BN_MISSING_IDEA: FRA_political_violence
 		}
 		country_event = lar_france_political_violence.2
 	}

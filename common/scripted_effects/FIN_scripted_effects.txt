@@ -93,7 +93,7 @@ FIN_nokia_tires_after_tech_effect = {
 
 	if = {
 		limit = {
-			has_idea = FIN_nokia
+			always = no # BN_MISSING_IDEA: FIN_nokia
 		}
 		swap_ideas = {
 			remove_idea = FIN_nokia
@@ -546,7 +546,7 @@ FIN_purchase_german_equipment_for_cw = {
 FIN_increase_sisu_ns_effect = {
 	if = {
 		limit = {
-			has_idea = FIN_sisu_1
+			always = no # BN_MISSING_IDEA: FIN_sisu_1
 		}
 		swap_ideas = {
 			remove_idea = FIN_sisu_1
@@ -555,7 +555,7 @@ FIN_increase_sisu_ns_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = FIN_sisu_2
+			always = no # BN_MISSING_IDEA: FIN_sisu_2
 		}
 		swap_ideas = {
 			remove_idea = FIN_sisu_2
@@ -564,7 +564,7 @@ FIN_increase_sisu_ns_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = FIN_sisu_3
+			always = no # BN_MISSING_IDEA: FIN_sisu_3
 		}
 		swap_ideas = {
 			remove_idea = FIN_sisu_3
@@ -573,7 +573,7 @@ FIN_increase_sisu_ns_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = FIN_sisu_4
+			always = no # BN_MISSING_IDEA: FIN_sisu_4
 		}
 		swap_ideas = {
 			remove_idea = FIN_sisu_4
@@ -585,7 +585,7 @@ FIN_increase_sisu_ns_effect = {
 FIN_decrease_sisu_ns_effect = {
 	if = {
 		limit = {
-			has_idea = FIN_sisu_5
+			always = no # BN_MISSING_IDEA: FIN_sisu_5
 		}
 		swap_ideas = {
 			remove_idea = FIN_sisu_5
@@ -594,7 +594,7 @@ FIN_decrease_sisu_ns_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = FIN_sisu_4
+			always = no # BN_MISSING_IDEA: FIN_sisu_4
 		}
 		swap_ideas = {
 			remove_idea = FIN_sisu_4
@@ -603,7 +603,7 @@ FIN_decrease_sisu_ns_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = FIN_sisu_3
+			always = no # BN_MISSING_IDEA: FIN_sisu_3
 		}
 		swap_ideas = {
 			remove_idea = FIN_sisu_3
@@ -612,7 +612,7 @@ FIN_decrease_sisu_ns_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = FIN_sisu_2
+			always = no # BN_MISSING_IDEA: FIN_sisu_2
 		}
 		swap_ideas = {
 			remove_idea = FIN_sisu_2

@@ -53,8 +53,8 @@ POL_peasant_strike_category = {
 
 	visible = {
 		OR = {
-			has_idea = POL_looming_peasants_strike
-			has_idea = POL_great_peasants_strike
+			always = no # BN_MISSING_IDEA: POL_looming_peasants_strike
+			always = no # BN_MISSING_IDEA: POL_great_peasants_strike
 		}
 	}
 
@@ -79,8 +79,8 @@ POL_organize_the_peasants_strike = {
 	visible = {
 		always = no # BN_MISSING_FOCUS: POL_organize_the_peasants_strike
 		OR = {
-			has_idea = POL_looming_peasants_strike
-			has_idea = POL_great_peasants_strike
+			always = no # BN_MISSING_IDEA: POL_looming_peasants_strike
+			always = no # BN_MISSING_IDEA: POL_great_peasants_strike
 		}
 	}
 

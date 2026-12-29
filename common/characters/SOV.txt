@@ -2586,7 +2586,7 @@ characters = {
 						SOV_is_opposition = yes 
 					}
 					MEX = { 
-						NOT = { has_idea = MEX_leon_trotsky }
+						NOT = { always = no } # BN_MISSING_IDEA: MEX_leon_trotsky
 						NOT = { has_country_leader = { character = MEX_leon_trotsky } } 
 					}
 				}

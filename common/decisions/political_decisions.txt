@@ -1820,7 +1820,7 @@ political_actions = {
 					tag = SPR
 				}
 				NOT = {
-					has_idea = SPR_political_violence
+					always = no # BN_MISSING_IDEA: SPR_political_violence
 				}
 			}
         }
@@ -1897,7 +1897,7 @@ political_actions = {
 					tag = SPR
 				}
 				NOT = {
-					has_idea = SPR_political_violence
+					always = no # BN_MISSING_IDEA: SPR_political_violence
 				}
 			}
         }
@@ -1937,7 +1937,7 @@ political_actions = {
 					tag = SPR
 				}
 				NOT = {
-					has_idea = SPR_political_violence
+					always = no # BN_MISSING_IDEA: SPR_political_violence
 				}
 			}
         }
@@ -1973,7 +1973,7 @@ political_actions = {
 					tag = SPR
 				}
 				NOT = {
-					has_idea = SPR_political_violence
+					always = no # BN_MISSING_IDEA: SPR_political_violence
 				}
 			}
 		}
@@ -2043,7 +2043,7 @@ political_actions = {
 					tag = SPR
 				}
 				NOT = {
-					has_idea = SPR_political_violence
+					always = no # BN_MISSING_IDEA: SPR_political_violence
 				}
 			}
 		}
@@ -2113,7 +2113,7 @@ political_actions = {
 					tag = SPR
 				}
 				NOT = {
-					has_idea = SPR_political_violence
+					always = no # BN_MISSING_IDEA: SPR_political_violence
 				}
 			}
 		}
@@ -2163,7 +2163,7 @@ political_actions = {
 				set_country_flag = banned_communism_flag
 				if = {#NSB -> If country has Trotskyist Revolutionary Uprisings NS, swap it with the weakened version
 					limit = {
-						has_idea = SOV_trotskyist_revolutionary_agitation
+						always = no # BN_MISSING_IDEA: SOV_trotskyist_revolutionary_agitation
 					}
 					swap_ideas = {
 						remove_idea = SOV_trotskyist_revolutionary_agitation
@@ -2191,7 +2191,7 @@ political_actions = {
 					tag = SPR
 				}
 				NOT = {
-					has_idea = SPR_political_violence
+					always = no # BN_MISSING_IDEA: SPR_political_violence
 				}
 			}
 			if = {
@@ -2247,7 +2247,7 @@ political_actions = {
 					tag = SPR
 				}
 				NOT = {
-					has_idea = SPR_political_violence
+					always = no # BN_MISSING_IDEA: SPR_political_violence
 				}
 			}
 			if = {
@@ -2312,7 +2312,7 @@ political_actions = {
 					tag = SPR
 				}
 				NOT = {
-					has_idea = SPR_political_violence
+					always = no # BN_MISSING_IDEA: SPR_political_violence
 				}
 			}
 			if = {
@@ -2368,7 +2368,7 @@ political_actions = {
 					tag = SPR
 				}
 				NOT = {
-					has_idea = SPR_political_violence
+					always = no # BN_MISSING_IDEA: SPR_political_violence
 				}
 			}
 			if = {

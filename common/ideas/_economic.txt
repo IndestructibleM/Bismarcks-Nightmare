@@ -133,10 +133,10 @@ ideas = {
 						limit = {
 							has_dlc = "Arms Against Tyranny"
 						}
-						NOT = { has_idea = HUN_treaty_of_triannon_aat }
+						NOT = { always = no } # BN_MISSING_IDEA: HUN_treaty_of_triannon_aat
 					}
 					ELSE = {
-						NOT = { has_idea = HUN_treaty_of_triannon }
+						NOT = { always = no } # BN_MISSING_IDEA: HUN_treaty_of_triannon
 					}
 				}
 				ELSE_IF = {
@@ -152,10 +152,10 @@ ideas = {
 							tooltip = wuw_HUN_not_has_trianon_for_laws_tt
 							NOT = { 
 								OR = {
-									has_idea = HUN_treaty_of_triannon_aat_wuw 
-									has_idea = HUN_treaty_of_triannon_aat_wuw_no_air_debuff 
-									has_idea = HUN_treaty_of_triannon_aat_wuw_no_army_exp_debuff 
-									has_idea = HUN_treaty_of_triannon_aat_wuw_no_air_or_army_debuff 
+									always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_aat_wuw
+									always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_aat_wuw_no_air_debuff
+									always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_aat_wuw_no_army_exp_debuff
+									always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_aat_wuw_no_air_or_army_debuff
 								}
 							}
 							
@@ -166,10 +166,10 @@ ideas = {
 							tooltip = wuw_HUN_not_has_trianon_for_laws_tt
 							NOT = { 
 								OR = {
-									has_idea = HUN_treaty_of_triannon_wuw 
-									has_idea = HUN_treaty_of_triannon_wuw_no_army_exp_debuff 
-									has_idea = HUN_treaty_of_triannon_wuw_no_air_debuff 
-									has_idea = HUN_treaty_of_triannon_wuw_no_air_or_army_debuff 
+									always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_wuw
+									always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_wuw_no_army_exp_debuff
+									always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_wuw_no_air_debuff
+									always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_wuw_no_air_or_army_debuff
 								}
 							}
 						}
@@ -261,12 +261,12 @@ ideas = {
 						}
 						OR = {
 							always = no # BN_MISSING_FOCUS: HUN_secret_rearmament
-							NOT = { has_idea = HUN_treaty_of_triannon_aat }
+							NOT = { always = no } # BN_MISSING_IDEA: HUN_treaty_of_triannon_aat
 						}
 					}
 					ELSE = {
 						always = no # BN_MISSING_FOCUS: HUN_secret_rearmament
-						NOT = { has_idea = HUN_treaty_of_triannon }
+						NOT = { always = no } # BN_MISSING_IDEA: HUN_treaty_of_triannon
 					}
 				}
 				ELSE_IF = {
@@ -280,13 +280,13 @@ ideas = {
 						}
 						OR = {
 							always = no # BN_MISSING_FOCUS: wuw_HUN_secret_rearmament
-							NOT = { has_idea = HUN_treaty_of_triannon_aat_wuw }
+							NOT = { always = no } # BN_MISSING_IDEA: HUN_treaty_of_triannon_aat_wuw
 						}
 					}
 					ELSE = {
 						OR = {
 							always = no # BN_MISSING_FOCUS: wuw_HUN_secret_rearmament
-							NOT = { has_idea = HUN_treaty_of_triannon_wuw }
+							NOT = { always = no } # BN_MISSING_IDEA: HUN_treaty_of_triannon_wuw
 						}
 					}
 				}
@@ -414,10 +414,10 @@ ideas = {
 						limit = {
 							has_dlc = "Arms Against Tyranny"
 						}
-						NOT = { has_idea = HUN_treaty_of_triannon_aat }
+						NOT = { always = no } # BN_MISSING_IDEA: HUN_treaty_of_triannon_aat
 					}
 					ELSE = {
-						NOT = { has_idea = HUN_treaty_of_triannon }
+						NOT = { always = no } # BN_MISSING_IDEA: HUN_treaty_of_triannon
 					}
 				}
 				ELSE_IF = {
@@ -433,10 +433,10 @@ ideas = {
 							tooltip = wuw_HUN_not_has_trianon_for_laws_tt
 							NOT = { 
 								OR = {
-									has_idea = HUN_treaty_of_triannon_aat_wuw 
-									has_idea = HUN_treaty_of_triannon_aat_wuw_no_air_debuff 
-									has_idea = HUN_treaty_of_triannon_aat_wuw_no_army_exp_debuff 
-									has_idea = HUN_treaty_of_triannon_aat_wuw_no_air_or_army_debuff 
+									always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_aat_wuw
+									always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_aat_wuw_no_air_debuff
+									always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_aat_wuw_no_army_exp_debuff
+									always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_aat_wuw_no_air_or_army_debuff
 								}
 							}
 							
@@ -447,10 +447,10 @@ ideas = {
 							tooltip = wuw_HUN_not_has_trianon_for_laws_tt
 							NOT = { 
 								OR = {
-									has_idea = HUN_treaty_of_triannon_wuw 
-									has_idea = HUN_treaty_of_triannon_wuw_no_army_exp_debuff 
-									has_idea = HUN_treaty_of_triannon_wuw_no_air_debuff 
-									has_idea = HUN_treaty_of_triannon_wuw_no_air_or_army_debuff 
+									always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_wuw
+									always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_wuw_no_army_exp_debuff
+									always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_wuw_no_air_debuff
+									always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_wuw_no_air_or_army_debuff
 								}
 							}
 						}
@@ -576,10 +576,10 @@ ideas = {
 						limit = {
 							has_dlc = "Arms Against Tyranny"
 						}
-						NOT = { has_idea = HUN_treaty_of_triannon_aat }
+						NOT = { always = no } # BN_MISSING_IDEA: HUN_treaty_of_triannon_aat
 					}
 					ELSE = {
-						NOT = { has_idea = HUN_treaty_of_triannon }
+						NOT = { always = no } # BN_MISSING_IDEA: HUN_treaty_of_triannon
 					}
 				}
 				ELSE_IF = {
@@ -595,10 +595,10 @@ ideas = {
 							tooltip = wuw_HUN_not_has_trianon_for_laws_tt
 							NOT = { 
 								OR = {
-									has_idea = HUN_treaty_of_triannon_aat_wuw 
-									has_idea = HUN_treaty_of_triannon_aat_wuw_no_air_debuff 
-									has_idea = HUN_treaty_of_triannon_aat_wuw_no_army_exp_debuff 
-									has_idea = HUN_treaty_of_triannon_aat_wuw_no_air_or_army_debuff 
+									always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_aat_wuw
+									always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_aat_wuw_no_air_debuff
+									always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_aat_wuw_no_army_exp_debuff
+									always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_aat_wuw_no_air_or_army_debuff
 								}
 							}
 							
@@ -609,10 +609,10 @@ ideas = {
 							tooltip = wuw_HUN_not_has_trianon_for_laws_tt
 							NOT = { 
 								OR = {
-									has_idea = HUN_treaty_of_triannon_wuw 
-									has_idea = HUN_treaty_of_triannon_wuw_no_army_exp_debuff 
-									has_idea = HUN_treaty_of_triannon_wuw_no_air_debuff 
-									has_idea = HUN_treaty_of_triannon_wuw_no_air_or_army_debuff 
+									always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_wuw
+									always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_wuw_no_army_exp_debuff
+									always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_wuw_no_air_debuff
+									always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_wuw_no_air_or_army_debuff
 								}
 							}
 						}
@@ -990,7 +990,7 @@ ideas = {
 						original_tag = CHI
 						has_dlc = "Waking the Tiger"
 					}
-					NOT = { has_idea = CHI_nine_power_treaty }
+					NOT = { always = no } # BN_MISSING_IDEA: CHI_nine_power_treaty
 				}
 				if = {
 					limit = {
@@ -1099,7 +1099,7 @@ ideas = {
 						original_tag = CHI
 						has_dlc = "Waking the Tiger"
 					}
-					NOT = { has_idea = CHI_nine_power_treaty }
+					NOT = { always = no } # BN_MISSING_IDEA: CHI_nine_power_treaty
 				}
 				if = {
 					limit = {
@@ -1287,7 +1287,7 @@ ideas = {
 						original_tag = CHI
 						has_dlc = "Waking the Tiger"
 					}
-					NOT = { has_idea = CHI_nine_power_treaty }
+					NOT = { always = no } # BN_MISSING_IDEA: CHI_nine_power_treaty
 				}
 			}
 

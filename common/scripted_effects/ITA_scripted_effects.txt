@@ -3639,25 +3639,25 @@ ITA_manage_national_spirits_in_civil_war = {
 ITA_remove_king_vittorio_emanuele_as_idea = {
 	if = {
 		limit = {
-			has_idea = vittorio_emanuele
+			always = no # BN_MISSING_IDEA: vittorio_emanuele
 		}
 		remove_ideas = vittorio_emanuele
 	}
 	else_if = {
 		limit = {
-			has_idea = vittorio_emanuele_king_of_albania
+			always = no # BN_MISSING_IDEA: vittorio_emanuele_king_of_albania
 		}
 		remove_ideas = vittorio_emanuele_king_of_albania
 	}
 	else_if = {
 		limit = {
-			has_idea = vittorio_emanuele_emperor_of_ethiopia
+			always = no # BN_MISSING_IDEA: vittorio_emanuele_emperor_of_ethiopia
 		}
 		remove_ideas = vittorio_emanuele_emperor_of_ethiopia
 	}
 	else_if = {
 		limit = {
-			has_idea = vittorio_emanuele_albania_ethiopia
+			always = no # BN_MISSING_IDEA: vittorio_emanuele_albania_ethiopia
 		}
 		remove_ideas = vittorio_emanuele_albania_ethiopia
 	}
@@ -4915,7 +4915,7 @@ ITA_replace_designers_by_improved_version_north = {
 	#ARMOR
 	if = {
 		limit = {
-			has_idea =  fiat
+			always =  no # BN_MISSING_IDEA: fiat
 		}
 		swap_ideas = {
 			remove_idea = fiat
@@ -4926,7 +4926,7 @@ ITA_replace_designers_by_improved_version_north = {
 	#NAVAL
 	if = {
 		limit = {
-			has_idea =  crda
+			always =  no # BN_MISSING_IDEA: crda
 		}
 		swap_ideas = {
 			remove_idea = crda
@@ -4935,7 +4935,7 @@ ITA_replace_designers_by_improved_version_north = {
 	}
 	else_if = {
 		limit = {
-			has_idea = ITA_cantiere_oto
+			always = no # BN_MISSING_IDEA: ITA_cantiere_oto
 		}
 		swap_ideas = {
 			remove_idea = ITA_cantiere_oto
@@ -4946,7 +4946,7 @@ ITA_replace_designers_by_improved_version_north = {
 	#AIRCRAFT
 	if = {
 		limit = {
-			has_idea = macchi
+			always = no # BN_MISSING_IDEA: macchi
 		}
 		swap_ideas = {
 			remove_idea = macchi
@@ -4955,7 +4955,7 @@ ITA_replace_designers_by_improved_version_north = {
 	}
 	else_if = {
 		limit = {
-			has_idea = savoia_marchetti
+			always = no # BN_MISSING_IDEA: savoia_marchetti
 		}
 		swap_ideas = {
 			remove_idea = savoia_marchetti
@@ -4964,7 +4964,7 @@ ITA_replace_designers_by_improved_version_north = {
 	}
 	else_if = {
 		limit = {
-			has_idea = caproni
+			always = no # BN_MISSING_IDEA: caproni
 		}
 		swap_ideas = {
 			remove_idea = caproni
@@ -4973,7 +4973,7 @@ ITA_replace_designers_by_improved_version_north = {
 	}
 	else_if = {
 		limit = {
-			has_idea = piaggio
+			always = no # BN_MISSING_IDEA: piaggio
 		}
 		swap_ideas = {
 			remove_idea = piaggio
@@ -4982,7 +4982,7 @@ ITA_replace_designers_by_improved_version_north = {
 	}
 	else_if = {
 		limit = {
-			has_idea = ITA_crda_cant
+			always = no # BN_MISSING_IDEA: ITA_crda_cant
 		}
 		swap_ideas = {
 			remove_idea = ITA_crda_cant
@@ -4991,7 +4991,7 @@ ITA_replace_designers_by_improved_version_north = {
 	}
 	else_if = {
 		limit = {
-			has_idea = ITA_fiat_aviazione
+			always = no # BN_MISSING_IDEA: ITA_fiat_aviazione
 		}
 		swap_ideas = {
 			remove_idea = ITA_fiat_aviazione
@@ -5002,7 +5002,7 @@ ITA_replace_designers_by_improved_version_north = {
 	#MATERIEL
 	if = {
 		limit = {
-			has_idea = beretta
+			always = no # BN_MISSING_IDEA: beretta
 		}
 		swap_ideas = {
 			remove_idea = beretta
@@ -5011,7 +5011,7 @@ ITA_replace_designers_by_improved_version_north = {
 	}
 	else_if = {
 		limit = {
-			has_idea = lancia
+			always = no # BN_MISSING_IDEA: lancia
 		}
 		swap_ideas = {
 			remove_idea = lancia
@@ -5020,7 +5020,7 @@ ITA_replace_designers_by_improved_version_north = {
 	}
 	else_if = {
 		limit = {
-			has_idea = breda
+			always = no # BN_MISSING_IDEA: breda
 		}
 		swap_ideas = {
 			remove_idea = breda
@@ -5029,7 +5029,7 @@ ITA_replace_designers_by_improved_version_north = {
 	}
 	else_if = {
 		limit = {
-			has_idea = ITA_brescia_arsenal
+			always = no # BN_MISSING_IDEA: ITA_brescia_arsenal
 		}
 		swap_ideas = {
 			remove_idea = ITA_brescia_arsenal
@@ -5040,7 +5040,7 @@ ITA_replace_designers_by_improved_version_north = {
 	#INDUSTRIAL
 	if = {
 		limit = {
-			has_idea = danieli
+			always = no # BN_MISSING_IDEA: danieli
 		}
 		swap_ideas = {
 			remove_idea = danieli
@@ -5049,7 +5049,7 @@ ITA_replace_designers_by_improved_version_north = {
 	}
 	else_if = {
 		limit = {
-			has_idea = ITA_italcementi
+			always = no # BN_MISSING_IDEA: ITA_italcementi
 		}
 		swap_ideas = {
 			remove_idea = ITA_italcementi
@@ -5058,7 +5058,7 @@ ITA_replace_designers_by_improved_version_north = {
 	}
 	else_if = {
 		limit = {
-			has_idea = ITA_ducati_energia
+			always = no # BN_MISSING_IDEA: ITA_ducati_energia
 		}
 		swap_ideas = {
 			remove_idea = ITA_ducati_energia
@@ -5071,7 +5071,7 @@ ITA_replace_designers_by_improved_version_south = {
 	#NAVAL
 	if = {
 		limit = {
-			has_idea =  ITA_navalmeccanica
+			always =  no # BN_MISSING_IDEA: ITA_navalmeccanica
 		}
 		swap_ideas = {
 			remove_idea = ITA_navalmeccanica
@@ -5080,7 +5080,7 @@ ITA_replace_designers_by_improved_version_south = {
 	}
 	else_if = {
 		limit = {
-			has_idea = ITA_cantiere_navale_di_ancona
+			always = no # BN_MISSING_IDEA: ITA_cantiere_navale_di_ancona
 		}
 		swap_ideas = {
 			remove_idea = ITA_cantiere_navale_di_ancona
@@ -5089,7 +5089,7 @@ ITA_replace_designers_by_improved_version_south = {
 	}
 	else_if = {
 		limit = {
-			has_idea = ITA_cantieri_navali_tosi
+			always = no # BN_MISSING_IDEA: ITA_cantieri_navali_tosi
 		}
 		swap_ideas = {
 			remove_idea = ITA_cantieri_navali_tosi
@@ -5100,7 +5100,7 @@ ITA_replace_designers_by_improved_version_south = {
 	#AIRCRAFT
 	if = {
 		limit = {
-			has_idea = ITA_imam
+			always = no # BN_MISSING_IDEA: ITA_imam
 		}
 		swap_ideas = {
 			remove_idea = ITA_imam
@@ -5111,7 +5111,7 @@ ITA_replace_designers_by_improved_version_south = {
 	#INDUSTRIAL
 	if = {
 		limit = {
-			has_idea = ITA_terni_industria_ed_elettricita
+			always = no # BN_MISSING_IDEA: ITA_terni_industria_ed_elettricita
 		}
 		swap_ideas = {
 			remove_idea = ITA_terni_industria_ed_elettricita
@@ -5120,7 +5120,7 @@ ITA_replace_designers_by_improved_version_south = {
 	}
 	else_if = {
 		limit = {
-			has_idea = ITA_astaldi
+			always = no # BN_MISSING_IDEA: ITA_astaldi
 		}
 		swap_ideas = {
 			remove_idea = ITA_astaldi

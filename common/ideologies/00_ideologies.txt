@@ -255,6 +255,12 @@ ideologies = {
 			populism = {
 			}
 			
+			social_liberalism = {
+			}
+
+			classical_liberalism = {
+			}
+			
 
 		}
 

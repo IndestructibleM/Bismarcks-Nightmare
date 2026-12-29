@@ -62,7 +62,7 @@ characters={
 		name="Heinrich Laufenberg"
 		portraits={
 			civilian={
-				large="gfx/leaders/"
+				large="gfx/leaders/GER/GER_heinrich_laufenberg_portrait.png"
 			}		
 		}
 		country_leader={
@@ -74,6 +74,7 @@ characters={
 		name="Eduard Bernstein"
 		portraits={
 			civilian={
+				large="gfx/leaders/GER/GER_eduard_bernstein_portrait.png"
 			}		
 		}
 		country_leader={
@@ -85,10 +86,11 @@ characters={
 		name="Hellmut von Gerlach"
 		portraits={
 			civilian={
+				large="gfx/leaders/GER/GER_hellmut_von_gerlach_portrait.png"
 			}		
 		}
 		country_leader={
-			ideology=democratic_socialism
+			ideology=social_liberalism
 			traits={  }
 		}
 	}

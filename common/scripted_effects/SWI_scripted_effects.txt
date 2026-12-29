@@ -20,7 +20,7 @@ SWI_enable_spirit_of_helvetia = {
 SWI_make_helvetia_defensive = {
 	if = {
 		limit = {
-			has_idea = SWI_spirit_of_helvetia_passive_peace
+			always = no # BN_MISSING_IDEA: SWI_spirit_of_helvetia_passive_peace
 		}
 		swap_ideas = {
 			remove_idea = SWI_spirit_of_helvetia_passive_peace
@@ -29,7 +29,7 @@ SWI_make_helvetia_defensive = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SWI_spirit_of_helvetia_aggressive_peace
+			always = no # BN_MISSING_IDEA: SWI_spirit_of_helvetia_aggressive_peace
 		}
 		swap_ideas = {
 			remove_idea = SWI_spirit_of_helvetia_aggressive_peace
@@ -38,7 +38,7 @@ SWI_make_helvetia_defensive = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SWI_spirit_of_helvetia_passive_war
+			always = no # BN_MISSING_IDEA: SWI_spirit_of_helvetia_passive_war
 		}
 		swap_ideas = {
 			remove_idea = SWI_spirit_of_helvetia_passive_war
@@ -47,7 +47,7 @@ SWI_make_helvetia_defensive = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SWI_spirit_of_helvetia_aggressive_war
+			always = no # BN_MISSING_IDEA: SWI_spirit_of_helvetia_aggressive_war
 		}
 		swap_ideas = {
 			remove_idea = SWI_spirit_of_helvetia_aggressive_war
@@ -73,7 +73,7 @@ SWI_make_helvetia_defensive = {
 SWI_make_helvetia_aggressive = {
 	if = {
 		limit = {
-			has_idea = SWI_spirit_of_helvetia_passive_peace
+			always = no # BN_MISSING_IDEA: SWI_spirit_of_helvetia_passive_peace
 		}
 		swap_ideas = {
 			remove_idea = SWI_spirit_of_helvetia_passive_peace
@@ -82,7 +82,7 @@ SWI_make_helvetia_aggressive = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SWI_spirit_of_helvetia_defensive_peace
+			always = no # BN_MISSING_IDEA: SWI_spirit_of_helvetia_defensive_peace
 		}
 		swap_ideas = {
 			remove_idea = SWI_spirit_of_helvetia_defensive_peace
@@ -91,7 +91,7 @@ SWI_make_helvetia_aggressive = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SWI_spirit_of_helvetia_passive_war
+			always = no # BN_MISSING_IDEA: SWI_spirit_of_helvetia_passive_war
 		}
 		swap_ideas = {
 			remove_idea = SWI_spirit_of_helvetia_passive_war
@@ -100,7 +100,7 @@ SWI_make_helvetia_aggressive = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SWI_spirit_of_helvetia_defensive_war
+			always = no # BN_MISSING_IDEA: SWI_spirit_of_helvetia_defensive_war
 		}
 		swap_ideas = {
 			remove_idea = SWI_spirit_of_helvetia_defensive_war
@@ -126,7 +126,7 @@ SWI_make_helvetia_aggressive = {
 SWI_make_helvetia_war = {
 	if = {
 		limit = {
-			has_idea = SWI_spirit_of_helvetia_passive_peace
+			always = no # BN_MISSING_IDEA: SWI_spirit_of_helvetia_passive_peace
 		}
 		swap_ideas = {
 			remove_idea = SWI_spirit_of_helvetia_passive_peace
@@ -135,7 +135,7 @@ SWI_make_helvetia_war = {
 	}
 	if = {
 		limit = {
-			has_idea = SWI_spirit_of_helvetia_defensive_peace
+			always = no # BN_MISSING_IDEA: SWI_spirit_of_helvetia_defensive_peace
 		}
 		swap_ideas = {
 			remove_idea = SWI_spirit_of_helvetia_defensive_peace
@@ -144,7 +144,7 @@ SWI_make_helvetia_war = {
 	}
 	if = {
 		limit = {
-			has_idea = SWI_spirit_of_helvetia_aggressive_peace
+			always = no # BN_MISSING_IDEA: SWI_spirit_of_helvetia_aggressive_peace
 		}
 		swap_ideas = {
 			remove_idea = SWI_spirit_of_helvetia_aggressive_peace
@@ -156,7 +156,7 @@ SWI_make_helvetia_war = {
 SWI_make_helvetia_peace = {
 	if = {
 		limit = {
-			has_idea = SWI_spirit_of_helvetia_passive_war
+			always = no # BN_MISSING_IDEA: SWI_spirit_of_helvetia_passive_war
 		}
 		swap_ideas = {
 			remove_idea = SWI_spirit_of_helvetia_passive_war
@@ -165,7 +165,7 @@ SWI_make_helvetia_peace = {
 	}
 	if = {
 		limit = {
-			has_idea = SWI_spirit_of_helvetia_defensive_war
+			always = no # BN_MISSING_IDEA: SWI_spirit_of_helvetia_defensive_war
 		}
 		swap_ideas = {
 			remove_idea = SWI_spirit_of_helvetia_defensive_war
@@ -174,7 +174,7 @@ SWI_make_helvetia_peace = {
 	}
 	if = {
 		limit = {
-			has_idea = SWI_spirit_of_helvetia_aggressive_war
+			always = no # BN_MISSING_IDEA: SWI_spirit_of_helvetia_aggressive_war
 		}
 		swap_ideas = {
 			remove_idea = SWI_spirit_of_helvetia_aggressive_war
@@ -896,7 +896,7 @@ SWI_check_if_anyone_angry = {
 					}
 					SWI_is_country_to_balance = yes
 					SWI = {
-						has_idea =  SWI_swiss_neutrality
+						always =  no # BN_MISSING_IDEA: SWI_swiss_neutrality
 					}
 				}
 				SWI = {
@@ -1907,7 +1907,7 @@ SWI_make_character_confederation_president = { #This is an effect to promote the
 	ROOT = { 
 		set_variable = { SWI_confederation_president = PREV } 
 		if = {
-			limit = { has_idea = SWI_no_confederation_president_idea }
+			limit = { always = no } # BN_MISSING_IDEA: SWI_no_confederation_president_idea
 			remove_ideas = { SWI_no_confederation_president_idea }
 		}
 
@@ -3062,7 +3062,7 @@ SWI_turn_into_alpine = {
 	}
 	if = {
 		limit = {
-			has_idea = SWI_democratic_unrest
+			always = no # BN_MISSING_IDEA: SWI_democratic_unrest
 		}
 		remove_ideas = { SWI_democratic_unrest }
 	}

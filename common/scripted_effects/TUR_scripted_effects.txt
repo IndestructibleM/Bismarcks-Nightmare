@@ -147,7 +147,7 @@ TUR_integrate_kurdish_state_effect = {
 						352 = { is_core_of = TUR }
 						353 = { is_core_of = TUR }
 						800 = { is_core_of = TUR }
-						has_idea = TUR_sectarian_woes
+						always = no # BN_MISSING_IDEA: TUR_sectarian_woes
 					}
 				}
 				swap_ideas = {
@@ -162,7 +162,7 @@ TUR_integrate_kurdish_state_effect = {
 						352 = { is_core_of = TUR }
 						353 = { is_core_of = TUR }
 						800 = { is_core_of = TUR }
-						has_idea = TUR_sectarian_woes_2
+						always = no # BN_MISSING_IDEA: TUR_sectarian_woes_2
 					}
 				}
 				remove_ideas = TUR_sectarian_woes_2
@@ -560,7 +560,7 @@ TUR_kemalist_loyalty_and_power_update_effect = {
 			limit = {
 				check_variable = { var = TUR_kemalist_officers_loyalty value = 1 compare = equals }
 				check_variable = { var = TUR_kemalist_power_variable value = 2 compare = less_than_or_equals }
-				NOT = { has_idea = TUR_kemalist_army_officers_minimal_power_disloyal }
+				NOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_minimal_power_disloyal
 			}
 			swap_ideas = {
 				remove_idea = var:current_officer_spirit
@@ -571,7 +571,7 @@ TUR_kemalist_loyalty_and_power_update_effect = {
 			limit = {
 				check_variable = { var = TUR_kemalist_officers_loyalty value = 2 compare = equals }
 				check_variable = { var = TUR_kemalist_power_variable value = 2 compare = less_than_or_equals }
-				NOT = { has_idea = TUR_kemalist_army_officers_minimal_power_neutral }
+				NOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_minimal_power_neutral
 			}
 			swap_ideas = {
 				remove_idea = var:current_officer_spirit
@@ -582,7 +582,7 @@ TUR_kemalist_loyalty_and_power_update_effect = {
 			limit = {
 				check_variable = { var = TUR_kemalist_officers_loyalty value = 3 compare = equals }
 				check_variable = { var = TUR_kemalist_power_variable value = 2 compare = less_than_or_equals }
-				NOT = { has_idea = TUR_kemalist_army_officers_minimal_power_loyal }
+				NOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_minimal_power_loyal
 			}
 			swap_ideas = {
 				remove_idea = var:current_officer_spirit
@@ -596,7 +596,7 @@ TUR_kemalist_loyalty_and_power_update_effect = {
 					check_variable = { var = TUR_kemalist_power_variable value = 3 compare = equals }
 					check_variable = { var = TUR_kemalist_power_variable value = 4 compare = equals }
 				}
-				NOT = { has_idea = TUR_kemalist_army_officers_decreased_power_disloyal }
+				NOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_decreased_power_disloyal
 			}
 			swap_ideas = {
 				remove_idea = var:current_officer_spirit
@@ -610,7 +610,7 @@ TUR_kemalist_loyalty_and_power_update_effect = {
 					check_variable = { var = TUR_kemalist_power_variable value = 3 compare = equals }
 					check_variable = { var = TUR_kemalist_power_variable value = 4 compare = equals }
 				}
-				NOT = { has_idea = TUR_kemalist_army_officers_decreased_power_neutral }
+				NOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_decreased_power_neutral
 			}
 			swap_ideas = {
 				remove_idea = var:current_officer_spirit
@@ -624,7 +624,7 @@ TUR_kemalist_loyalty_and_power_update_effect = {
 					check_variable = { var = TUR_kemalist_power_variable value = 3 compare = equals }
 					check_variable = { var = TUR_kemalist_power_variable value = 4 compare = equals }
 				}
-				NOT = { has_idea = TUR_kemalist_army_officers_decreased_power_loyal }
+				NOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_decreased_power_loyal
 			}
 			swap_ideas = {
 				remove_idea = var:current_officer_spirit
@@ -638,7 +638,7 @@ TUR_kemalist_loyalty_and_power_update_effect = {
 					check_variable = { var = TUR_kemalist_power_variable value = 5 compare = equals }
 					check_variable = { var = TUR_kemalist_power_variable value = 6 compare = equals }
 				}
-				NOT = { has_idea = TUR_kemalist_army_officers_limited_power_disloyal }
+				NOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_limited_power_disloyal
 			}
 			swap_ideas = {
 				remove_idea = var:current_officer_spirit
@@ -652,7 +652,7 @@ TUR_kemalist_loyalty_and_power_update_effect = {
 					check_variable = { var = TUR_kemalist_power_variable value = 5 compare = equals }
 					check_variable = { var = TUR_kemalist_power_variable value = 6 compare = equals }
 				}
-				NOT = { has_idea = TUR_kemalist_army_officers_limited_power_neutral }
+				NOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_limited_power_neutral
 			}
 			swap_ideas = {
 				remove_idea = var:current_officer_spirit
@@ -666,7 +666,7 @@ TUR_kemalist_loyalty_and_power_update_effect = {
 					check_variable = { var = TUR_kemalist_power_variable value = 5 compare = equals }
 					check_variable = { var = TUR_kemalist_power_variable value = 6 compare = equals }
 				}
-				NOT = { has_idea = TUR_kemalist_army_officers_extended_power_loyal }
+				NOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_extended_power_loyal
 			}
 			swap_ideas = {
 				remove_idea = var:current_officer_spirit
@@ -680,7 +680,7 @@ TUR_kemalist_loyalty_and_power_update_effect = {
 					check_variable = { var = TUR_kemalist_power_variable value = 7 compare = equals }
 					check_variable = { var = TUR_kemalist_power_variable value = 8 compare = equals }
 				}
-				NOT = { has_idea = TUR_kemalist_army_officers_extended_power_disloyal }
+				NOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_extended_power_disloyal
 			}
 			swap_ideas = {
 				remove_idea = var:current_officer_spirit
@@ -694,7 +694,7 @@ TUR_kemalist_loyalty_and_power_update_effect = {
 					check_variable = { var = TUR_kemalist_power_variable value = 7 compare = equals }
 					check_variable = { var = TUR_kemalist_power_variable value = 8 compare = equals }
 				}
-				NOT = { has_idea = TUR_kemalist_army_officers_extended_power_neutral }
+				NOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_extended_power_neutral
 			}
 			swap_ideas = {
 				remove_idea = var:current_officer_spirit
@@ -708,7 +708,7 @@ TUR_kemalist_loyalty_and_power_update_effect = {
 					check_variable = { var = TUR_kemalist_power_variable value = 7 compare = equals }
 					check_variable = { var = TUR_kemalist_power_variable value = 8 compare = equals }
 				}
-				NOT = { has_idea = TUR_kemalist_army_officers_extended_power_loyal }
+				NOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_extended_power_loyal
 			}
 			swap_ideas = {
 				remove_idea = var:current_officer_spirit
@@ -719,7 +719,7 @@ TUR_kemalist_loyalty_and_power_update_effect = {
 			limit = {
 				check_variable = { var = TUR_kemalist_officers_loyalty value = 1 compare = equals }
 				check_variable = { var = TUR_kemalist_power_variable value = 8 compare = greater_than_or_equals }
-				NOT = { has_idea = TUR_kemalist_army_officers_powerful_disloyal }
+				NOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_powerful_disloyal
 			}
 			swap_ideas = {
 				remove_idea = var:current_officer_spirit
@@ -730,7 +730,7 @@ TUR_kemalist_loyalty_and_power_update_effect = {
 			limit = {
 				check_variable = { var = TUR_kemalist_officers_loyalty value = 2 compare = equals }
 				check_variable = { var = TUR_kemalist_power_variable value = 8 compare = greater_than_or_equals }
-				NOT = { has_idea = TUR_kemalist_army_officers_powerful_neutral }
+				NOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_powerful_neutral
 			}
 			swap_ideas = {
 				remove_idea = var:current_officer_spirit
@@ -741,7 +741,7 @@ TUR_kemalist_loyalty_and_power_update_effect = {
 			limit = {
 				check_variable = { var = TUR_kemalist_officers_loyalty value = 3 compare = equals }
 				check_variable = { var = TUR_kemalist_power_variable value = 8 compare = greater_than_or_equals }
-				NOT = { has_idea = TUR_kemalist_army_officers_powerful_loyal }
+				NOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_powerful_loyal
 			}
 			swap_ideas = {
 				remove_idea = var:current_officer_spirit
@@ -756,91 +756,91 @@ TUR_kemalist_refresh_effect = {
 	hidden_effect = {
 		if = { 
 			limit = {
-				ROOT = { has_idea = TUR_kemalist_army_officers_minimal_power_loyal }
+				ROOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_minimal_power_loyal
 			}
 			set_temp_variable = { current_officer_spirit = token:TUR_kemalist_army_officers_minimal_power_loyal }
 		}
 		if = { 
 			limit = {
-				ROOT = { has_idea = TUR_kemalist_army_officers_minimal_power_neutral }
+				ROOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_minimal_power_neutral
 			}
 			set_temp_variable = { current_officer_spirit = token:TUR_kemalist_army_officers_minimal_power_neutral }
 		}
 		if = { 
 			limit = {
-				ROOT = { has_idea = TUR_kemalist_army_officers_minimal_power_disloyal }
+				ROOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_minimal_power_disloyal
 			}
 			set_temp_variable = { current_officer_spirit = token:TUR_kemalist_army_officers_minimal_power_disloyal }
 		}
 		if = { 
 			limit = {
-				ROOT = { has_idea = TUR_kemalist_army_officers_decreased_power_loyal }
+				ROOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_decreased_power_loyal
 			}
 			set_temp_variable = { current_officer_spirit = token:TUR_kemalist_army_officers_decreased_power_loyal }
 		}
 		if = { 
 			limit = {
-				ROOT = { has_idea = TUR_kemalist_army_officers_decreased_power_neutral }
+				ROOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_decreased_power_neutral
 			}
 			set_temp_variable = { current_officer_spirit = token:TUR_kemalist_army_officers_decreased_power_neutral }
 		}
 		if = { 
 			limit = {
-				ROOT = { has_idea = TUR_kemalist_army_officers_decreased_power_disloyal }
+				ROOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_decreased_power_disloyal
 			}
 			set_temp_variable = { current_officer_spirit = token:TUR_kemalist_army_officers_decreased_power_disloyal }
 		}
 		if = { 
 			limit = {
-				ROOT = { has_idea = TUR_kemalist_army_officers_limited_power_loyal }
+				ROOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_limited_power_loyal
 			}
 			set_temp_variable = { current_officer_spirit = token:TUR_kemalist_army_officers_limited_power_loyal }
 		}
 		if = { 
 			limit = {
-				ROOT = { has_idea = TUR_kemalist_army_officers_limited_power_neutral }
+				ROOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_limited_power_neutral
 			}
 			set_temp_variable = { current_officer_spirit = token:TUR_kemalist_army_officers_limited_power_neutral }
 		}
 		if = { 
 			limit = {
-				ROOT = { has_idea = TUR_kemalist_army_officers_limited_power_disloyal }
+				ROOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_limited_power_disloyal
 			}
 			set_temp_variable = { current_officer_spirit = token:TUR_kemalist_army_officers_limited_power_disloyal }
 		}
 		if = { 
 			limit = {
-				ROOT = { has_idea = TUR_kemalist_army_officers_extended_power_loyal }
+				ROOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_extended_power_loyal
 			}
 			set_temp_variable = { current_officer_spirit = token:TUR_kemalist_army_officers_extended_power_loyal }
 		}
 		if = { 
 			limit = {
-				ROOT = { has_idea = TUR_kemalist_army_officers_extended_power_neutral }
+				ROOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_extended_power_neutral
 			}
 			set_temp_variable = { current_officer_spirit = token:TUR_kemalist_army_officers_extended_power_neutral }
 		}
 		if = { 
 			limit = {
-				ROOT = { has_idea = TUR_kemalist_army_officers_extended_power_disloyal }
+				ROOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_extended_power_disloyal
 			}
 			set_temp_variable = { current_officer_spirit = token:TUR_kemalist_army_officers_extended_power_disloyal }
 		}
 		if = { 
 			limit = {
-				ROOT = { has_idea = TUR_kemalist_army_officers_powerful_loyal }
+				ROOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_powerful_loyal
 			}
 			set_temp_variable = { current_officer_spirit = token:TUR_kemalist_army_officers_powerful_loyal }
 		}
 		if = { 
 			limit = {
-				ROOT = { has_idea = TUR_kemalist_army_officers_powerful_neutral }
+				ROOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_powerful_neutral
 			}
 			set_temp_variable = { current_officer_spirit = token:TUR_kemalist_army_officers_powerful_neutral }
 		}
 		if = { 
 			limit = {
-				ROOT = { has_idea = TUR_kemalist_army_officers_powerful_disloyal }
+				ROOT = { always = no } # BN_MISSING_IDEA: TUR_kemalist_army_officers_powerful_disloyal
 			}
 			set_temp_variable = { current_officer_spirit = token:TUR_kemalist_army_officers_powerful_disloyal }
 		}

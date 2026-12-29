@@ -1477,7 +1477,7 @@ BUL_get_random_bulgarian_destination_march = { #This works together with scripte
 BUL_replace_national_industrial_designer = {
 	if = {
 		limit = {
-			has_idea =  BUL_petrol_ad
+			always =  no # BN_MISSING_IDEA: BUL_petrol_ad
 		}
 		swap_ideas = {
 			remove_idea = BUL_petrol_ad
@@ -1486,7 +1486,7 @@ BUL_replace_national_industrial_designer = {
 	}
 	else_if = {
 		limit = {
-			has_idea = BUL_ira
+			always = no # BN_MISSING_IDEA: BUL_ira
 		}
 		swap_ideas = {
 			remove_idea = BUL_ira
@@ -1495,7 +1495,7 @@ BUL_replace_national_industrial_designer = {
 	}
 	else_if = {
 		limit = {
-			has_idea = BUL_pirin
+			always = no # BN_MISSING_IDEA: BUL_pirin
 		}
 		swap_ideas = {
 			remove_idea = BUL_pirin
@@ -1504,7 +1504,7 @@ BUL_replace_national_industrial_designer = {
 	}
 	else_if = {
 		limit = {
-			has_idea = BUL_vulkan_cement
+			always = no # BN_MISSING_IDEA: BUL_vulkan_cement
 		}
 		swap_ideas = {
 			remove_idea = BUL_vulkan_cement
@@ -1516,7 +1516,7 @@ BUL_replace_national_industrial_designer = {
 BUL_replace_national_naval_designer = {
 	if = {
 		limit = {
-			has_idea = BUL_varna_naval_dockyard
+			always = no # BN_MISSING_IDEA: BUL_varna_naval_dockyard
 		}
 		custom_effect_tooltip = BUL_replace_national_naval_designer_tt
 		hidden_effect = {
@@ -1534,7 +1534,7 @@ BUL_replace_national_naval_designer = {
 BUL_replace_national_aircraft_designer = {
 	if = {
 		limit = {
-			has_idea = BUL_dar
+			always = no # BN_MISSING_IDEA: BUL_dar
 		}
 		swap_ideas = {
 			remove_idea = BUL_dar
@@ -1543,7 +1543,7 @@ BUL_replace_national_aircraft_designer = {
 	}
 	if = {
 		limit = {
-			has_idea = BUL_kaproni_bulgarski
+			always = no # BN_MISSING_IDEA: BUL_kaproni_bulgarski
 		}
 		swap_ideas = {
 			remove_idea = BUL_kaproni_bulgarski
@@ -1552,7 +1552,7 @@ BUL_replace_national_aircraft_designer = {
 	}
 	if = {
 		limit = {
-			has_idea = BUL_dvf
+			always = no # BN_MISSING_IDEA: BUL_dvf
 		}
 		swap_ideas = {
 			remove_idea = BUL_dvf
@@ -1561,7 +1561,7 @@ BUL_replace_national_aircraft_designer = {
 	}
 	if = {
 		limit = {
-			has_idea = BUL_dvf_sopot
+			always = no # BN_MISSING_IDEA: BUL_dvf_sopot
 		}
 		swap_ideas = {
 			remove_idea = BUL_dvf_sopot
@@ -1886,7 +1886,7 @@ BUL_add_hidden_targeted_ns = {
 BUL_add_improved_prussia_of_the_balkans_ns = {
 	if = {
 		limit = {
-			has_idea = BUL_prussia_of_the_balkans_01
+			always = no # BN_MISSING_IDEA: BUL_prussia_of_the_balkans_01
 		}
 		swap_ideas = {
 			remove_idea = BUL_prussia_of_the_balkans_01
@@ -1895,7 +1895,7 @@ BUL_add_improved_prussia_of_the_balkans_ns = {
 	}
 	else_if = {
 		limit = {
-			has_idea = BUL_prussia_of_the_balkans_02
+			always = no # BN_MISSING_IDEA: BUL_prussia_of_the_balkans_02
 		}
 		swap_ideas = {
 			remove_idea = BUL_prussia_of_the_balkans_02
@@ -1904,7 +1904,7 @@ BUL_add_improved_prussia_of_the_balkans_ns = {
 	}
 	else_if = {
 		limit = {
-			has_idea = BUL_prussia_of_the_balkans_03
+			always = no # BN_MISSING_IDEA: BUL_prussia_of_the_balkans_03
 		}
 		swap_ideas = {
 			remove_idea = BUL_prussia_of_the_balkans_03
@@ -1913,7 +1913,7 @@ BUL_add_improved_prussia_of_the_balkans_ns = {
 	}
 	else_if = {
 		limit = {
-			has_idea = BUL_prussia_of_the_balkans_weakened_01
+			always = no # BN_MISSING_IDEA: BUL_prussia_of_the_balkans_weakened_01
 		}
 		swap_ideas = {
 			remove_idea = BUL_prussia_of_the_balkans_weakened_01
@@ -1922,7 +1922,7 @@ BUL_add_improved_prussia_of_the_balkans_ns = {
 	}
 	else_if = {
 		limit = {
-			has_idea = BUL_prussia_of_the_balkans_weakened_02
+			always = no # BN_MISSING_IDEA: BUL_prussia_of_the_balkans_weakened_02
 		}
 		swap_ideas = {
 			remove_idea = BUL_prussia_of_the_balkans_weakened_02
@@ -1931,7 +1931,7 @@ BUL_add_improved_prussia_of_the_balkans_ns = {
 	}
 	else_if = {
 		limit = {
-			has_idea = BUL_prussia_of_the_balkans_weakened_03
+			always = no # BN_MISSING_IDEA: BUL_prussia_of_the_balkans_weakened_03
 		}
 		swap_ideas = {
 			remove_idea = BUL_prussia_of_the_balkans_weakened_03
@@ -1943,7 +1943,7 @@ BUL_add_improved_prussia_of_the_balkans_ns = {
 BUL_add_weakened_prussia_of_the_balkans_ns = {
 	if = {
 		limit = {
-			has_idea = BUL_prussia_of_the_balkans_01
+			always = no # BN_MISSING_IDEA: BUL_prussia_of_the_balkans_01
 		}
 		swap_ideas = {
 			remove_idea = BUL_prussia_of_the_balkans_01
@@ -1952,7 +1952,7 @@ BUL_add_weakened_prussia_of_the_balkans_ns = {
 	}
 	else_if = {
 		limit = {
-			has_idea = BUL_prussia_of_the_balkans_02
+			always = no # BN_MISSING_IDEA: BUL_prussia_of_the_balkans_02
 		}
 		swap_ideas = {
 			remove_idea = BUL_prussia_of_the_balkans_02
@@ -1961,7 +1961,7 @@ BUL_add_weakened_prussia_of_the_balkans_ns = {
 	}
 	else_if = {
 		limit = {
-			has_idea = BUL_prussia_of_the_balkans_03
+			always = no # BN_MISSING_IDEA: BUL_prussia_of_the_balkans_03
 		}
 		swap_ideas = {
 			remove_idea = BUL_prussia_of_the_balkans_03
@@ -1970,7 +1970,7 @@ BUL_add_weakened_prussia_of_the_balkans_ns = {
 	}
 	else_if = {
 		limit = {
-			has_idea = BUL_prussia_of_the_balkans_weakened_01
+			always = no # BN_MISSING_IDEA: BUL_prussia_of_the_balkans_weakened_01
 		}
 		swap_ideas = {
 			remove_idea = BUL_prussia_of_the_balkans_weakened_01
@@ -1979,7 +1979,7 @@ BUL_add_weakened_prussia_of_the_balkans_ns = {
 	}
 	else_if = {
 		limit = {
-			has_idea = BUL_prussia_of_the_balkans_weakened_02
+			always = no # BN_MISSING_IDEA: BUL_prussia_of_the_balkans_weakened_02
 		}
 		swap_ideas = {
 			remove_idea = BUL_prussia_of_the_balkans_weakened_02

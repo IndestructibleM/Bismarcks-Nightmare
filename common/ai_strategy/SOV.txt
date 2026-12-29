@@ -3419,7 +3419,7 @@ SOV_defend_blitzkrieg  = {#Only perform careful attacks, we want to defend while
 	enable = {
 		date < 1943.1.1 #To space!
 		has_war_with = GER
-		GER = { has_idea = GER_barbarossa }
+		GER = { always = no } # BN_MISSING_IDEA: GER_barbarossa
 	}
 
 	abort_when_not_enabled = yes
@@ -3447,7 +3447,7 @@ SOV_defend_blitzkrieg_2  = {#Only perform careful attacks, we want to defend for
 	enable = {
 		date < 1943.1.1 #To space!
 		has_war_with = GER
-		NOT = { GER = { has_idea = GER_barbarossa } }
+		NOT = { GER = { always = no } } # BN_MISSING_IDEA: GER_barbarossa
 		is_historical_focus_on = yes
 	}
 
@@ -3969,11 +3969,11 @@ SOV_front_defence_GER_operation = {
 		always = yes
 		has_War_with = GER
 		or = {
-			GER = { has_idea = GER_barbarossa }
-			GER = { has_idea = GER_barbarossa_AI }
-			GER = { has_idea = GER_Fall_Blau_AI_h }
-			GER = { has_idea = GER_fortress_AI_h }
-			GER = { has_idea = GER_spring_awake_AI_h }
+			GER = { always = no } # BN_MISSING_IDEA: GER_barbarossa
+			GER = { always = no } # BN_MISSING_IDEA: GER_barbarossa_AI
+			GER = { always = no } # BN_MISSING_IDEA: GER_Fall_Blau_AI_h
+			GER = { always = no } # BN_MISSING_IDEA: GER_fortress_AI_h
+			GER = { always = no } # BN_MISSING_IDEA: GER_spring_awake_AI_h
 		}
 		has_civil_war = no
 	}

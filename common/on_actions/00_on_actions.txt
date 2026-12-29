@@ -539,12 +539,12 @@ on_actions = {
 				limit = {
 					FROM = {
 						OR = {
-							has_idea = american_protection_drift_democratic
-							has_idea = american_protection_drift_communism
-							has_idea = american_protection_drift_fascism
-							has_idea = american_protection_defence_democratic
-							has_idea = american_protection_defence_communism
-							has_idea = american_protection_defence_fascism
+							always = no # BN_MISSING_IDEA: american_protection_drift_democratic
+							always = no # BN_MISSING_IDEA: american_protection_drift_communism
+							always = no # BN_MISSING_IDEA: american_protection_drift_fascism
+							always = no # BN_MISSING_IDEA: american_protection_defence_democratic
+							always = no # BN_MISSING_IDEA: american_protection_defence_communism
+							always = no # BN_MISSING_IDEA: american_protection_defence_fascism
 						}
 					}
 					NOT = {
@@ -554,12 +554,12 @@ on_actions = {
 						#USA = { has_war_with = FROM } Should USA enforce peace in a nation it is already at war with?
 					}
 					OR = {
-						has_idea = american_protection_drift_democratic
-						has_idea = american_protection_drift_communism
-						has_idea = american_protection_drift_fascism
-						has_idea = american_protection_defence_democratic
-						has_idea = american_protection_defence_communism
-						has_idea = american_protection_defence_fascism
+						always = no # BN_MISSING_IDEA: american_protection_drift_democratic
+						always = no # BN_MISSING_IDEA: american_protection_drift_communism
+						always = no # BN_MISSING_IDEA: american_protection_drift_fascism
+						always = no # BN_MISSING_IDEA: american_protection_defence_democratic
+						always = no # BN_MISSING_IDEA: american_protection_defence_communism
+						always = no # BN_MISSING_IDEA: american_protection_defence_fascism
 					}
 				}
 				FROM = { country_event = { id = usa.16 days = 1 } }
@@ -1270,11 +1270,11 @@ on_actions = {
 					has_focus_tree = generic_focus
 				}
 				if = {
-					limit = { has_idea = BUL_second_national_catastrophe }
+					limit = { always = no } # BN_MISSING_IDEA: BUL_second_national_catastrophe
 					remove_ideas = BUL_second_national_catastrophe
 				}
 				if = {
-					limit = { has_idea = BUL_second_national_catastrophe_02 }
+					limit = { always = no } # BN_MISSING_IDEA: BUL_second_national_catastrophe_02
 					remove_ideas = BUL_second_national_catastrophe_02
 				}
 			}
@@ -4925,7 +4925,7 @@ on_actions = {
 					trait = sick
 					days = 30
 				}
-				unit_leader_event = { id = generic.17 }
+				set_unit_leader_flag = { flag = recently_sick value = 1 days = 180 } # BN: as in vanilla 1.20.2.1 (event generic.17 was removed)
 			}
 		}
 	}
@@ -4946,7 +4946,7 @@ on_actions = {
 					trait = wounded
 					days = 90
 				}
-				unit_leader_event = { id = generic.18 }
+				# BN: event generic.18 was removed from vanilla
 			}
 		}
 	}
@@ -4967,7 +4967,7 @@ on_actions = {
 					trait = wounded
 					days = 90
 				}
-				unit_leader_event = { id = generic.18 }
+				# BN: event generic.18 was removed from vanilla
 			}
 		}
 	}

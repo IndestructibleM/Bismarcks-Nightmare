@@ -622,7 +622,7 @@ BUL_cajole_the_brits = {
 			has_capitulated = no
 			is_subject = no
 		}
-		has_idea = BUL_army_restrictions
+		always = no # BN_MISSING_IDEA: BUL_army_restrictions
 		NOT = { has_country_flag = { flag = BUL_rearmament_flag value = 2 } }
 	}
 	abort = {
@@ -636,7 +636,7 @@ BUL_cajole_the_brits = {
 				}
 			}
 			has_country_flag = { flag = BUL_rearmament_flag value = 2 }
-			NOT = { has_idea = BUL_army_restrictions }
+			NOT = { always = no } # BN_MISSING_IDEA: BUL_army_restrictions
 			has_political_power < 10
 			ENG = {
 				has_opinion	= {

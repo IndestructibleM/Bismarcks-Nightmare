@@ -75,7 +75,7 @@ characters={
 					on_remove = {  
 						if = {
 							limit = {
-								SWE = { has_idea = SWE_committee_against_the_finnish_white_terror_idea }
+								SWE = { always = no } # BN_MISSING_IDEA: SWE_committee_against_the_finnish_white_terror_idea
 							}
 							SWE = { remove_ideas =  SWE_committee_against_the_finnish_white_terror_idea }
 						}

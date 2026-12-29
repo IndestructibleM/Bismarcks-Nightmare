@@ -890,7 +890,7 @@ SOV_manage_a_regular_purge_effect = { # Phase 2: Set the Area to be purged (admi
 						SOV_character_can_be_purged = yes
 					}
 				}
-				has_idea = SOV_understaffed_bureaucracy
+				always = no # BN_MISSING_IDEA: SOV_understaffed_bureaucracy
 				has_idea = SOV_lavrenty_beriya
 			}
 			SOV_pick_regular_purge_administration_type_effect = yes
@@ -918,8 +918,8 @@ SOV_manage_a_regular_purge_effect = { # Phase 2: Set the Area to be purged (admi
 						NOT = { has_trait = trait_SOV_stalinist }
 					}
 				}
-				has_idea = SOV_anti_soviet_military_thinking_banned_army
-				has_idea = SOV_training_activities_curtailed
+				always = no # BN_MISSING_IDEA: SOV_anti_soviet_military_thinking_banned_army
+				always = no # BN_MISSING_IDEA: SOV_training_activities_curtailed
 			}
 			SOV_pick_regular_purge_army_type_effect = yes
 		}
@@ -942,8 +942,8 @@ SOV_manage_a_regular_purge_effect = { # Phase 2: Set the Area to be purged (admi
 						NOT = { has_trait = trait_SOV_stalinist }
 					}
 				}
-				has_idea = SOV_anti_soviet_military_thinking_banned_navy
-				has_idea = SOV_shipyard_staff_purged
+				always = no # BN_MISSING_IDEA: SOV_anti_soviet_military_thinking_banned_navy
+				always = no # BN_MISSING_IDEA: SOV_shipyard_staff_purged
 			}
 			SOV_pick_regular_purge_navy_type_effect = yes
 		}
@@ -961,8 +961,8 @@ SOV_manage_a_regular_purge_effect = { # Phase 2: Set the Area to be purged (admi
 			}
 			modifier = { #There are no purges available
 				factor = 0
-				has_idea = SOV_anti_soviet_military_thinking_banned_airforce
-				has_idea = SOV_ground_based_training
+				always = no # BN_MISSING_IDEA: SOV_anti_soviet_military_thinking_banned_airforce
+				always = no # BN_MISSING_IDEA: SOV_ground_based_training
 			}
 			SOV_pick_regular_purge_airforce_type_effect = yes
 		}
@@ -1018,7 +1018,7 @@ SOV_manage_a_great_purge_effect = {
 			}
 			modifier = { #There are no purges available
 				factor = 0
-				has_idea = SOV_purged_junior_army_officers_3
+				always = no # BN_MISSING_IDEA: SOV_purged_junior_army_officers_3
 				NOT = {
 					any_character = {
 						OR = {
@@ -1049,7 +1049,7 @@ SOV_manage_a_great_purge_effect = {
 			}
 			modifier = { #There are no purges available
 				factor = 0
-				has_idea = SOV_purged_junior_navy_officers_3
+				always = no # BN_MISSING_IDEA: SOV_purged_junior_navy_officers_3
 				NOT = {
 					any_navy_leader = {
 						SOV_character_can_be_purged = yes
@@ -1143,7 +1143,7 @@ SOV_pick_regular_purge_administration_type_effect = {
 		33 = { # CIVIL SERVANTS PURGED
 			modifier = {
 				factor = 0
-				has_idea = SOV_understaffed_bureaucracy
+				always = no # BN_MISSING_IDEA: SOV_understaffed_bureaucracy
 			}
 			SOV_trigger_regular_purge_civil_servants_purged_effect = yes
 			add_to_temp_variable = { SOV_random_purge_test = 1 } #TEST
@@ -1222,7 +1222,7 @@ SOV_pick_regular_purge_army_type_effect = {
 		25 = { # CONSPIRACY IN THE ACADEMY - ARMY
 			modifier = {
 				factor = 0
-				has_idea = SOV_anti_soviet_military_thinking_banned_army
+				always = no # BN_MISSING_IDEA: SOV_anti_soviet_military_thinking_banned_army
 			}
 			SOV_regular_purge_conspiracy_in_the_academy_effect = yes
 			add_to_temp_variable = { SOV_random_purge_test = 1 } #TEST
@@ -1230,7 +1230,7 @@ SOV_pick_regular_purge_army_type_effect = {
 		25 = { # ANTI-SABOTEUR CAMPAIGN - ARMY
 			modifier = {
 				factor = 0
-				has_idea = SOV_training_activities_curtailed
+				always = no # BN_MISSING_IDEA: SOV_training_activities_curtailed
 			}
 			SOV_regular_purge_anti_saboteur_campaign_effect = yes
 			add_to_temp_variable = { SOV_random_purge_test = 1 } #TEST
@@ -1274,7 +1274,7 @@ SOV_pick_great_purge_army_type_effect = {
 		50 = { # JUNIOR ARMY OFFICERS PURGED
 			modifier = {
 				factor = 0
-				has_idea = SOV_purged_junior_army_officers_3
+				always = no # BN_MISSING_IDEA: SOV_purged_junior_army_officers_3
 			}
 			SOV_great_purge_army_junior_officers_effect = yes
 			add_to_temp_variable = { SOV_random_purge_test = 1 } #TEST
@@ -1336,7 +1336,7 @@ SOV_pick_regular_purge_navy_type_effect = {
 		33 = { # CONSPIRACY IN THE ACADEMY - NAVY
 			modifier = {
 				factor = 0
-				has_idea = SOV_anti_soviet_military_thinking_banned_navy
+				always = no # BN_MISSING_IDEA: SOV_anti_soviet_military_thinking_banned_navy
 			}
 			SOV_trigger_regular_purge_naval_conspiracy_in_the_academy_effect = yes
 			add_to_temp_variable = { SOV_random_purge_test = 1 } #TEST
@@ -1344,7 +1344,7 @@ SOV_pick_regular_purge_navy_type_effect = {
 		33 = { # ANTI-SABOTEUR CAMPAIGN - NAVY
 			modifier = {
 				factor = 0
-				has_idea = SOV_shipyard_staff_purged
+				always = no # BN_MISSING_IDEA: SOV_shipyard_staff_purged
 			}
 			SOV_trigger_regular_purge_naval_anti_saboteur_campaign_effect = yes
 			add_to_temp_variable = { SOV_random_purge_test = 1 } #TEST
@@ -1364,7 +1364,7 @@ SOV_pick_great_purge_navy_type_effect = {
 		50 = { # JUNIOR NAVY OFFICERS PURGED
 			modifier = {
 				factor = 0
-				has_idea = SOV_purged_junior_navy_officers_3
+				always = no # BN_MISSING_IDEA: SOV_purged_junior_navy_officers_3
 			}
 			SOV_trigger_great_purge_junior_naval_officers_effect = yes
 			add_to_temp_variable = { SOV_random_purge_test = 1 } #TEST
@@ -1407,7 +1407,7 @@ SOV_pick_regular_purge_airforce_type_effect = {
 		25 = { # CONSPIRACY IN THE ACADEMY - AIRFORCE
 			modifier = {
 				factor = 0
-				has_idea = SOV_anti_soviet_military_thinking_banned_airforce
+				always = no # BN_MISSING_IDEA: SOV_anti_soviet_military_thinking_banned_airforce
 			}
 			SOV_trigger_regular_purge_airforce_conspiracy_in_the_academy_effect = yes
 			add_to_temp_variable = { SOV_random_purge_test = 1 } #TEST
@@ -1415,7 +1415,7 @@ SOV_pick_regular_purge_airforce_type_effect = {
 		25 = { # ANTI-SABOTEUR CAMPAIGN - AIRFORCE
 			modifier = {
 				factor = 0
-				has_idea = SOV_ground_based_training
+				always = no # BN_MISSING_IDEA: SOV_ground_based_training
 			}
 			SOV_trigger_regular_purge_airforce_anti_saboteur_campaign_effect = yes
 			add_to_temp_variable = { SOV_random_purge_test = 1 } #TEST
@@ -2488,7 +2488,7 @@ SOV_replace_industrial_designer = {
 	custom_effect_tooltip = SOV_upgrade_industrial_designer_tt
 	if = {
 		limit = {
-			has_idea = stalingrad_tractor_factory
+			always = no # BN_MISSING_IDEA: stalingrad_tractor_factory
 		}
 		swap_ideas = {
 			remove_idea = stalingrad_tractor_factory
@@ -2497,7 +2497,7 @@ SOV_replace_industrial_designer = {
 	}
 	else_if = {
 		limit = {
-			has_idea = leningrad_polytechnical_institute
+			always = no # BN_MISSING_IDEA: leningrad_polytechnical_institute
 		}
 		swap_ideas = {
 			remove_idea = leningrad_polytechnical_institute
@@ -2506,7 +2506,7 @@ SOV_replace_industrial_designer = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_soviet_railways
+			always = no # BN_MISSING_IDEA: SOV_soviet_railways
 		}
 		swap_ideas = {
 			remove_idea = SOV_soviet_railways
@@ -2824,37 +2824,37 @@ SOV_clear_targeted_relation_modifiers_effect = {
 SOV_clear_hidden_targeted_ns_effect = {
 	if = {
 		limit = {
-			has_idea = SOV_targeted_bonus_against_ENG
+			always = no # BN_MISSING_IDEA: SOV_targeted_bonus_against_ENG
 		}
 		add_ideas = SOV_targeted_bonus_against_ENG
 	}
 	if = {
 		limit = {
-			has_idea = SOV_targeted_bonus_against_FRA
+			always = no # BN_MISSING_IDEA: SOV_targeted_bonus_against_FRA
 		}
 		add_ideas = SOV_targeted_bonus_against_FRA
 	}
 	if = {
 		limit = {
-			has_idea = SOV_targeted_bonus_against_GER
+			always = no # BN_MISSING_IDEA: SOV_targeted_bonus_against_GER
 		}
 		add_ideas = SOV_targeted_bonus_against_GER
 	}
 	if = {
 		limit = {
-			has_idea = SOV_targeted_bonus_against_ITA
+			always = no # BN_MISSING_IDEA: SOV_targeted_bonus_against_ITA
 		}
 		add_ideas = SOV_targeted_bonus_against_ITA
 	}
 	if = {
 		limit = {
-			has_idea = SOV_targeted_bonus_against_USA
+			always = no # BN_MISSING_IDEA: SOV_targeted_bonus_against_USA
 		}
 		add_ideas = SOV_targeted_bonus_against_USA
 	}
 	if = {
 		limit = {
-			has_idea = SOV_targeted_bonus_against_JAP
+			always = no # BN_MISSING_IDEA: SOV_targeted_bonus_against_JAP
 		}
 		add_ideas = SOV_targeted_bonus_against_JAP
 	}
@@ -3992,7 +3992,7 @@ SOV_kill_trotsky_effect = { # Poor bwoy D: -> ROOT = SOV (or it doesn't work! :D
 	set_global_flag = flag_trotsky_dead
 	if = {
 		limit = {
-			has_idea = trotskyite_plot_nsb
+			always = no # BN_MISSING_IDEA: trotskyite_plot_nsb
 		}
 		swap_ideas = {
 			remove_idea = trotskyite_plot_nsb
@@ -4058,7 +4058,7 @@ SOV_upgrade_appropriate_tank_designer_1_effect = {
 	#MOROZOV
 	if = {
 		limit = {
-			has_idea = SOV_morozov_design_bureau
+			always = no # BN_MISSING_IDEA: SOV_morozov_design_bureau
 		}
 		set_country_flag = SOV_merge_tank_morozov_1_flag
 		swap_ideas = {
@@ -4068,7 +4068,7 @@ SOV_upgrade_appropriate_tank_designer_1_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_morozov_design_bureau_2
+			always = no # BN_MISSING_IDEA: SOV_morozov_design_bureau_2
 		}
 		set_country_flag = SOV_merge_tank_morozov_1_flag
 		swap_ideas = {
@@ -4078,7 +4078,7 @@ SOV_upgrade_appropriate_tank_designer_1_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_morozov_design_bureau_3
+			always = no # BN_MISSING_IDEA: SOV_morozov_design_bureau_3
 		}
 		set_country_flag = SOV_merge_tank_morozov_1_flag
 		swap_ideas = {
@@ -4088,7 +4088,7 @@ SOV_upgrade_appropriate_tank_designer_1_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_morozov_design_bureau_2_3
+			always = no # BN_MISSING_IDEA: SOV_morozov_design_bureau_2_3
 		}
 		set_country_flag = SOV_merge_tank_morozov_1_flag
 		swap_ideas = {
@@ -4100,7 +4100,7 @@ SOV_upgrade_appropriate_tank_designer_1_effect = {
 	#ASTROV
 	else_if = {
 		limit = {
-			has_idea = SOV_astrov_design_bureau
+			always = no # BN_MISSING_IDEA: SOV_astrov_design_bureau
 		}
 		set_country_flag = SOV_merge_tank_astrov_1_flag
 		swap_ideas = {
@@ -4110,7 +4110,7 @@ SOV_upgrade_appropriate_tank_designer_1_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_astrov_design_bureau_2
+			always = no # BN_MISSING_IDEA: SOV_astrov_design_bureau_2
 		}
 		set_country_flag = SOV_merge_tank_astrov_1_flag
 		swap_ideas = {
@@ -4120,7 +4120,7 @@ SOV_upgrade_appropriate_tank_designer_1_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_astrov_design_bureau_3
+			always = no # BN_MISSING_IDEA: SOV_astrov_design_bureau_3
 		}
 		set_country_flag = SOV_merge_tank_astrov_1_flag
 		swap_ideas = {
@@ -4130,7 +4130,7 @@ SOV_upgrade_appropriate_tank_designer_1_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_astrov_design_bureau_2_3
+			always = no # BN_MISSING_IDEA: SOV_astrov_design_bureau_2_3
 		}
 		set_country_flag = SOV_merge_tank_astrov_1_flag
 		swap_ideas = {
@@ -4142,7 +4142,7 @@ SOV_upgrade_appropriate_tank_designer_1_effect = {
 	#OKMO
 	else_if = {
 		limit = {
-			has_idea = SOV_okmo
+			always = no # BN_MISSING_IDEA: SOV_okmo
 		}
 		set_country_flag = SOV_merge_tank_okmo_1_flag
 		swap_ideas = {
@@ -4152,7 +4152,7 @@ SOV_upgrade_appropriate_tank_designer_1_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_okmo_2
+			always = no # BN_MISSING_IDEA: SOV_okmo_2
 		}
 		set_country_flag = SOV_merge_tank_okmo_1_flag
 		swap_ideas = {
@@ -4162,7 +4162,7 @@ SOV_upgrade_appropriate_tank_designer_1_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_okmo_3
+			always = no # BN_MISSING_IDEA: SOV_okmo_3
 		}
 		set_country_flag = SOV_merge_tank_okmo_1_flag
 		swap_ideas = {
@@ -4172,7 +4172,7 @@ SOV_upgrade_appropriate_tank_designer_1_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_okmo_2_3
+			always = no # BN_MISSING_IDEA: SOV_okmo_2_3
 		}
 		set_country_flag = SOV_merge_tank_okmo_1_flag
 		swap_ideas = {
@@ -4184,7 +4184,7 @@ SOV_upgrade_appropriate_tank_designer_1_effect = {
 	#mytishchy
 	else_if = {
 		limit = {
-			has_idea = SOV_mytishchy_machine_building_plant
+			always = no # BN_MISSING_IDEA: SOV_mytishchy_machine_building_plant
 		}
 		set_country_flag = SOV_merge_tank_mytishchy_1_flag
 		swap_ideas = {
@@ -4194,7 +4194,7 @@ SOV_upgrade_appropriate_tank_designer_1_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_mytishchy_machine_building_plant_2
+			always = no # BN_MISSING_IDEA: SOV_mytishchy_machine_building_plant_2
 		}
 		set_country_flag = SOV_merge_tank_mytishchy_1_flag
 		swap_ideas = {
@@ -4204,7 +4204,7 @@ SOV_upgrade_appropriate_tank_designer_1_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_mytishchy_machine_building_plant_3
+			always = no # BN_MISSING_IDEA: SOV_mytishchy_machine_building_plant_3
 		}
 		set_country_flag = SOV_merge_tank_mytishchy_1_flag
 		swap_ideas = {
@@ -4214,7 +4214,7 @@ SOV_upgrade_appropriate_tank_designer_1_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_mytishchy_machine_building_plant_2_3
+			always = no # BN_MISSING_IDEA: SOV_mytishchy_machine_building_plant_2_3
 		}
 		set_country_flag = SOV_merge_tank_mytishchy_1_flag
 		swap_ideas = {
@@ -4226,7 +4226,7 @@ SOV_upgrade_appropriate_tank_designer_1_effect = {
 	#KIROV
 	else_if = {
 		limit = {
-			has_idea = SOV_kirov
+			always = no # BN_MISSING_IDEA: SOV_kirov
 		}
 		set_country_flag = SOV_merge_tank_kirov_1_flag
 		swap_ideas = {
@@ -4236,7 +4236,7 @@ SOV_upgrade_appropriate_tank_designer_1_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_kirov_2
+			always = no # BN_MISSING_IDEA: SOV_kirov_2
 		}
 		set_country_flag = SOV_merge_tank_kirov_1_flag
 		swap_ideas = {
@@ -4246,7 +4246,7 @@ SOV_upgrade_appropriate_tank_designer_1_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_kirov_3
+			always = no # BN_MISSING_IDEA: SOV_kirov_3
 		}
 		set_country_flag = SOV_merge_tank_kirov_1_flag
 		swap_ideas = {
@@ -4256,7 +4256,7 @@ SOV_upgrade_appropriate_tank_designer_1_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_kirov_2_3
+			always = no # BN_MISSING_IDEA: SOV_kirov_2_3
 		}
 		set_country_flag = SOV_merge_tank_kirov_1_flag
 		swap_ideas = {
@@ -4279,7 +4279,7 @@ SOV_upgrade_appropriate_tank_designer_2_effect = {
 	#MOROZOV
 	if = {
 		limit = {
-			has_idea = SOV_morozov_design_bureau
+			always = no # BN_MISSING_IDEA: SOV_morozov_design_bureau
 		}
 		set_country_flag = SOV_merge_tank_morozov_2_flag
 		swap_ideas = {
@@ -4289,7 +4289,7 @@ SOV_upgrade_appropriate_tank_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_morozov_design_bureau_1
+			always = no # BN_MISSING_IDEA: SOV_morozov_design_bureau_1
 		}
 		set_country_flag = SOV_merge_tank_morozov_2_flag
 		swap_ideas = {
@@ -4299,7 +4299,7 @@ SOV_upgrade_appropriate_tank_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_morozov_design_bureau_3
+			always = no # BN_MISSING_IDEA: SOV_morozov_design_bureau_3
 		}
 		set_country_flag = SOV_merge_tank_morozov_2_flag
 		swap_ideas = {
@@ -4309,7 +4309,7 @@ SOV_upgrade_appropriate_tank_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_morozov_design_bureau_1_3
+			always = no # BN_MISSING_IDEA: SOV_morozov_design_bureau_1_3
 		}
 		set_country_flag = SOV_merge_tank_morozov_2_flag
 		swap_ideas = {
@@ -4321,7 +4321,7 @@ SOV_upgrade_appropriate_tank_designer_2_effect = {
 	#ASTROV
 	else_if = {
 		limit = {
-			has_idea = SOV_astrov_design_bureau
+			always = no # BN_MISSING_IDEA: SOV_astrov_design_bureau
 		}
 		set_country_flag = SOV_merge_tank_astrov_2_flag
 		swap_ideas = {
@@ -4331,7 +4331,7 @@ SOV_upgrade_appropriate_tank_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_astrov_design_bureau_1
+			always = no # BN_MISSING_IDEA: SOV_astrov_design_bureau_1
 		}
 		set_country_flag = SOV_merge_tank_astrov_2_flag
 		swap_ideas = {
@@ -4341,7 +4341,7 @@ SOV_upgrade_appropriate_tank_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_astrov_design_bureau_3
+			always = no # BN_MISSING_IDEA: SOV_astrov_design_bureau_3
 		}
 		set_country_flag = SOV_merge_tank_astrov_2_flag
 		swap_ideas = {
@@ -4351,7 +4351,7 @@ SOV_upgrade_appropriate_tank_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_astrov_design_bureau_1_3
+			always = no # BN_MISSING_IDEA: SOV_astrov_design_bureau_1_3
 		}
 		set_country_flag = SOV_merge_tank_astrov_2_flag
 		swap_ideas = {
@@ -4363,7 +4363,7 @@ SOV_upgrade_appropriate_tank_designer_2_effect = {
 	#OKMO
 	else_if = {
 		limit = {
-			has_idea = SOV_okmo
+			always = no # BN_MISSING_IDEA: SOV_okmo
 		}
 		set_country_flag = SOV_merge_tank_okmo_2_flag
 		swap_ideas = {
@@ -4373,7 +4373,7 @@ SOV_upgrade_appropriate_tank_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_okmo_1
+			always = no # BN_MISSING_IDEA: SOV_okmo_1
 		}
 		set_country_flag = SOV_merge_tank_okmo_2_flag
 		swap_ideas = {
@@ -4383,7 +4383,7 @@ SOV_upgrade_appropriate_tank_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_okmo_3
+			always = no # BN_MISSING_IDEA: SOV_okmo_3
 		}
 		set_country_flag = SOV_merge_tank_okmo_2_flag
 		swap_ideas = {
@@ -4393,7 +4393,7 @@ SOV_upgrade_appropriate_tank_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_okmo_1_3
+			always = no # BN_MISSING_IDEA: SOV_okmo_1_3
 		}
 		set_country_flag = SOV_merge_tank_okmo_2_flag
 		swap_ideas = {
@@ -4405,7 +4405,7 @@ SOV_upgrade_appropriate_tank_designer_2_effect = {
 	#mytishchy
 	else_if = {
 		limit = {
-			has_idea = SOV_mytishchy_machine_building_plant
+			always = no # BN_MISSING_IDEA: SOV_mytishchy_machine_building_plant
 		}
 		set_country_flag = SOV_merge_tank_mytishchy_2_flag
 		swap_ideas = {
@@ -4415,7 +4415,7 @@ SOV_upgrade_appropriate_tank_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_mytishchy_machine_building_plant_1
+			always = no # BN_MISSING_IDEA: SOV_mytishchy_machine_building_plant_1
 		}
 		set_country_flag = SOV_merge_tank_mytishchy_2_flag
 		swap_ideas = {
@@ -4425,7 +4425,7 @@ SOV_upgrade_appropriate_tank_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_mytishchy_machine_building_plant_3
+			always = no # BN_MISSING_IDEA: SOV_mytishchy_machine_building_plant_3
 		}
 		set_country_flag = SOV_merge_tank_mytishchy_2_flag
 		swap_ideas = {
@@ -4435,7 +4435,7 @@ SOV_upgrade_appropriate_tank_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_mytishchy_machine_building_plant_1_3
+			always = no # BN_MISSING_IDEA: SOV_mytishchy_machine_building_plant_1_3
 		}
 		set_country_flag = SOV_merge_tank_mytishchy_2_flag
 		swap_ideas = {
@@ -4447,7 +4447,7 @@ SOV_upgrade_appropriate_tank_designer_2_effect = {
 	#KIROV
 	else_if = {
 		limit = {
-			has_idea = SOV_kirov
+			always = no # BN_MISSING_IDEA: SOV_kirov
 		}
 		set_country_flag = SOV_merge_tank_kirov_2_flag
 		swap_ideas = {
@@ -4457,7 +4457,7 @@ SOV_upgrade_appropriate_tank_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_kirov_1
+			always = no # BN_MISSING_IDEA: SOV_kirov_1
 		}
 		set_country_flag = SOV_merge_tank_kirov_2_flag
 		swap_ideas = {
@@ -4467,7 +4467,7 @@ SOV_upgrade_appropriate_tank_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_kirov_3
+			always = no # BN_MISSING_IDEA: SOV_kirov_3
 		}
 		set_country_flag = SOV_merge_tank_kirov_2_flag
 		swap_ideas = {
@@ -4477,7 +4477,7 @@ SOV_upgrade_appropriate_tank_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_kirov_1_3
+			always = no # BN_MISSING_IDEA: SOV_kirov_1_3
 		}
 		set_country_flag = SOV_merge_tank_kirov_2_flag
 		swap_ideas = {
@@ -4500,7 +4500,7 @@ SOV_upgrade_appropriate_tank_designer_3_effect = {
 	#MOROZOV
 	if = {
 		limit = {
-			has_idea = SOV_morozov_design_bureau
+			always = no # BN_MISSING_IDEA: SOV_morozov_design_bureau
 		}
 		set_country_flag = SOV_merge_tank_morozov_3_flag
 		swap_ideas = {
@@ -4510,7 +4510,7 @@ SOV_upgrade_appropriate_tank_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_morozov_design_bureau_1
+			always = no # BN_MISSING_IDEA: SOV_morozov_design_bureau_1
 		}
 		set_country_flag = SOV_merge_tank_morozov_3_flag
 		swap_ideas = {
@@ -4520,7 +4520,7 @@ SOV_upgrade_appropriate_tank_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_morozov_design_bureau_2
+			always = no # BN_MISSING_IDEA: SOV_morozov_design_bureau_2
 		}
 		set_country_flag = SOV_merge_tank_morozov_3_flag
 		swap_ideas = {
@@ -4530,7 +4530,7 @@ SOV_upgrade_appropriate_tank_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_morozov_design_bureau_1_2
+			always = no # BN_MISSING_IDEA: SOV_morozov_design_bureau_1_2
 		}
 		set_country_flag = SOV_merge_tank_morozov_3_flag
 		swap_ideas = {
@@ -4542,7 +4542,7 @@ SOV_upgrade_appropriate_tank_designer_3_effect = {
 	#ASTROV
 	else_if = {
 		limit = {
-			has_idea = SOV_astrov_design_bureau
+			always = no # BN_MISSING_IDEA: SOV_astrov_design_bureau
 		}
 		set_country_flag = SOV_merge_tank_astrov_3_flag
 		swap_ideas = {
@@ -4552,7 +4552,7 @@ SOV_upgrade_appropriate_tank_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_astrov_design_bureau_1
+			always = no # BN_MISSING_IDEA: SOV_astrov_design_bureau_1
 		}
 		set_country_flag = SOV_merge_tank_astrov_3_flag
 		swap_ideas = {
@@ -4562,7 +4562,7 @@ SOV_upgrade_appropriate_tank_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_astrov_design_bureau_2
+			always = no # BN_MISSING_IDEA: SOV_astrov_design_bureau_2
 		}
 		set_country_flag = SOV_merge_tank_astrov_3_flag
 		swap_ideas = {
@@ -4572,7 +4572,7 @@ SOV_upgrade_appropriate_tank_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_astrov_design_bureau_1_2
+			always = no # BN_MISSING_IDEA: SOV_astrov_design_bureau_1_2
 		}
 		set_country_flag = SOV_merge_tank_astrov_3_flag
 		swap_ideas = {
@@ -4584,7 +4584,7 @@ SOV_upgrade_appropriate_tank_designer_3_effect = {
 	#OKMO
 	else_if = {
 		limit = {
-			has_idea = SOV_okmo
+			always = no # BN_MISSING_IDEA: SOV_okmo
 		}
 		set_country_flag = SOV_merge_tank_okmo_3_flag
 		swap_ideas = {
@@ -4594,7 +4594,7 @@ SOV_upgrade_appropriate_tank_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_okmo_1
+			always = no # BN_MISSING_IDEA: SOV_okmo_1
 		}
 		set_country_flag = SOV_merge_tank_okmo_3_flag
 		swap_ideas = {
@@ -4604,7 +4604,7 @@ SOV_upgrade_appropriate_tank_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_okmo_2
+			always = no # BN_MISSING_IDEA: SOV_okmo_2
 		}
 		set_country_flag = SOV_merge_tank_okmo_3_flag
 		swap_ideas = {
@@ -4614,7 +4614,7 @@ SOV_upgrade_appropriate_tank_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_okmo_1_2
+			always = no # BN_MISSING_IDEA: SOV_okmo_1_2
 		}
 		set_country_flag = SOV_merge_tank_okmo_3_flag
 		swap_ideas = {
@@ -4626,7 +4626,7 @@ SOV_upgrade_appropriate_tank_designer_3_effect = {
 	#mytishchy
 	else_if = {
 		limit = {
-			has_idea = SOV_mytishchy_machine_building_plant
+			always = no # BN_MISSING_IDEA: SOV_mytishchy_machine_building_plant
 		}
 		set_country_flag = SOV_merge_tank_mytishchy_3_flag
 		swap_ideas = {
@@ -4636,7 +4636,7 @@ SOV_upgrade_appropriate_tank_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_mytishchy_machine_building_plant_1
+			always = no # BN_MISSING_IDEA: SOV_mytishchy_machine_building_plant_1
 		}
 		set_country_flag = SOV_merge_tank_mytishchy_3_flag
 		swap_ideas = {
@@ -4646,7 +4646,7 @@ SOV_upgrade_appropriate_tank_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_mytishchy_machine_building_plant_2
+			always = no # BN_MISSING_IDEA: SOV_mytishchy_machine_building_plant_2
 		}
 		set_country_flag = SOV_merge_tank_mytishchy_3_flag
 		swap_ideas = {
@@ -4656,7 +4656,7 @@ SOV_upgrade_appropriate_tank_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_mytishchy_machine_building_plant_1_2
+			always = no # BN_MISSING_IDEA: SOV_mytishchy_machine_building_plant_1_2
 		}
 		set_country_flag = SOV_merge_tank_mytishchy_3_flag
 		swap_ideas = {
@@ -4668,7 +4668,7 @@ SOV_upgrade_appropriate_tank_designer_3_effect = {
 	#KIROV
 	else_if = {
 		limit = {
-			has_idea = SOV_kirov
+			always = no # BN_MISSING_IDEA: SOV_kirov
 		}
 		set_country_flag = SOV_merge_tank_kirov_3_flag
 		swap_ideas = {
@@ -4678,7 +4678,7 @@ SOV_upgrade_appropriate_tank_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_kirov_1
+			always = no # BN_MISSING_IDEA: SOV_kirov_1
 		}
 		set_country_flag = SOV_merge_tank_kirov_3_flag
 		swap_ideas = {
@@ -4688,7 +4688,7 @@ SOV_upgrade_appropriate_tank_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_kirov_2
+			always = no # BN_MISSING_IDEA: SOV_kirov_2
 		}
 		set_country_flag = SOV_merge_tank_kirov_3_flag
 		swap_ideas = {
@@ -4698,7 +4698,7 @@ SOV_upgrade_appropriate_tank_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_kirov_1_2
+			always = no # BN_MISSING_IDEA: SOV_kirov_1_2
 		}
 		set_country_flag = SOV_merge_tank_kirov_3_flag
 		swap_ideas = {
@@ -4730,7 +4730,7 @@ SOV_upgrade_appropriate_ship_designer_1_baltic_effect = {
 	#NEVSKOYE DESIGN BUREAU
 	if = {
 		limit = {
-			has_idea = SOV_nevskoye_design_bureau
+			always = no # BN_MISSING_IDEA: SOV_nevskoye_design_bureau
 		}
 		set_country_flag = SOV_merge_ship_nevskoye_design_bureau_1_flag
 		swap_ideas = {
@@ -4740,7 +4740,7 @@ SOV_upgrade_appropriate_ship_designer_1_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_nevskoye_design_bureau_2
+			always = no # BN_MISSING_IDEA: SOV_nevskoye_design_bureau_2
 		}
 		set_country_flag = SOV_merge_ship_nevskoye_design_bureau_1_flag
 		swap_ideas = {
@@ -4750,7 +4750,7 @@ SOV_upgrade_appropriate_ship_designer_1_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_nevskoye_design_bureau_3
+			always = no # BN_MISSING_IDEA: SOV_nevskoye_design_bureau_3
 		}
 		set_country_flag = SOV_merge_ship_nevskoye_design_bureau_1_flag
 		swap_ideas = {
@@ -4760,7 +4760,7 @@ SOV_upgrade_appropriate_ship_designer_1_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_nevskoye_design_bureau_4
+			always = no # BN_MISSING_IDEA: SOV_nevskoye_design_bureau_4
 		}
 		set_country_flag = SOV_merge_ship_nevskoye_design_bureau_1_flag
 		swap_ideas = {
@@ -4770,7 +4770,7 @@ SOV_upgrade_appropriate_ship_designer_1_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_nevskoye_design_bureau_2_4
+			always = no # BN_MISSING_IDEA: SOV_nevskoye_design_bureau_2_4
 		}
 		set_country_flag = SOV_merge_ship_nevskoye_design_bureau_1_flag
 		swap_ideas = {
@@ -4780,7 +4780,7 @@ SOV_upgrade_appropriate_ship_designer_1_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_nevskoye_design_bureau_3_4
+			always = no # BN_MISSING_IDEA: SOV_nevskoye_design_bureau_3_4
 		}
 		set_country_flag = SOV_merge_ship_nevskoye_design_bureau_1_flag
 		swap_ideas = {
@@ -4792,7 +4792,7 @@ SOV_upgrade_appropriate_ship_designer_1_baltic_effect = {
 	#RUBIN DESIGN BUREAU
 	else_if = {
 		limit = {
-			has_idea = SOV_rubin_design_bureau
+			always = no # BN_MISSING_IDEA: SOV_rubin_design_bureau
 		}
 		set_country_flag = SOV_merge_ship_rubin_design_bureau_1_flag
 		swap_ideas = {
@@ -4802,7 +4802,7 @@ SOV_upgrade_appropriate_ship_designer_1_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_rubin_design_bureau_2
+			always = no # BN_MISSING_IDEA: SOV_rubin_design_bureau_2
 		}
 		set_country_flag = SOV_merge_ship_rubin_design_bureau_1_flag
 		swap_ideas = {
@@ -4812,7 +4812,7 @@ SOV_upgrade_appropriate_ship_designer_1_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_rubin_design_bureau_3
+			always = no # BN_MISSING_IDEA: SOV_rubin_design_bureau_3
 		}
 		set_country_flag = SOV_merge_ship_rubin_design_bureau_1_flag
 		swap_ideas = {
@@ -4822,7 +4822,7 @@ SOV_upgrade_appropriate_ship_designer_1_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_rubin_design_bureau_4
+			always = no # BN_MISSING_IDEA: SOV_rubin_design_bureau_4
 		}
 		set_country_flag = SOV_merge_ship_rubin_design_bureau_1_flag
 		swap_ideas = {
@@ -4832,7 +4832,7 @@ SOV_upgrade_appropriate_ship_designer_1_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_rubin_design_bureau_2_4
+			always = no # BN_MISSING_IDEA: SOV_rubin_design_bureau_2_4
 		}
 		set_country_flag = SOV_merge_ship_rubin_design_bureau_1_flag
 		swap_ideas = {
@@ -4842,7 +4842,7 @@ SOV_upgrade_appropriate_ship_designer_1_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_rubin_design_bureau_3_4
+			always = no # BN_MISSING_IDEA: SOV_rubin_design_bureau_3_4
 		}
 		set_country_flag = SOV_merge_ship_rubin_design_bureau_1_flag
 		swap_ideas = {
@@ -4865,7 +4865,7 @@ SOV_upgrade_appropriate_ship_designer_2_baltic_effect = {
 	#NEVSKOYE DESIGN BUREAU
 	if = {
 		limit = {
-			has_idea = SOV_nevskoye_design_bureau
+			always = no # BN_MISSING_IDEA: SOV_nevskoye_design_bureau
 		}
 		set_country_flag = SOV_merge_ship_nevskoye_design_bureau_2_flag
 		swap_ideas = {
@@ -4875,7 +4875,7 @@ SOV_upgrade_appropriate_ship_designer_2_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_nevskoye_design_bureau_1
+			always = no # BN_MISSING_IDEA: SOV_nevskoye_design_bureau_1
 		}
 		set_country_flag = SOV_merge_ship_nevskoye_design_bureau_2_flag
 		swap_ideas = {
@@ -4885,7 +4885,7 @@ SOV_upgrade_appropriate_ship_designer_2_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_nevskoye_design_bureau_4
+			always = no # BN_MISSING_IDEA: SOV_nevskoye_design_bureau_4
 		}
 		set_country_flag = SOV_merge_ship_nevskoye_design_bureau_2_flag
 		swap_ideas = {
@@ -4895,7 +4895,7 @@ SOV_upgrade_appropriate_ship_designer_2_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_nevskoye_design_bureau_1_4
+			always = no # BN_MISSING_IDEA: SOV_nevskoye_design_bureau_1_4
 		}
 		set_country_flag = SOV_merge_ship_nevskoye_design_bureau_2_flag
 		swap_ideas = {
@@ -4907,7 +4907,7 @@ SOV_upgrade_appropriate_ship_designer_2_baltic_effect = {
 	#RUBIN DESIGN BUREAU
 	else_if = {
 		limit = {
-			has_idea = SOV_rubin_design_bureau
+			always = no # BN_MISSING_IDEA: SOV_rubin_design_bureau
 		}
 		set_country_flag = SOV_merge_ship_rubin_design_bureau_2_flag
 		swap_ideas = {
@@ -4917,7 +4917,7 @@ SOV_upgrade_appropriate_ship_designer_2_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_rubin_design_bureau_1
+			always = no # BN_MISSING_IDEA: SOV_rubin_design_bureau_1
 		}
 		set_country_flag = SOV_merge_ship_rubin_design_bureau_2_flag
 		swap_ideas = {
@@ -4927,7 +4927,7 @@ SOV_upgrade_appropriate_ship_designer_2_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_rubin_design_bureau_4
+			always = no # BN_MISSING_IDEA: SOV_rubin_design_bureau_4
 		}
 		set_country_flag = SOV_merge_ship_rubin_design_bureau_2_flag
 		swap_ideas = {
@@ -4937,7 +4937,7 @@ SOV_upgrade_appropriate_ship_designer_2_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_rubin_design_bureau_1_4
+			always = no # BN_MISSING_IDEA: SOV_rubin_design_bureau_1_4
 		}
 		set_country_flag = SOV_merge_ship_rubin_design_bureau_2_flag
 		swap_ideas = {
@@ -4959,7 +4959,7 @@ SOV_upgrade_appropriate_ship_designer_3_baltic_effect = {
 	#NEVSKOYE DESIGN BUREAU
 	if = {
 		limit = {
-			has_idea = SOV_nevskoye_design_bureau
+			always = no # BN_MISSING_IDEA: SOV_nevskoye_design_bureau
 		}
 		set_country_flag = SOV_merge_ship_nevskoye_design_bureau_3_flag
 		swap_ideas = {
@@ -4969,7 +4969,7 @@ SOV_upgrade_appropriate_ship_designer_3_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_nevskoye_design_bureau_1
+			always = no # BN_MISSING_IDEA: SOV_nevskoye_design_bureau_1
 		}
 		set_country_flag = SOV_merge_ship_nevskoye_design_bureau_3_flag
 		swap_ideas = {
@@ -4979,7 +4979,7 @@ SOV_upgrade_appropriate_ship_designer_3_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_nevskoye_design_bureau_4
+			always = no # BN_MISSING_IDEA: SOV_nevskoye_design_bureau_4
 		}
 		set_country_flag = SOV_merge_ship_nevskoye_design_bureau_3_flag
 		swap_ideas = {
@@ -4989,7 +4989,7 @@ SOV_upgrade_appropriate_ship_designer_3_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_nevskoye_design_bureau_1_4
+			always = no # BN_MISSING_IDEA: SOV_nevskoye_design_bureau_1_4
 		}
 		set_country_flag = SOV_merge_ship_nevskoye_design_bureau_3_flag
 		swap_ideas = {
@@ -5001,7 +5001,7 @@ SOV_upgrade_appropriate_ship_designer_3_baltic_effect = {
 	#RUBIN DESIGN BUREAU
 	else_if = {
 		limit = {
-			has_idea = SOV_rubin_design_bureau
+			always = no # BN_MISSING_IDEA: SOV_rubin_design_bureau
 		}
 		set_country_flag = SOV_merge_ship_rubin_design_bureau_3_flag
 		swap_ideas = {
@@ -5011,7 +5011,7 @@ SOV_upgrade_appropriate_ship_designer_3_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_rubin_design_bureau_1
+			always = no # BN_MISSING_IDEA: SOV_rubin_design_bureau_1
 		}
 		set_country_flag = SOV_merge_ship_rubin_design_bureau_3_flag
 		swap_ideas = {
@@ -5021,7 +5021,7 @@ SOV_upgrade_appropriate_ship_designer_3_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_rubin_design_bureau_4
+			always = no # BN_MISSING_IDEA: SOV_rubin_design_bureau_4
 		}
 		set_country_flag = SOV_merge_ship_rubin_design_bureau_3_flag
 		swap_ideas = {
@@ -5031,7 +5031,7 @@ SOV_upgrade_appropriate_ship_designer_3_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_rubin_design_bureau_1_4
+			always = no # BN_MISSING_IDEA: SOV_rubin_design_bureau_1_4
 		}
 		set_country_flag = SOV_merge_ship_rubin_design_bureau_3_flag
 		swap_ideas = {
@@ -5054,7 +5054,7 @@ SOV_upgrade_appropriate_ship_designer_4_baltic_effect = {
 	#NEVSKOYE DESIGN BUREAU
 	if = {
 		limit = {
-			has_idea = SOV_nevskoye_design_bureau
+			always = no # BN_MISSING_IDEA: SOV_nevskoye_design_bureau
 		}
 		set_country_flag = SOV_merge_ship_nevskoye_design_bureau_4_flag
 		swap_ideas = {
@@ -5064,7 +5064,7 @@ SOV_upgrade_appropriate_ship_designer_4_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_nevskoye_design_bureau_1
+			always = no # BN_MISSING_IDEA: SOV_nevskoye_design_bureau_1
 		}
 		set_country_flag = SOV_merge_ship_nevskoye_design_bureau_4_flag
 		swap_ideas = {
@@ -5074,7 +5074,7 @@ SOV_upgrade_appropriate_ship_designer_4_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_nevskoye_design_bureau_2
+			always = no # BN_MISSING_IDEA: SOV_nevskoye_design_bureau_2
 		}
 		set_country_flag = SOV_merge_ship_nevskoye_design_bureau_4_flag
 		swap_ideas = {
@@ -5084,7 +5084,7 @@ SOV_upgrade_appropriate_ship_designer_4_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_nevskoye_design_bureau_3
+			always = no # BN_MISSING_IDEA: SOV_nevskoye_design_bureau_3
 		}
 		set_country_flag = SOV_merge_ship_nevskoye_design_bureau_4_flag
 		swap_ideas = {
@@ -5094,7 +5094,7 @@ SOV_upgrade_appropriate_ship_designer_4_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_nevskoye_design_bureau_1_2
+			always = no # BN_MISSING_IDEA: SOV_nevskoye_design_bureau_1_2
 		}
 		set_country_flag = SOV_merge_ship_nevskoye_design_bureau_4_flag
 		swap_ideas = {
@@ -5104,7 +5104,7 @@ SOV_upgrade_appropriate_ship_designer_4_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_nevskoye_design_bureau_1_3
+			always = no # BN_MISSING_IDEA: SOV_nevskoye_design_bureau_1_3
 		}
 		set_country_flag = SOV_merge_ship_nevskoye_design_bureau_4_flag
 		swap_ideas = {
@@ -5116,7 +5116,7 @@ SOV_upgrade_appropriate_ship_designer_4_baltic_effect = {
 	#RUBIN DESIGN BUREAU
 	else_if = {
 		limit = {
-			has_idea = SOV_rubin_design_bureau
+			always = no # BN_MISSING_IDEA: SOV_rubin_design_bureau
 		}
 		set_country_flag = SOV_merge_ship_rubin_design_bureau_4_flag
 		swap_ideas = {
@@ -5126,7 +5126,7 @@ SOV_upgrade_appropriate_ship_designer_4_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_rubin_design_bureau_1
+			always = no # BN_MISSING_IDEA: SOV_rubin_design_bureau_1
 		}
 		set_country_flag = SOV_merge_ship_rubin_design_bureau_4_flag
 		swap_ideas = {
@@ -5136,7 +5136,7 @@ SOV_upgrade_appropriate_ship_designer_4_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_rubin_design_bureau_2
+			always = no # BN_MISSING_IDEA: SOV_rubin_design_bureau_2
 		}
 		set_country_flag = SOV_merge_ship_rubin_design_bureau_4_flag
 		swap_ideas = {
@@ -5146,7 +5146,7 @@ SOV_upgrade_appropriate_ship_designer_4_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_rubin_design_bureau_3
+			always = no # BN_MISSING_IDEA: SOV_rubin_design_bureau_3
 		}
 		set_country_flag = SOV_merge_ship_rubin_design_bureau_4_flag
 		swap_ideas = {
@@ -5156,7 +5156,7 @@ SOV_upgrade_appropriate_ship_designer_4_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_rubin_design_bureau_1_2
+			always = no # BN_MISSING_IDEA: SOV_rubin_design_bureau_1_2
 		}
 		set_country_flag = SOV_merge_ship_rubin_design_bureau_4_flag
 		swap_ideas = {
@@ -5166,7 +5166,7 @@ SOV_upgrade_appropriate_ship_designer_4_baltic_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_rubin_design_bureau_1_3
+			always = no # BN_MISSING_IDEA: SOV_rubin_design_bureau_1_3
 		}
 		set_country_flag = SOV_merge_ship_rubin_design_bureau_4_flag
 		swap_ideas = {
@@ -5189,7 +5189,7 @@ SOV_upgrade_appropriate_ship_designer_1_black_sea_effect = {
 	#BLACK SEA SHIPYARD
 	if = {
 		limit = {
-			has_idea = SOV_black_sea_shipyard
+			always = no # BN_MISSING_IDEA: SOV_black_sea_shipyard
 		}
 		set_country_flag = SOV_merge_ship_black_sea_shipyard_1_flag
 		swap_ideas = {
@@ -5199,7 +5199,7 @@ SOV_upgrade_appropriate_ship_designer_1_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_black_sea_shipyard_2
+			always = no # BN_MISSING_IDEA: SOV_black_sea_shipyard_2
 		}
 		set_country_flag = SOV_merge_ship_black_sea_shipyard_1_flag
 		swap_ideas = {
@@ -5209,7 +5209,7 @@ SOV_upgrade_appropriate_ship_designer_1_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_black_sea_shipyard_3
+			always = no # BN_MISSING_IDEA: SOV_black_sea_shipyard_3
 		}
 		set_country_flag = SOV_merge_ship_black_sea_shipyard_1_flag
 		swap_ideas = {
@@ -5219,7 +5219,7 @@ SOV_upgrade_appropriate_ship_designer_1_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_black_sea_shipyard_4
+			always = no # BN_MISSING_IDEA: SOV_black_sea_shipyard_4
 		}
 		set_country_flag = SOV_merge_ship_black_sea_shipyard_1_flag
 		swap_ideas = {
@@ -5229,7 +5229,7 @@ SOV_upgrade_appropriate_ship_designer_1_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_black_sea_shipyard_2_4
+			always = no # BN_MISSING_IDEA: SOV_black_sea_shipyard_2_4
 		}
 		set_country_flag = SOV_merge_ship_black_sea_shipyard_1_flag
 		swap_ideas = {
@@ -5239,7 +5239,7 @@ SOV_upgrade_appropriate_ship_designer_1_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_black_sea_shipyard_3_4
+			always = no # BN_MISSING_IDEA: SOV_black_sea_shipyard_3_4
 		}
 		set_country_flag = SOV_merge_ship_black_sea_shipyard_1_flag
 		swap_ideas = {
@@ -5251,7 +5251,7 @@ SOV_upgrade_appropriate_ship_designer_1_black_sea_effect = {
 	#SEVASTOPOL MARINE PLANT
 	else_if = {
 		limit = {
-			has_idea = SOV_sevastopol_marine_plant
+			always = no # BN_MISSING_IDEA: SOV_sevastopol_marine_plant
 		}
 		set_country_flag = SOV_merge_ship_sevastopol_marine_plant_1_flag
 		swap_ideas = {
@@ -5261,7 +5261,7 @@ SOV_upgrade_appropriate_ship_designer_1_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_sevastopol_marine_plant_2
+			always = no # BN_MISSING_IDEA: SOV_sevastopol_marine_plant_2
 		}
 		set_country_flag = SOV_merge_ship_sevastopol_marine_plant_1_flag
 		swap_ideas = {
@@ -5271,7 +5271,7 @@ SOV_upgrade_appropriate_ship_designer_1_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_sevastopol_marine_plant_3
+			always = no # BN_MISSING_IDEA: SOV_sevastopol_marine_plant_3
 		}
 		set_country_flag = SOV_merge_ship_sevastopol_marine_plant_1_flag
 		swap_ideas = {
@@ -5281,7 +5281,7 @@ SOV_upgrade_appropriate_ship_designer_1_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_sevastopol_marine_plant_4
+			always = no # BN_MISSING_IDEA: SOV_sevastopol_marine_plant_4
 		}
 		set_country_flag = SOV_merge_ship_sevastopol_marine_plant_1_flag
 		swap_ideas = {
@@ -5291,7 +5291,7 @@ SOV_upgrade_appropriate_ship_designer_1_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_sevastopol_marine_plant_2_4
+			always = no # BN_MISSING_IDEA: SOV_sevastopol_marine_plant_2_4
 		}
 		set_country_flag = SOV_merge_ship_sevastopol_marine_plant_1_flag
 		swap_ideas = {
@@ -5301,7 +5301,7 @@ SOV_upgrade_appropriate_ship_designer_1_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_sevastopol_marine_plant_3_4
+			always = no # BN_MISSING_IDEA: SOV_sevastopol_marine_plant_3_4
 		}
 		set_country_flag = SOV_merge_ship_sevastopol_marine_plant_1_flag
 		swap_ideas = {
@@ -5324,7 +5324,7 @@ SOV_upgrade_appropriate_ship_designer_2_black_sea_effect = {
 	#BLACK SEA SHIPYARD
 	if = {
 		limit = {
-			has_idea = SOV_black_sea_shipyard
+			always = no # BN_MISSING_IDEA: SOV_black_sea_shipyard
 		}
 		set_country_flag = SOV_merge_ship_black_sea_shipyard_2_flag
 		swap_ideas = {
@@ -5334,7 +5334,7 @@ SOV_upgrade_appropriate_ship_designer_2_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_black_sea_shipyard_1
+			always = no # BN_MISSING_IDEA: SOV_black_sea_shipyard_1
 		}
 		set_country_flag = SOV_merge_ship_black_sea_shipyard_2_flag
 		swap_ideas = {
@@ -5344,7 +5344,7 @@ SOV_upgrade_appropriate_ship_designer_2_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_black_sea_shipyard_4
+			always = no # BN_MISSING_IDEA: SOV_black_sea_shipyard_4
 		}
 		set_country_flag = SOV_merge_ship_black_sea_shipyard_2_flag
 		swap_ideas = {
@@ -5354,7 +5354,7 @@ SOV_upgrade_appropriate_ship_designer_2_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_black_sea_shipyard_1_4
+			always = no # BN_MISSING_IDEA: SOV_black_sea_shipyard_1_4
 		}
 		set_country_flag = SOV_merge_ship_black_sea_shipyard_2_flag
 		swap_ideas = {
@@ -5366,7 +5366,7 @@ SOV_upgrade_appropriate_ship_designer_2_black_sea_effect = {
 	#SEVASTOPOL MARINE PLANT
 	else_if = {
 		limit = {
-			has_idea = SOV_sevastopol_marine_plant
+			always = no # BN_MISSING_IDEA: SOV_sevastopol_marine_plant
 		}
 		set_country_flag = SOV_merge_ship_sevastopol_marine_plant_2_flag
 		swap_ideas = {
@@ -5376,7 +5376,7 @@ SOV_upgrade_appropriate_ship_designer_2_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_sevastopol_marine_plant_1
+			always = no # BN_MISSING_IDEA: SOV_sevastopol_marine_plant_1
 		}
 		set_country_flag = SOV_merge_ship_sevastopol_marine_plant_2_flag
 		swap_ideas = {
@@ -5386,7 +5386,7 @@ SOV_upgrade_appropriate_ship_designer_2_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_sevastopol_marine_plant_4
+			always = no # BN_MISSING_IDEA: SOV_sevastopol_marine_plant_4
 		}
 		set_country_flag = SOV_merge_ship_sevastopol_marine_plant_2_flag
 		swap_ideas = {
@@ -5396,7 +5396,7 @@ SOV_upgrade_appropriate_ship_designer_2_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_sevastopol_marine_plant_1_4
+			always = no # BN_MISSING_IDEA: SOV_sevastopol_marine_plant_1_4
 		}
 		set_country_flag = SOV_merge_ship_sevastopol_marine_plant_2_flag
 		swap_ideas = {
@@ -5419,7 +5419,7 @@ SOV_upgrade_appropriate_ship_designer_3_black_sea_effect = {
 	#BLACK SEA SHIPYARD
 	if = {
 		limit = {
-			has_idea = SOV_black_sea_shipyard
+			always = no # BN_MISSING_IDEA: SOV_black_sea_shipyard
 		}
 		set_country_flag = SOV_merge_ship_black_sea_shipyard_3_flag
 		swap_ideas = {
@@ -5429,7 +5429,7 @@ SOV_upgrade_appropriate_ship_designer_3_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_black_sea_shipyard_1
+			always = no # BN_MISSING_IDEA: SOV_black_sea_shipyard_1
 		}
 		set_country_flag = SOV_merge_ship_black_sea_shipyard_3_flag
 		swap_ideas = {
@@ -5439,7 +5439,7 @@ SOV_upgrade_appropriate_ship_designer_3_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_black_sea_shipyard_4
+			always = no # BN_MISSING_IDEA: SOV_black_sea_shipyard_4
 		}
 		set_country_flag = SOV_merge_ship_black_sea_shipyard_3_flag
 		swap_ideas = {
@@ -5449,7 +5449,7 @@ SOV_upgrade_appropriate_ship_designer_3_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_black_sea_shipyard_1_4
+			always = no # BN_MISSING_IDEA: SOV_black_sea_shipyard_1_4
 		}
 		set_country_flag = SOV_merge_ship_black_sea_shipyard_3_flag
 		swap_ideas = {
@@ -5461,7 +5461,7 @@ SOV_upgrade_appropriate_ship_designer_3_black_sea_effect = {
 	#SEVASTOPOL MARINE PLANT
 	else_if = {
 		limit = {
-			has_idea = SOV_sevastopol_marine_plant
+			always = no # BN_MISSING_IDEA: SOV_sevastopol_marine_plant
 		}
 		set_country_flag = SOV_merge_ship_sevastopol_marine_plant_3_flag
 		swap_ideas = {
@@ -5471,7 +5471,7 @@ SOV_upgrade_appropriate_ship_designer_3_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_sevastopol_marine_plant_1
+			always = no # BN_MISSING_IDEA: SOV_sevastopol_marine_plant_1
 		}
 		set_country_flag = SOV_merge_ship_sevastopol_marine_plant_3_flag
 		swap_ideas = {
@@ -5481,7 +5481,7 @@ SOV_upgrade_appropriate_ship_designer_3_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_sevastopol_marine_plant_4
+			always = no # BN_MISSING_IDEA: SOV_sevastopol_marine_plant_4
 		}
 		set_country_flag = SOV_merge_ship_sevastopol_marine_plant_3_flag
 		swap_ideas = {
@@ -5491,7 +5491,7 @@ SOV_upgrade_appropriate_ship_designer_3_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_sevastopol_marine_plant_1_4
+			always = no # BN_MISSING_IDEA: SOV_sevastopol_marine_plant_1_4
 		}
 		set_country_flag = SOV_merge_ship_sevastopol_marine_plant_3_flag
 		swap_ideas = {
@@ -5514,7 +5514,7 @@ SOV_upgrade_appropriate_ship_designer_4_black_sea_effect = {
 	#BLACK SEA SHIPYARD
 	if = {
 		limit = {
-			has_idea = SOV_black_sea_shipyard
+			always = no # BN_MISSING_IDEA: SOV_black_sea_shipyard
 		}
 		set_country_flag = SOV_merge_ship_black_sea_shipyard_4_flag
 		swap_ideas = {
@@ -5524,7 +5524,7 @@ SOV_upgrade_appropriate_ship_designer_4_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_black_sea_shipyard_1
+			always = no # BN_MISSING_IDEA: SOV_black_sea_shipyard_1
 		}
 		set_country_flag = SOV_merge_ship_black_sea_shipyard_4_flag
 		swap_ideas = {
@@ -5534,7 +5534,7 @@ SOV_upgrade_appropriate_ship_designer_4_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_black_sea_shipyard_2
+			always = no # BN_MISSING_IDEA: SOV_black_sea_shipyard_2
 		}
 		set_country_flag = SOV_merge_ship_black_sea_shipyard_4_flag
 		swap_ideas = {
@@ -5544,7 +5544,7 @@ SOV_upgrade_appropriate_ship_designer_4_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_black_sea_shipyard_3
+			always = no # BN_MISSING_IDEA: SOV_black_sea_shipyard_3
 		}
 		set_country_flag = SOV_merge_ship_black_sea_shipyard_4_flag
 		swap_ideas = {
@@ -5554,7 +5554,7 @@ SOV_upgrade_appropriate_ship_designer_4_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_black_sea_shipyard_1_2
+			always = no # BN_MISSING_IDEA: SOV_black_sea_shipyard_1_2
 		}
 		set_country_flag = SOV_merge_ship_black_sea_shipyard_4_flag
 		swap_ideas = {
@@ -5564,7 +5564,7 @@ SOV_upgrade_appropriate_ship_designer_4_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_black_sea_shipyard_1_3
+			always = no # BN_MISSING_IDEA: SOV_black_sea_shipyard_1_3
 		}
 		set_country_flag = SOV_merge_ship_black_sea_shipyard_4_flag
 		swap_ideas = {
@@ -5576,7 +5576,7 @@ SOV_upgrade_appropriate_ship_designer_4_black_sea_effect = {
 	#SEVASTOPOL MARINE PLANT
 	else_if = {
 		limit = {
-			has_idea = SOV_sevastopol_marine_plant
+			always = no # BN_MISSING_IDEA: SOV_sevastopol_marine_plant
 		}
 		set_country_flag = SOV_merge_ship_sevastopol_marine_plant_4_flag
 		swap_ideas = {
@@ -5586,7 +5586,7 @@ SOV_upgrade_appropriate_ship_designer_4_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_sevastopol_marine_plant_1
+			always = no # BN_MISSING_IDEA: SOV_sevastopol_marine_plant_1
 		}
 		set_country_flag = SOV_merge_ship_sevastopol_marine_plant_4_flag
 		swap_ideas = {
@@ -5596,7 +5596,7 @@ SOV_upgrade_appropriate_ship_designer_4_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_sevastopol_marine_plant_2
+			always = no # BN_MISSING_IDEA: SOV_sevastopol_marine_plant_2
 		}
 		set_country_flag = SOV_merge_ship_sevastopol_marine_plant_4_flag
 		swap_ideas = {
@@ -5606,7 +5606,7 @@ SOV_upgrade_appropriate_ship_designer_4_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_sevastopol_marine_plant_3
+			always = no # BN_MISSING_IDEA: SOV_sevastopol_marine_plant_3
 		}
 		set_country_flag = SOV_merge_ship_sevastopol_marine_plant_4_flag
 		swap_ideas = {
@@ -5616,7 +5616,7 @@ SOV_upgrade_appropriate_ship_designer_4_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_sevastopol_marine_plant_1_2
+			always = no # BN_MISSING_IDEA: SOV_sevastopol_marine_plant_1_2
 		}
 		set_country_flag = SOV_merge_ship_sevastopol_marine_plant_4_flag
 		swap_ideas = {
@@ -5626,7 +5626,7 @@ SOV_upgrade_appropriate_ship_designer_4_black_sea_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_sevastopol_marine_plant_1_3
+			always = no # BN_MISSING_IDEA: SOV_sevastopol_marine_plant_1_3
 		}
 		set_country_flag = SOV_merge_ship_sevastopol_marine_plant_4_flag
 		swap_ideas = {
@@ -5658,7 +5658,7 @@ SOV_upgrade_appropriate_aircraft_designer_1_effect = {
 	#MIG
 	if = {
 		limit = {
-			has_idea = SOV_mig_design_bureau
+			always = no # BN_MISSING_IDEA: SOV_mig_design_bureau
 		}
 		set_country_flag = SOV_merge_aircraft_mig_1_flag
 		swap_ideas = {
@@ -5668,7 +5668,7 @@ SOV_upgrade_appropriate_aircraft_designer_1_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_mig_design_bureau_2
+			always = no # BN_MISSING_IDEA: SOV_mig_design_bureau_2
 		}
 		set_country_flag = SOV_merge_aircraft_mig_1_flag
 		swap_ideas = {
@@ -5678,7 +5678,7 @@ SOV_upgrade_appropriate_aircraft_designer_1_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_mig_design_bureau_3
+			always = no # BN_MISSING_IDEA: SOV_mig_design_bureau_3
 		}
 		set_country_flag = SOV_merge_aircraft_mig_1_flag
 		swap_ideas = {
@@ -5688,7 +5688,7 @@ SOV_upgrade_appropriate_aircraft_designer_1_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_mig_design_bureau_2_3
+			always = no # BN_MISSING_IDEA: SOV_mig_design_bureau_2_3
 		}
 		set_country_flag = SOV_merge_aircraft_mig_1_flag
 		swap_ideas = {
@@ -5700,7 +5700,7 @@ SOV_upgrade_appropriate_aircraft_designer_1_effect = {
 	#ILYUSHIN
 	else_if = {
 		limit = {
-			has_idea = SOV_ilyushin_design_bureau
+			always = no # BN_MISSING_IDEA: SOV_ilyushin_design_bureau
 		}
 		set_country_flag = SOV_merge_aircraft_ilyushin_1_flag
 		swap_ideas = {
@@ -5710,7 +5710,7 @@ SOV_upgrade_appropriate_aircraft_designer_1_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_ilyushin_design_bureau_2
+			always = no # BN_MISSING_IDEA: SOV_ilyushin_design_bureau_2
 		}
 		set_country_flag = SOV_merge_aircraft_ilyushin_1_flag
 		swap_ideas = {
@@ -5720,7 +5720,7 @@ SOV_upgrade_appropriate_aircraft_designer_1_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_ilyushin_design_bureau_3
+			always = no # BN_MISSING_IDEA: SOV_ilyushin_design_bureau_3
 		}
 		set_country_flag = SOV_merge_aircraft_ilyushin_1_flag
 		swap_ideas = {
@@ -5730,7 +5730,7 @@ SOV_upgrade_appropriate_aircraft_designer_1_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_ilyushin_design_bureau_2_3
+			always = no # BN_MISSING_IDEA: SOV_ilyushin_design_bureau_2_3
 		}
 		set_country_flag = SOV_merge_aircraft_ilyushin_1_flag
 		swap_ideas = {
@@ -5742,7 +5742,7 @@ SOV_upgrade_appropriate_aircraft_designer_1_effect = {
 	#TUPOLEV
 	else_if = {
 		limit = {
-			has_idea = SOV_tupolev_design_bureau
+			always = no # BN_MISSING_IDEA: SOV_tupolev_design_bureau
 		}
 		set_country_flag = SOV_merge_aircraft_tupolev_1_flag
 		swap_ideas = {
@@ -5752,7 +5752,7 @@ SOV_upgrade_appropriate_aircraft_designer_1_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_tupolev_design_bureau_2
+			always = no # BN_MISSING_IDEA: SOV_tupolev_design_bureau_2
 		}
 		set_country_flag = SOV_merge_aircraft_tupolev_1_flag
 		swap_ideas = {
@@ -5762,7 +5762,7 @@ SOV_upgrade_appropriate_aircraft_designer_1_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_tupolev_design_bureau_3
+			always = no # BN_MISSING_IDEA: SOV_tupolev_design_bureau_3
 		}
 		set_country_flag = SOV_merge_aircraft_tupolev_1_flag
 		swap_ideas = {
@@ -5772,7 +5772,7 @@ SOV_upgrade_appropriate_aircraft_designer_1_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_tupolev_design_bureau_2_3
+			always = no # BN_MISSING_IDEA: SOV_tupolev_design_bureau_2_3
 		}
 		set_country_flag = SOV_merge_aircraft_tupolev_1_flag
 		swap_ideas = {
@@ -5784,7 +5784,7 @@ SOV_upgrade_appropriate_aircraft_designer_1_effect = {
 	#YAKOVLEV
 	else_if = {
 		limit = {
-			has_idea = SOV_yakovlev_design_bureau
+			always = no # BN_MISSING_IDEA: SOV_yakovlev_design_bureau
 		}
 		set_country_flag = SOV_merge_aircraft_yakovlev_1_flag
 		swap_ideas = {
@@ -5794,7 +5794,7 @@ SOV_upgrade_appropriate_aircraft_designer_1_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_yakovlev_design_bureau_2
+			always = no # BN_MISSING_IDEA: SOV_yakovlev_design_bureau_2
 		}
 		set_country_flag = SOV_merge_aircraft_yakovlev_1_flag
 		swap_ideas = {
@@ -5804,7 +5804,7 @@ SOV_upgrade_appropriate_aircraft_designer_1_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_yakovlev_design_bureau_3
+			always = no # BN_MISSING_IDEA: SOV_yakovlev_design_bureau_3
 		}
 		set_country_flag = SOV_merge_aircraft_yakovlev_1_flag
 		swap_ideas = {
@@ -5814,7 +5814,7 @@ SOV_upgrade_appropriate_aircraft_designer_1_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_yakovlev_design_bureau_2_3
+			always = no # BN_MISSING_IDEA: SOV_yakovlev_design_bureau_2_3
 		}
 		set_country_flag = SOV_merge_aircraft_yakovlev_1_flag
 		swap_ideas = {
@@ -5837,7 +5837,7 @@ SOV_upgrade_appropriate_aircraft_designer_2_effect = {
 	#MIG
 	if = {
 		limit = {
-			has_idea = SOV_mig_design_bureau
+			always = no # BN_MISSING_IDEA: SOV_mig_design_bureau
 		}
 		set_country_flag = SOV_merge_aircraft_mig_2_flag
 		swap_ideas = {
@@ -5847,7 +5847,7 @@ SOV_upgrade_appropriate_aircraft_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_mig_design_bureau_1
+			always = no # BN_MISSING_IDEA: SOV_mig_design_bureau_1
 		}
 		set_country_flag = SOV_merge_aircraft_mig_2_flag
 		swap_ideas = {
@@ -5857,7 +5857,7 @@ SOV_upgrade_appropriate_aircraft_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_mig_design_bureau_3
+			always = no # BN_MISSING_IDEA: SOV_mig_design_bureau_3
 		}
 		set_country_flag = SOV_merge_aircraft_mig_2_flag
 		swap_ideas = {
@@ -5867,7 +5867,7 @@ SOV_upgrade_appropriate_aircraft_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_mig_design_bureau_1_3
+			always = no # BN_MISSING_IDEA: SOV_mig_design_bureau_1_3
 		}
 		set_country_flag = SOV_merge_aircraft_mig_2_flag
 		swap_ideas = {
@@ -5879,7 +5879,7 @@ SOV_upgrade_appropriate_aircraft_designer_2_effect = {
 	#ILYUSHIN
 	else_if = {
 		limit = {
-			has_idea = SOV_ilyushin_design_bureau
+			always = no # BN_MISSING_IDEA: SOV_ilyushin_design_bureau
 		}
 		set_country_flag = SOV_merge_aircraft_ilyushin_2_flag
 		swap_ideas = {
@@ -5889,7 +5889,7 @@ SOV_upgrade_appropriate_aircraft_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_ilyushin_design_bureau_1
+			always = no # BN_MISSING_IDEA: SOV_ilyushin_design_bureau_1
 		}
 		set_country_flag = SOV_merge_aircraft_ilyushin_2_flag
 		swap_ideas = {
@@ -5899,7 +5899,7 @@ SOV_upgrade_appropriate_aircraft_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_ilyushin_design_bureau_3
+			always = no # BN_MISSING_IDEA: SOV_ilyushin_design_bureau_3
 		}
 		set_country_flag = SOV_merge_aircraft_ilyushin_2_flag
 		swap_ideas = {
@@ -5909,7 +5909,7 @@ SOV_upgrade_appropriate_aircraft_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_ilyushin_design_bureau_1_3
+			always = no # BN_MISSING_IDEA: SOV_ilyushin_design_bureau_1_3
 		}
 		set_country_flag = SOV_merge_aircraft_ilyushin_2_flag
 		swap_ideas = {
@@ -5921,7 +5921,7 @@ SOV_upgrade_appropriate_aircraft_designer_2_effect = {
 	#TUPOLEV
 	else_if = {
 		limit = {
-			has_idea = SOV_tupolev_design_bureau
+			always = no # BN_MISSING_IDEA: SOV_tupolev_design_bureau
 		}
 		set_country_flag = SOV_merge_aircraft_tupolev_2_flag
 		swap_ideas = {
@@ -5931,7 +5931,7 @@ SOV_upgrade_appropriate_aircraft_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_tupolev_design_bureau_1
+			always = no # BN_MISSING_IDEA: SOV_tupolev_design_bureau_1
 		}
 		set_country_flag = SOV_merge_aircraft_tupolev_2_flag
 		swap_ideas = {
@@ -5941,7 +5941,7 @@ SOV_upgrade_appropriate_aircraft_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_tupolev_design_bureau_3
+			always = no # BN_MISSING_IDEA: SOV_tupolev_design_bureau_3
 		}
 		set_country_flag = SOV_merge_aircraft_tupolev_2_flag
 		swap_ideas = {
@@ -5951,7 +5951,7 @@ SOV_upgrade_appropriate_aircraft_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_tupolev_design_bureau_1_3
+			always = no # BN_MISSING_IDEA: SOV_tupolev_design_bureau_1_3
 		}
 		set_country_flag = SOV_merge_aircraft_tupolev_2_flag
 		swap_ideas = {
@@ -5963,7 +5963,7 @@ SOV_upgrade_appropriate_aircraft_designer_2_effect = {
 	#YAKOVLEV
 	else_if = {
 		limit = {
-			has_idea = SOV_yakovlev_design_bureau
+			always = no # BN_MISSING_IDEA: SOV_yakovlev_design_bureau
 		}
 		set_country_flag = SOV_merge_aircraft_yakovlev_2_flag
 		swap_ideas = {
@@ -5973,7 +5973,7 @@ SOV_upgrade_appropriate_aircraft_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_yakovlev_design_bureau_1
+			always = no # BN_MISSING_IDEA: SOV_yakovlev_design_bureau_1
 		}
 		set_country_flag = SOV_merge_aircraft_yakovlev_2_flag
 		swap_ideas = {
@@ -5983,7 +5983,7 @@ SOV_upgrade_appropriate_aircraft_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_yakovlev_design_bureau_3
+			always = no # BN_MISSING_IDEA: SOV_yakovlev_design_bureau_3
 		}
 		set_country_flag = SOV_merge_aircraft_yakovlev_2_flag
 		swap_ideas = {
@@ -5993,7 +5993,7 @@ SOV_upgrade_appropriate_aircraft_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_yakovlev_design_bureau_1_3
+			always = no # BN_MISSING_IDEA: SOV_yakovlev_design_bureau_1_3
 		}
 		set_country_flag = SOV_merge_aircraft_yakovlev_2_flag
 		swap_ideas = {
@@ -6016,7 +6016,7 @@ SOV_upgrade_appropriate_aircraft_designer_3_effect = {
 	#MIG
 	if = {
 		limit = {
-			has_idea = SOV_mig_design_bureau
+			always = no # BN_MISSING_IDEA: SOV_mig_design_bureau
 		}
 		set_country_flag = SOV_merge_aircraft_mig_3_flag
 		swap_ideas = {
@@ -6026,7 +6026,7 @@ SOV_upgrade_appropriate_aircraft_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_mig_design_bureau_1
+			always = no # BN_MISSING_IDEA: SOV_mig_design_bureau_1
 		}
 		set_country_flag = SOV_merge_aircraft_mig_3_flag
 		swap_ideas = {
@@ -6036,7 +6036,7 @@ SOV_upgrade_appropriate_aircraft_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_mig_design_bureau_2
+			always = no # BN_MISSING_IDEA: SOV_mig_design_bureau_2
 		}
 		set_country_flag = SOV_merge_aircraft_mig_3_flag
 		swap_ideas = {
@@ -6046,7 +6046,7 @@ SOV_upgrade_appropriate_aircraft_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_mig_design_bureau_1_2
+			always = no # BN_MISSING_IDEA: SOV_mig_design_bureau_1_2
 		}
 		set_country_flag = SOV_merge_aircraft_mig_3_flag
 		swap_ideas = {
@@ -6058,7 +6058,7 @@ SOV_upgrade_appropriate_aircraft_designer_3_effect = {
 	#ILYUSHIN
 	else_if = {
 		limit = {
-			has_idea = SOV_ilyushin_design_bureau
+			always = no # BN_MISSING_IDEA: SOV_ilyushin_design_bureau
 		}
 		set_country_flag = SOV_merge_aircraft_ilyushin_3_flag
 		swap_ideas = {
@@ -6068,7 +6068,7 @@ SOV_upgrade_appropriate_aircraft_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_ilyushin_design_bureau_1
+			always = no # BN_MISSING_IDEA: SOV_ilyushin_design_bureau_1
 		}
 		set_country_flag = SOV_merge_aircraft_ilyushin_3_flag
 		swap_ideas = {
@@ -6078,7 +6078,7 @@ SOV_upgrade_appropriate_aircraft_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_ilyushin_design_bureau_2
+			always = no # BN_MISSING_IDEA: SOV_ilyushin_design_bureau_2
 		}
 		set_country_flag = SOV_merge_aircraft_ilyushin_3_flag
 		swap_ideas = {
@@ -6088,7 +6088,7 @@ SOV_upgrade_appropriate_aircraft_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_ilyushin_design_bureau_1_2
+			always = no # BN_MISSING_IDEA: SOV_ilyushin_design_bureau_1_2
 		}
 		set_country_flag = SOV_merge_aircraft_ilyushin_3_flag
 		swap_ideas = {
@@ -6100,7 +6100,7 @@ SOV_upgrade_appropriate_aircraft_designer_3_effect = {
 	#TUPOLEV
 	else_if = {
 		limit = {
-			has_idea = SOV_tupolev_design_bureau
+			always = no # BN_MISSING_IDEA: SOV_tupolev_design_bureau
 		}
 		set_country_flag = SOV_merge_aircraft_tupolev_3_flag
 		swap_ideas = {
@@ -6110,7 +6110,7 @@ SOV_upgrade_appropriate_aircraft_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_tupolev_design_bureau_1
+			always = no # BN_MISSING_IDEA: SOV_tupolev_design_bureau_1
 		}
 		set_country_flag = SOV_merge_aircraft_tupolev_3_flag
 		swap_ideas = {
@@ -6120,7 +6120,7 @@ SOV_upgrade_appropriate_aircraft_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_tupolev_design_bureau_2
+			always = no # BN_MISSING_IDEA: SOV_tupolev_design_bureau_2
 		}
 		set_country_flag = SOV_merge_aircraft_tupolev_3_flag
 		swap_ideas = {
@@ -6130,7 +6130,7 @@ SOV_upgrade_appropriate_aircraft_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_tupolev_design_bureau_1_2
+			always = no # BN_MISSING_IDEA: SOV_tupolev_design_bureau_1_2
 		}
 		set_country_flag = SOV_merge_aircraft_tupolev_3_flag
 		swap_ideas = {
@@ -6142,7 +6142,7 @@ SOV_upgrade_appropriate_aircraft_designer_3_effect = {
 	#YAKOVLEV
 	else_if = {
 		limit = {
-			has_idea = SOV_yakovlev_design_bureau
+			always = no # BN_MISSING_IDEA: SOV_yakovlev_design_bureau
 		}
 		set_country_flag = SOV_merge_aircraft_yakovlev_3_flag
 		swap_ideas = {
@@ -6152,7 +6152,7 @@ SOV_upgrade_appropriate_aircraft_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_yakovlev_design_bureau_1
+			always = no # BN_MISSING_IDEA: SOV_yakovlev_design_bureau_1
 		}
 		set_country_flag = SOV_merge_aircraft_yakovlev_3_flag
 		swap_ideas = {
@@ -6162,7 +6162,7 @@ SOV_upgrade_appropriate_aircraft_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_yakovlev_design_bureau_2
+			always = no # BN_MISSING_IDEA: SOV_yakovlev_design_bureau_2
 		}
 		set_country_flag = SOV_merge_aircraft_yakovlev_3_flag
 		swap_ideas = {
@@ -6172,7 +6172,7 @@ SOV_upgrade_appropriate_aircraft_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_yakovlev_design_bureau_1_2
+			always = no # BN_MISSING_IDEA: SOV_yakovlev_design_bureau_1_2
 		}
 		set_country_flag = SOV_merge_aircraft_yakovlev_3_flag
 		swap_ideas = {
@@ -6203,7 +6203,7 @@ SOV_upgrade_appropriate_materiel_designer_1_artillery_effect = {
 	#GRABIN
 	if = {
 		limit = {
-			has_idea = SOV_grabin_design_bureau
+			always = no # BN_MISSING_IDEA: SOV_grabin_design_bureau
 		}
 		set_country_flag = SOV_merge_materiel_grabin_1_flag
 		swap_ideas = {
@@ -6213,7 +6213,7 @@ SOV_upgrade_appropriate_materiel_designer_1_artillery_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_grabin_design_bureau_2
+			always = no # BN_MISSING_IDEA: SOV_grabin_design_bureau_2
 		}
 		set_country_flag = SOV_merge_materiel_grabin_1_flag
 		swap_ideas = {
@@ -6223,7 +6223,7 @@ SOV_upgrade_appropriate_materiel_designer_1_artillery_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_grabin_design_bureau_3
+			always = no # BN_MISSING_IDEA: SOV_grabin_design_bureau_3
 		}
 		set_country_flag = SOV_merge_materiel_grabin_1_flag
 		swap_ideas = {
@@ -6233,7 +6233,7 @@ SOV_upgrade_appropriate_materiel_designer_1_artillery_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_grabin_design_bureau_2_3
+			always = no # BN_MISSING_IDEA: SOV_grabin_design_bureau_2_3
 		}
 		set_country_flag = SOV_merge_materiel_grabin_1_flag
 		swap_ideas = {
@@ -6247,7 +6247,7 @@ SOV_upgrade_appropriate_materiel_designer_1_infantry_effect = {
 	#TULA
 	if = {
 		limit = {
-			has_idea = SOV_tula_arms_plant
+			always = no # BN_MISSING_IDEA: SOV_tula_arms_plant
 		}
 		set_country_flag = SOV_merge_materiel_tula_1_flag
 		swap_ideas = {
@@ -6257,7 +6257,7 @@ SOV_upgrade_appropriate_materiel_designer_1_infantry_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_tula_arms_plant_2
+			always = no # BN_MISSING_IDEA: SOV_tula_arms_plant_2
 		}
 		set_country_flag = SOV_merge_materiel_tula_1_flag
 		swap_ideas = {
@@ -6267,7 +6267,7 @@ SOV_upgrade_appropriate_materiel_designer_1_infantry_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_tula_arms_plant_3
+			always = no # BN_MISSING_IDEA: SOV_tula_arms_plant_3
 		}
 		set_country_flag = SOV_merge_materiel_tula_1_flag
 		swap_ideas = {
@@ -6277,7 +6277,7 @@ SOV_upgrade_appropriate_materiel_designer_1_infantry_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_tula_arms_plant_2_3
+			always = no # BN_MISSING_IDEA: SOV_tula_arms_plant_2_3
 		}
 		set_country_flag = SOV_merge_materiel_tula_1_flag
 		swap_ideas = {
@@ -6291,7 +6291,7 @@ SOV_upgrade_appropriate_materiel_designer_1_motorized_effect = {
 	#GAZ
 	if = {
 		limit = {
-			has_idea = SOV_gaz
+			always = no # BN_MISSING_IDEA: SOV_gaz
 		}
 		set_country_flag = SOV_merge_materiel_gaz_1_flag
 		swap_ideas = {
@@ -6301,7 +6301,7 @@ SOV_upgrade_appropriate_materiel_designer_1_motorized_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_gaz_2
+			always = no # BN_MISSING_IDEA: SOV_gaz_2
 		}
 		set_country_flag = SOV_merge_materiel_gaz_1_flag
 		swap_ideas = {
@@ -6311,7 +6311,7 @@ SOV_upgrade_appropriate_materiel_designer_1_motorized_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_gaz_3
+			always = no # BN_MISSING_IDEA: SOV_gaz_3
 		}
 		set_country_flag = SOV_merge_materiel_gaz_1_flag
 		swap_ideas = {
@@ -6321,7 +6321,7 @@ SOV_upgrade_appropriate_materiel_designer_1_motorized_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_gaz_2_3
+			always = no # BN_MISSING_IDEA: SOV_gaz_2_3
 		}
 		set_country_flag = SOV_merge_materiel_gaz_1_flag
 		swap_ideas = {
@@ -6344,7 +6344,7 @@ SOV_upgrade_appropriate_materiel_designer_2_effect = {
 	#GRABIN
 	if = {
 		limit = {
-			has_idea = SOV_grabin_design_bureau
+			always = no # BN_MISSING_IDEA: SOV_grabin_design_bureau
 		}
 		set_country_flag = SOV_merge_materiel_grabin_2_flag
 		swap_ideas = {
@@ -6354,7 +6354,7 @@ SOV_upgrade_appropriate_materiel_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_grabin_design_bureau_1
+			always = no # BN_MISSING_IDEA: SOV_grabin_design_bureau_1
 		}
 		set_country_flag = SOV_merge_materiel_grabin_2_flag
 		swap_ideas = {
@@ -6364,7 +6364,7 @@ SOV_upgrade_appropriate_materiel_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_grabin_design_bureau_3
+			always = no # BN_MISSING_IDEA: SOV_grabin_design_bureau_3
 		}
 		set_country_flag = SOV_merge_materiel_grabin_2_flag
 		swap_ideas = {
@@ -6374,7 +6374,7 @@ SOV_upgrade_appropriate_materiel_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_grabin_design_bureau_1_3
+			always = no # BN_MISSING_IDEA: SOV_grabin_design_bureau_1_3
 		}
 		set_country_flag = SOV_merge_materiel_grabin_2_flag
 		swap_ideas = {
@@ -6386,7 +6386,7 @@ SOV_upgrade_appropriate_materiel_designer_2_effect = {
 	#TULA
 	else_if = {
 		limit = {
-			has_idea = SOV_tula_arms_plant
+			always = no # BN_MISSING_IDEA: SOV_tula_arms_plant
 		}
 		set_country_flag = SOV_merge_materiel_tula_2_flag
 		swap_ideas = {
@@ -6396,7 +6396,7 @@ SOV_upgrade_appropriate_materiel_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_tula_arms_plant_1
+			always = no # BN_MISSING_IDEA: SOV_tula_arms_plant_1
 		}
 		set_country_flag = SOV_merge_materiel_tula_2_flag
 		swap_ideas = {
@@ -6406,7 +6406,7 @@ SOV_upgrade_appropriate_materiel_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_tula_arms_plant_3
+			always = no # BN_MISSING_IDEA: SOV_tula_arms_plant_3
 		}
 		set_country_flag = SOV_merge_materiel_tula_2_flag
 		swap_ideas = {
@@ -6416,7 +6416,7 @@ SOV_upgrade_appropriate_materiel_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_tula_arms_plant_1_3
+			always = no # BN_MISSING_IDEA: SOV_tula_arms_plant_1_3
 		}
 		set_country_flag = SOV_merge_materiel_tula_2_flag
 		swap_ideas = {
@@ -6428,7 +6428,7 @@ SOV_upgrade_appropriate_materiel_designer_2_effect = {
 	#GAZ
 	else_if = {
 		limit = {
-			has_idea = SOV_gaz
+			always = no # BN_MISSING_IDEA: SOV_gaz
 		}
 		set_country_flag = SOV_merge_materiel_gaz_2_flag
 		swap_ideas = {
@@ -6438,7 +6438,7 @@ SOV_upgrade_appropriate_materiel_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_gaz_1
+			always = no # BN_MISSING_IDEA: SOV_gaz_1
 		}
 		set_country_flag = SOV_merge_materiel_gaz_2_flag
 		swap_ideas = {
@@ -6448,7 +6448,7 @@ SOV_upgrade_appropriate_materiel_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_gaz_3
+			always = no # BN_MISSING_IDEA: SOV_gaz_3
 		}
 		set_country_flag = SOV_merge_materiel_gaz_2_flag
 		swap_ideas = {
@@ -6458,7 +6458,7 @@ SOV_upgrade_appropriate_materiel_designer_2_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_gaz_1_3
+			always = no # BN_MISSING_IDEA: SOV_gaz_1_3
 		}
 		set_country_flag = SOV_merge_materiel_gaz_2_flag
 		swap_ideas = {
@@ -6480,7 +6480,7 @@ SOV_upgrade_appropriate_materiel_designer_3_effect = {
 	#GRABIN
 	if = {
 		limit = {
-			has_idea = SOV_grabin_design_bureau
+			always = no # BN_MISSING_IDEA: SOV_grabin_design_bureau
 		}
 		set_country_flag = SOV_merge_materiel_grabin_3_flag
 		swap_ideas = {
@@ -6490,7 +6490,7 @@ SOV_upgrade_appropriate_materiel_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_grabin_design_bureau_1
+			always = no # BN_MISSING_IDEA: SOV_grabin_design_bureau_1
 		}
 		set_country_flag = SOV_merge_materiel_grabin_3_flag
 		swap_ideas = {
@@ -6500,7 +6500,7 @@ SOV_upgrade_appropriate_materiel_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_grabin_design_bureau_2
+			always = no # BN_MISSING_IDEA: SOV_grabin_design_bureau_2
 		}
 		set_country_flag = SOV_merge_materiel_grabin_3_flag
 		swap_ideas = {
@@ -6510,7 +6510,7 @@ SOV_upgrade_appropriate_materiel_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_grabin_design_bureau_1_2
+			always = no # BN_MISSING_IDEA: SOV_grabin_design_bureau_1_2
 		}
 		set_country_flag = SOV_merge_materiel_grabin_3_flag
 		swap_ideas = {
@@ -6522,7 +6522,7 @@ SOV_upgrade_appropriate_materiel_designer_3_effect = {
 	#TULA
 	else_if = {
 		limit = {
-			has_idea = SOV_tula_arms_plant
+			always = no # BN_MISSING_IDEA: SOV_tula_arms_plant
 		}
 		set_country_flag = SOV_merge_materiel_tula_3_flag
 		swap_ideas = {
@@ -6532,7 +6532,7 @@ SOV_upgrade_appropriate_materiel_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_tula_arms_plant_1
+			always = no # BN_MISSING_IDEA: SOV_tula_arms_plant_1
 		}
 		set_country_flag = SOV_merge_materiel_tula_3_flag
 		swap_ideas = {
@@ -6542,7 +6542,7 @@ SOV_upgrade_appropriate_materiel_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_tula_arms_plant_2
+			always = no # BN_MISSING_IDEA: SOV_tula_arms_plant_2
 		}
 		set_country_flag = SOV_merge_materiel_tula_3_flag
 		swap_ideas = {
@@ -6552,7 +6552,7 @@ SOV_upgrade_appropriate_materiel_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_tula_arms_plant_1_2
+			always = no # BN_MISSING_IDEA: SOV_tula_arms_plant_1_2
 		}
 		set_country_flag = SOV_merge_materiel_tula_3_flag
 		swap_ideas = {
@@ -6564,7 +6564,7 @@ SOV_upgrade_appropriate_materiel_designer_3_effect = {
 	#GAZ
 	else_if = {
 		limit = {
-			has_idea = SOV_gaz
+			always = no # BN_MISSING_IDEA: SOV_gaz
 		}
 		set_country_flag = SOV_merge_materiel_gaz_3_flag
 		swap_ideas = {
@@ -6574,7 +6574,7 @@ SOV_upgrade_appropriate_materiel_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_gaz_1
+			always = no # BN_MISSING_IDEA: SOV_gaz_1
 		}
 		set_country_flag = SOV_merge_materiel_gaz_3_flag
 		swap_ideas = {
@@ -6584,7 +6584,7 @@ SOV_upgrade_appropriate_materiel_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_gaz_2
+			always = no # BN_MISSING_IDEA: SOV_gaz_2
 		}
 		set_country_flag = SOV_merge_materiel_gaz_3_flag
 		swap_ideas = {
@@ -6594,7 +6594,7 @@ SOV_upgrade_appropriate_materiel_designer_3_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = SOV_gaz_1_2
+			always = no # BN_MISSING_IDEA: SOV_gaz_1_2
 		}
 		set_country_flag = SOV_merge_materiel_gaz_3_flag
 		swap_ideas = {
@@ -6613,25 +6613,25 @@ SOV_upgrade_appropriate_materiel_designer_3_effect = {
 
 SOV_increase_church_power = {
 	if = {
-		limit = { has_idea = SOV_church_power_4 }
+		limit = { always = no } # BN_MISSING_IDEA: SOV_church_power_4
 		add_political_power = 25
 	}
 	else_if = {
-		limit = { has_idea = SOV_church_power_3 }
+		limit = { always = no } # BN_MISSING_IDEA: SOV_church_power_3
 		swap_ideas = {
 			remove_idea = SOV_church_power_3
 			add_idea = SOV_church_power_4
 		}
 	}
 	else_if = {
-		limit = { has_idea = SOV_church_power_2 }
+		limit = { always = no } # BN_MISSING_IDEA: SOV_church_power_2
 		swap_ideas = {
 			remove_idea = SOV_church_power_2
 			add_idea = SOV_church_power_3
 		}
 	}
 	else_if = {
-		limit = { has_idea = SOV_church_power_1 }
+		limit = { always = no } # BN_MISSING_IDEA: SOV_church_power_1
 		swap_ideas = {
 			remove_idea = SOV_church_power_1
 			add_idea = SOV_church_power_2
@@ -6649,25 +6649,25 @@ SOV_increase_church_power = {
 
 SOV_decrease_church_power = {
 	if = {
-		limit = { has_idea = SOV_church_power_1 }
+		limit = { always = no } # BN_MISSING_IDEA: SOV_church_power_1
 		add_political_power = -25
 	}
 	else_if = {
-		limit = { has_idea = SOV_church_power_2 }
+		limit = { always = no } # BN_MISSING_IDEA: SOV_church_power_2
 		swap_ideas = {
 			remove_idea = SOV_church_power_2
 			add_idea = SOV_church_power_1
 		}
 	}
 	else_if = {
-		limit = { has_idea = SOV_church_power_3 }
+		limit = { always = no } # BN_MISSING_IDEA: SOV_church_power_3
 		swap_ideas = {
 			remove_idea = SOV_church_power_3
 			add_idea = SOV_church_power_2
 		}
 	}
 	else_if = {
-		limit = { has_idea = SOV_church_power_4 }
+		limit = { always = no } # BN_MISSING_IDEA: SOV_church_power_4
 		swap_ideas = {
 			remove_idea = SOV_church_power_4
 			add_idea = SOV_church_power_3

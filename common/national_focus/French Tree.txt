@@ -257,6 +257,11 @@ focus_tree = {
         relative_position_id = FRA_the_domain_of_france
         prerequisite = { focus = FRA_support_the_franco_austrian_alliance }
         cost = 5
+        available = {
+            AUS = {
+                has_war = no
+            }
+        }
         ai_will_do = { factor = 2 }
         completion_reward = { 
             add_to_faction = AUS

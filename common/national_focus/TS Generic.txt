@@ -110,7 +110,7 @@ focus_tree = {
 		}
 		prerequisite = { focus = gen_everlasting_liberty }
 		completion_reward = {
-			add_ideas = cultural_norms
+			# add_ideas = cultural_norms # BN_MISSING_IDEA: not defined yet
 			add_war_support = 0.1
 		}
 	}
@@ -151,7 +151,7 @@ focus_tree = {
 		completion_reward = {
 			add_stability = 0.05
 			add_political_power = 50
-			add_ideas = electoral_democracy
+			# add_ideas = electoral_democracy # BN_MISSING_IDEA: not defined yet
 		}
 	}
 	focus = {
@@ -909,12 +909,12 @@ focus_tree = {
 				category = air_equipment
 			}
 			add_equipment_to_stockpile = {
-    			type = motorized_equipment
+    			type = motorized_equipment_1
     			amount = 100
     			producer = ROOT
 			}
 			add_equipment_to_stockpile = {
-    			type = train_equipment
+    			type = train_equipment_1
     			amount = 20
     			producer = ROOT
 			}

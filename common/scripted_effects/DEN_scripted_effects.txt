@@ -195,7 +195,7 @@ DEN_bop_occupation_very_low_decrease_effect = {
 DEN_replaced_designers_with_improved_version = {
 	if = {
 		limit = {
-			has_idea = DEN_aalborg_portland
+			always = no # BN_MISSING_IDEA: DEN_aalborg_portland
 		}
 		swap_ideas = {
 			remove_idea = DEN_aalborg_portland

@@ -38,10 +38,10 @@ ideas = {
 						limit = {
 							has_dlc = "Arms Against Tyranny"
 						}
-						NOT = { has_idea = HUN_treaty_of_triannon_aat }
+						NOT = { always = no } # BN_MISSING_IDEA: HUN_treaty_of_triannon_aat
 					}
 					else = {
-						NOT = { has_idea = HUN_treaty_of_triannon }
+						NOT = { always = no } # BN_MISSING_IDEA: HUN_treaty_of_triannon
 					}
 				}
 				if = {
@@ -114,10 +114,10 @@ ideas = {
 						limit = {
 							has_dlc = "Arms Against Tyranny"
 						}
-						NOT = { has_idea = HUN_treaty_of_triannon_aat }
+						NOT = { always = no } # BN_MISSING_IDEA: HUN_treaty_of_triannon_aat
 					}
 					else = {
-						NOT = { has_idea = HUN_treaty_of_triannon }
+						NOT = { always = no } # BN_MISSING_IDEA: HUN_treaty_of_triannon
 					}
 				}
 				if = {
@@ -148,7 +148,7 @@ ideas = {
 					}
 					else = {
 						NOT = {
-							has_idea = BUL_army_restrictions
+							always = no # BN_MISSING_IDEA: BUL_army_restrictions
 						}
 					}
 				}
@@ -268,10 +268,10 @@ ideas = {
 						limit = {
 							has_dlc = "Arms Against Tyranny"
 						}
-						NOT = { has_idea = HUN_treaty_of_triannon_aat }
+						NOT = { always = no } # BN_MISSING_IDEA: HUN_treaty_of_triannon_aat
 					}
 					else = {
-						NOT = { has_idea = HUN_treaty_of_triannon }
+						NOT = { always = no } # BN_MISSING_IDEA: HUN_treaty_of_triannon
 					}
 				}
 				if = {
@@ -430,10 +430,10 @@ ideas = {
 						limit = {
 							has_dlc = "Arms Against Tyranny"
 						}
-						NOT = { has_idea = HUN_treaty_of_triannon_aat }
+						NOT = { always = no } # BN_MISSING_IDEA: HUN_treaty_of_triannon_aat
 					}
 					else = {
-						NOT = { has_idea = HUN_treaty_of_triannon }
+						NOT = { always = no } # BN_MISSING_IDEA: HUN_treaty_of_triannon
 					}
 				}
 				if = {
@@ -463,7 +463,7 @@ ideas = {
 					}
 					else = {
 						NOT = {
-							has_idea = BUL_army_restrictions
+							always = no # BN_MISSING_IDEA: BUL_army_restrictions
 						}
 					}
 				}
@@ -592,10 +592,10 @@ ideas = {
 						limit = {
 							has_dlc = "Arms Against Tyranny"
 						}
-						NOT = { has_idea = HUN_treaty_of_triannon_aat }
+						NOT = { always = no } # BN_MISSING_IDEA: HUN_treaty_of_triannon_aat
 					}
 					else = {
-						NOT = { has_idea = HUN_treaty_of_triannon }
+						NOT = { always = no } # BN_MISSING_IDEA: HUN_treaty_of_triannon
 					}
 				}
 				if = {
@@ -625,7 +625,7 @@ ideas = {
 					}
 					else = {
 						NOT = {
-							has_idea = BUL_army_restrictions
+							always = no # BN_MISSING_IDEA: BUL_army_restrictions
 						}
 					}
 				}
@@ -682,7 +682,7 @@ ideas = {
 						has_dlc = "Arms Against Tyranny"
 						original_tag = FIN
 						always = no # BN_MISSING_FOCUS: FIN_militarized_society
-						NOT = { has_idea = FIN_militarized_society }
+						NOT = { always = no } # BN_MISSING_IDEA: FIN_militarized_society
 					}
 					add_ideas = FIN_militarized_society
 				}
@@ -756,10 +756,10 @@ ideas = {
 						limit = {
 							has_dlc = "Arms Against Tyranny"
 						}
-						NOT = { has_idea = HUN_treaty_of_triannon_aat }
+						NOT = { always = no } # BN_MISSING_IDEA: HUN_treaty_of_triannon_aat
 					}
 					else = {
-						NOT = { has_idea = HUN_treaty_of_triannon }
+						NOT = { always = no } # BN_MISSING_IDEA: HUN_treaty_of_triannon
 					}
 				}
 				if = {
@@ -790,7 +790,7 @@ ideas = {
 					}
 					else = {
 						NOT = {
-							has_idea = BUL_army_restrictions
+							always = no # BN_MISSING_IDEA: BUL_army_restrictions
 						}
 					}
 				}
@@ -833,7 +833,7 @@ ideas = {
 						has_dlc = "Arms Against Tyranny"
 						original_tag = FIN
 						always = no # BN_MISSING_FOCUS: FIN_militarized_society
-						NOT = { has_idea = FIN_militarized_society }
+						NOT = { always = no } # BN_MISSING_IDEA: FIN_militarized_society
 					}
 					add_ideas = FIN_militarized_society
 				}

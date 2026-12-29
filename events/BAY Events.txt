@@ -23,7 +23,7 @@ country_event = {
 
 	option = { 
 		name = bavaria.2.a
-		set_demilitarized_zone = 1790
+		1790 = { set_demilitarized_zone = yes }
 		country_event = { id = bavaria.3 days = 3 }
 	}
 
@@ -112,8 +112,9 @@ country_event = {
 	option = { 
 		name = bavaria.6.a
 		trigger = { 
-			ultranationalism < 0.15
-			reactionism < 0.15
+			# BN: was "< 0.15"; between 0.15 and 0.20 no option was valid
+			NOT = { ultranationalism > 0.20 }
+			NOT = { reactionism > 0.20 }
 		}
 		set_country_flag = FinishedRedMarch
 	}

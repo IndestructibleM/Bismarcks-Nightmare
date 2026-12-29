@@ -99,7 +99,7 @@ POL_remove_danzig_effect = {
 POL_april_constitution_up = {
 	if = {
 		limit = {
-			has_idea = POL_april_constitution_1
+			always = no # BN_MISSING_IDEA: POL_april_constitution_1
 		}
 		swap_ideas = {
 			remove_idea = POL_april_constitution_1
@@ -108,7 +108,7 @@ POL_april_constitution_up = {
 	}
 	else_if = {
 		limit = {
-			has_idea = POL_april_constitution_2
+			always = no # BN_MISSING_IDEA: POL_april_constitution_2
 		}
 		swap_ideas = {
 			remove_idea = POL_april_constitution_2
@@ -117,7 +117,7 @@ POL_april_constitution_up = {
 	}
 	else_if = {
 		limit = {
-			has_idea = POL_april_constitution_3
+			always = no # BN_MISSING_IDEA: POL_april_constitution_3
 		}
 		swap_ideas = {
 			remove_idea = POL_april_constitution_3
@@ -129,25 +129,25 @@ POL_april_constitution_up = {
 POL_april_constitution_remove = {
 	if = {
 		limit = {
-			has_idea = POL_april_constitution_1
+			always = no # BN_MISSING_IDEA: POL_april_constitution_1
 		}
 		remove_ideas = POL_april_constitution_1
 	}
 	else_if = {
 		limit = {
-			has_idea = POL_april_constitution_2
+			always = no # BN_MISSING_IDEA: POL_april_constitution_2
 		}
 		remove_ideas = POL_april_constitution_2
 	}
 	else_if = {
 		limit = {
-			has_idea = POL_april_constitution_3
+			always = no # BN_MISSING_IDEA: POL_april_constitution_3
 		}
 		remove_ideas = POL_april_constitution_3
 	}
 	else_if = {
 		limit = {
-			has_idea = POL_april_constitution_4
+			always = no # BN_MISSING_IDEA: POL_april_constitution_4
 		}
 		remove_ideas = POL_april_constitution_4
 	}
@@ -156,7 +156,7 @@ POL_april_constitution_remove = {
 POL_sanation_left_opposition_up = {
 	if = {
 		limit = {
-			has_idea = POL_sanation_left_opposition_1
+			always = no # BN_MISSING_IDEA: POL_sanation_left_opposition_1
 		}
 		swap_ideas = {
 			remove_idea = POL_sanation_left_opposition_1
@@ -165,7 +165,7 @@ POL_sanation_left_opposition_up = {
 	}
 	else_if = {
 		limit = {
-			has_idea = POL_sanation_left_opposition_2
+			always = no # BN_MISSING_IDEA: POL_sanation_left_opposition_2
 		}
 		swap_ideas = {
 			remove_idea = POL_sanation_left_opposition_2
@@ -174,7 +174,7 @@ POL_sanation_left_opposition_up = {
 	}
 	else_if = {
 		limit = {
-			has_idea = POL_sanation_left_opposition_3
+			always = no # BN_MISSING_IDEA: POL_sanation_left_opposition_3
 		}
 		swap_ideas = {
 			remove_idea = POL_sanation_left_opposition_3
@@ -183,7 +183,7 @@ POL_sanation_left_opposition_up = {
 	}
 	else_if = {
 		limit = {
-			has_idea = POL_sanation_left_opposition_4
+			always = no # BN_MISSING_IDEA: POL_sanation_left_opposition_4
 		}
 		remove_ideas = POL_sanation_left_opposition_4
 		if = { #historically, Slawek committed suicide. On historical AI, the Left should be sidelined by the AI without any risk of civil war.
@@ -242,7 +242,7 @@ POL_sanation_left_opposition_up = {
 POL_sanation_left_opposition_down = {
 	if = {
 		limit = {
-			has_idea = POL_sanation_left_opposition_4
+			always = no # BN_MISSING_IDEA: POL_sanation_left_opposition_4
 		}
 		swap_ideas = {
 			remove_idea = POL_sanation_left_opposition_4
@@ -251,7 +251,7 @@ POL_sanation_left_opposition_down = {
 	}
 	else_if = {
 		limit = {
-			has_idea = POL_sanation_left_opposition_3
+			always = no # BN_MISSING_IDEA: POL_sanation_left_opposition_3
 		}
 		swap_ideas = {
 			remove_idea = POL_sanation_left_opposition_3
@@ -260,7 +260,7 @@ POL_sanation_left_opposition_down = {
 	}
 	else_if = {
 		limit = {
-			has_idea = POL_sanation_left_opposition_2
+			always = no # BN_MISSING_IDEA: POL_sanation_left_opposition_2
 		}
 		swap_ideas = {
 			remove_idea = POL_sanation_left_opposition_2
@@ -269,7 +269,7 @@ POL_sanation_left_opposition_down = {
 	}
 	else_if = {
 		limit = {
-			has_idea = POL_sanation_left_opposition_1
+			always = no # BN_MISSING_IDEA: POL_sanation_left_opposition_1
 		}
 		add_days_mission_timeout = {
 			mission = POL_sanation_left_irritation
@@ -281,25 +281,25 @@ POL_sanation_left_opposition_down = {
 POL_sanation_left_opposition_remove = {
 	if = {
 		limit = {
-			has_idea = POL_sanation_left_opposition_4
+			always = no # BN_MISSING_IDEA: POL_sanation_left_opposition_4
 		}
 		remove_ideas = POL_sanation_left_opposition_4
 	}
 	else_if = {
 		limit = {
-			has_idea = POL_sanation_left_opposition_3
+			always = no # BN_MISSING_IDEA: POL_sanation_left_opposition_3
 		}
 		remove_ideas = POL_sanation_left_opposition_3
 	}
 	else_if = {
 		limit = {
-			has_idea = POL_sanation_left_opposition_2
+			always = no # BN_MISSING_IDEA: POL_sanation_left_opposition_2
 		}
 		remove_ideas = POL_sanation_left_opposition_2
 	}
 	else_if = {
 		limit = {
-			has_idea = POL_sanation_left_opposition_1
+			always = no # BN_MISSING_IDEA: POL_sanation_left_opposition_1
 		}
 		remove_ideas = POL_sanation_left_opposition_1
 	}
@@ -308,7 +308,7 @@ POL_sanation_left_opposition_remove = {
 POL_sanation_right_opposition_up = {
 	if = {
 		limit = {
-			has_idea = POL_sanation_right_opposition_1
+			always = no # BN_MISSING_IDEA: POL_sanation_right_opposition_1
 		}
 		swap_ideas = {
 			remove_idea = POL_sanation_right_opposition_1
@@ -317,7 +317,7 @@ POL_sanation_right_opposition_up = {
 	}
 	else_if = {
 		limit = {
-			has_idea = POL_sanation_right_opposition_2
+			always = no # BN_MISSING_IDEA: POL_sanation_right_opposition_2
 		}
 		swap_ideas = {
 			remove_idea = POL_sanation_right_opposition_2
@@ -326,7 +326,7 @@ POL_sanation_right_opposition_up = {
 	}
 	else_if = {
 		limit = {
-			has_idea = POL_sanation_right_opposition_3
+			always = no # BN_MISSING_IDEA: POL_sanation_right_opposition_3
 		}
 		swap_ideas = {
 			remove_idea = POL_sanation_right_opposition_3
@@ -335,7 +335,7 @@ POL_sanation_right_opposition_up = {
 	}
 	else_if = {
 		limit = {
-			has_idea = POL_sanation_right_opposition_4
+			always = no # BN_MISSING_IDEA: POL_sanation_right_opposition_4
 		}
 		if = { #The sanation right will not start a civil war if it's AI and historical so we don't risk any unwanted Civil Wars there. Instead they'll simply keep the national spirit at it's highest level. The player and the Non-Historical AI will still get the CW 
 			limit = {
@@ -391,7 +391,7 @@ POL_sanation_right_opposition_up = {
 POL_sanation_right_opposition_down = {
 	if = {
 		limit = {
-			has_idea = POL_sanation_right_opposition_4
+			always = no # BN_MISSING_IDEA: POL_sanation_right_opposition_4
 		}
 		swap_ideas = {
 			remove_idea = POL_sanation_right_opposition_4
@@ -400,7 +400,7 @@ POL_sanation_right_opposition_down = {
 	}
 	else_if = {
 		limit = {
-			has_idea = POL_sanation_right_opposition_3
+			always = no # BN_MISSING_IDEA: POL_sanation_right_opposition_3
 		}
 		swap_ideas = {
 			remove_idea = POL_sanation_right_opposition_3
@@ -409,7 +409,7 @@ POL_sanation_right_opposition_down = {
 	}
 	else_if = {
 		limit = {
-			has_idea = POL_sanation_right_opposition_2
+			always = no # BN_MISSING_IDEA: POL_sanation_right_opposition_2
 		}
 		swap_ideas = {
 			remove_idea = POL_sanation_right_opposition_2
@@ -418,7 +418,7 @@ POL_sanation_right_opposition_down = {
 	}
 	else_if = {
 		limit = {
-			has_idea = POL_sanation_right_opposition_1
+			always = no # BN_MISSING_IDEA: POL_sanation_right_opposition_1
 		}
 		add_days_mission_timeout = {
 			mission = POL_sanation_right_irritation
@@ -430,25 +430,25 @@ POL_sanation_right_opposition_down = {
 POL_sanation_right_opposition_remove = {
 	if = {
 		limit = {
-			has_idea = POL_sanation_right_opposition_4
+			always = no # BN_MISSING_IDEA: POL_sanation_right_opposition_4
 		}
 		remove_ideas = POL_sanation_right_opposition_4
 	}
 	else_if = {
 		limit = {
-			has_idea = POL_sanation_right_opposition_3
+			always = no # BN_MISSING_IDEA: POL_sanation_right_opposition_3
 		}
 		remove_ideas = POL_sanation_right_opposition_3
 	}
 	else_if = {
 		limit = {
-			has_idea = POL_sanation_right_opposition_2
+			always = no # BN_MISSING_IDEA: POL_sanation_right_opposition_2
 		}
 		remove_ideas = POL_sanation_right_opposition_2
 	}
 	else_if = {
 		limit = {
-			has_idea = POL_sanation_right_opposition_1
+			always = no # BN_MISSING_IDEA: POL_sanation_right_opposition_1
 		}
 		remove_ideas = POL_sanation_right_opposition_1
 	}

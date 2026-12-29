@@ -36,7 +36,7 @@ ENG_mosley_pacifism_level_down = {
 ENG_imperial_conference_defense_level_up = {
 	if = {
 		limit = {
-			has_idea = ENG_imperial_conference_defense_4
+			always = no # BN_MISSING_IDEA: ENG_imperial_conference_defense_4
 		}
 		swap_ideas = {
 			remove_idea = ENG_imperial_conference_defense_4
@@ -45,7 +45,7 @@ ENG_imperial_conference_defense_level_up = {
 	}
 	else_if = {
 		limit = {
-			has_idea = ENG_imperial_conference_defense_3
+			always = no # BN_MISSING_IDEA: ENG_imperial_conference_defense_3
 		}
 		swap_ideas = {
 			remove_idea = ENG_imperial_conference_defense_3
@@ -54,7 +54,7 @@ ENG_imperial_conference_defense_level_up = {
 	}
 	else_if = {
 		limit = {
-			has_idea = ENG_imperial_conference_defense_2
+			always = no # BN_MISSING_IDEA: ENG_imperial_conference_defense_2
 		}
 		swap_ideas = {
 			remove_idea = ENG_imperial_conference_defense_2
@@ -63,7 +63,7 @@ ENG_imperial_conference_defense_level_up = {
 	}
 	else_if = {
 		limit = {
-			has_idea = ENG_imperial_conference_defense_1
+			always = no # BN_MISSING_IDEA: ENG_imperial_conference_defense_1
 		}
 		swap_ideas = {
 			remove_idea = ENG_imperial_conference_defense_1
@@ -72,11 +72,11 @@ ENG_imperial_conference_defense_level_up = {
 	}
 	else_if = {
 		limit = {
-			NOT = { has_idea = ENG_imperial_conference_defense_1 }
-			NOT = { has_idea = ENG_imperial_conference_defense_2 }
-			NOT = { has_idea = ENG_imperial_conference_defense_3 }
-			NOT = { has_idea = ENG_imperial_conference_defense_4 }
-			NOT = { has_idea = ENG_imperial_conference_defense_5 }
+			NOT = { always = no } # BN_MISSING_IDEA: ENG_imperial_conference_defense_1
+			NOT = { always = no } # BN_MISSING_IDEA: ENG_imperial_conference_defense_2
+			NOT = { always = no } # BN_MISSING_IDEA: ENG_imperial_conference_defense_3
+			NOT = { always = no } # BN_MISSING_IDEA: ENG_imperial_conference_defense_4
+			NOT = { always = no } # BN_MISSING_IDEA: ENG_imperial_conference_defense_5
 		}
 		add_timed_idea = { idea = ENG_imperial_conference_defense_1 days = 365 }
 	}
@@ -86,7 +86,7 @@ ENG_imperial_conference_defense_level_up = {
 ENG_imperial_conference_economy_level_up = {
 	if = {
 		limit = {
-			has_idea = ENG_imperial_conference_economy_4
+			always = no # BN_MISSING_IDEA: ENG_imperial_conference_economy_4
 		}
 		swap_ideas = {
 			remove_idea = ENG_imperial_conference_economy_4
@@ -95,7 +95,7 @@ ENG_imperial_conference_economy_level_up = {
 	}
 	else_if = {
 		limit = {
-			has_idea = ENG_imperial_conference_economy_3
+			always = no # BN_MISSING_IDEA: ENG_imperial_conference_economy_3
 		}
 		swap_ideas = {
 			remove_idea = ENG_imperial_conference_economy_3
@@ -104,7 +104,7 @@ ENG_imperial_conference_economy_level_up = {
 	}
 	else_if = {
 		limit = {
-			has_idea = ENG_imperial_conference_economy_2
+			always = no # BN_MISSING_IDEA: ENG_imperial_conference_economy_2
 		}
 		swap_ideas = {
 			remove_idea = ENG_imperial_conference_economy_2
@@ -113,7 +113,7 @@ ENG_imperial_conference_economy_level_up = {
 	}
 	else_if = {
 		limit = {
-			has_idea = ENG_imperial_conference_economy_1
+			always = no # BN_MISSING_IDEA: ENG_imperial_conference_economy_1
 		}
 		swap_ideas = {
 			remove_idea = ENG_imperial_conference_economy_1
@@ -122,11 +122,11 @@ ENG_imperial_conference_economy_level_up = {
 	}
 	else_if = {
 		limit = {
-			NOT = { has_idea = ENG_imperial_conference_economy_1 }
-			NOT = { has_idea = ENG_imperial_conference_economy_2 }
-			NOT = { has_idea = ENG_imperial_conference_economy_3 }
-			NOT = { has_idea = ENG_imperial_conference_economy_4 }
-			NOT = { has_idea = ENG_imperial_conference_economy_5 }
+			NOT = { always = no } # BN_MISSING_IDEA: ENG_imperial_conference_economy_1
+			NOT = { always = no } # BN_MISSING_IDEA: ENG_imperial_conference_economy_2
+			NOT = { always = no } # BN_MISSING_IDEA: ENG_imperial_conference_economy_3
+			NOT = { always = no } # BN_MISSING_IDEA: ENG_imperial_conference_economy_4
+			NOT = { always = no } # BN_MISSING_IDEA: ENG_imperial_conference_economy_5
 		}
 		add_timed_idea = { idea = ENG_imperial_conference_economy_1 days = 365 }
 	}
@@ -292,19 +292,19 @@ CAN_enforce_loyalty = {
 	}
 	if = {
 		limit = {
-			has_idea = CAN_swastika_clubs
+			always = no # BN_MISSING_IDEA: CAN_swastika_clubs
 		}
 		remove_ideas = CAN_swastika_clubs
 	}
 	if = {
 		limit = {
-			has_idea = CAN_swastika_clubs_2
+			always = no # BN_MISSING_IDEA: CAN_swastika_clubs_2
 		}
 		remove_ideas = CAN_swastika_clubs_2
 	}
 	if = {
 		limit = {
-			has_idea = CAN_swastika_clubs_skewer
+			always = no # BN_MISSING_IDEA: CAN_swastika_clubs_skewer
 		}
 		remove_ideas = CAN_swastika_clubs_skewer
 	}
@@ -316,19 +316,19 @@ CAN_enforce_loyalty = {
 	}
 	if = {
 		limit = {
-			has_idea = CAN_communist_ideals
+			always = no # BN_MISSING_IDEA: CAN_communist_ideals
 		}
 		remove_ideas = CAN_communist_ideals
 	}
 	if = {
 		limit = {
-			has_idea = CAN_communist_ideals_2
+			always = no # BN_MISSING_IDEA: CAN_communist_ideals_2
 		}
 		remove_ideas = CAN_communist_ideals_2
 	}
 	if = {
 		limit = {
-			has_idea = CAN_communist_ideals_3
+			always = no # BN_MISSING_IDEA: CAN_communist_ideals_3
 		}
 		remove_ideas = CAN_communist_ideals_3
 	}

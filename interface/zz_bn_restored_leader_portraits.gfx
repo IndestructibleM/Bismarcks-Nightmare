@@ -1,4 +1,4 @@
-﻿# Leader portrait sprites present in vanilla 1.19 but missing from the mod's _leader_portraits.gfx override.
+# Leader portrait sprites present in vanilla 1.19 but missing from the mod's _leader_portraits.gfx override.
 spriteTypes = {
 	spriteType = {
 		name = "GFX_RAJ_political_leader_generic_2"

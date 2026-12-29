@@ -811,4 +811,21 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;adjacency_rule_name;Comment
 16537;17405;;-1;-1;-1;-1;-1;AMERICA_BORDER;America Border
 16551;17438;;-1;-1;-1;-1;-1;CONGO_BORDER;Congo Border
 19213;16304;;-1;-1;-1;-1;-1;INDONESIA_BORDER;Congo Border
+18618;17755;impassable;-1;-1;-1;-1;-1;;BN: keep fleets out of map-edge lake (crash)
+18672;17375;impassable;-1;-1;-1;-1;-1;;BN: keep fleets out of map-edge lake (crash)
+18733;17375;impassable;-1;-1;-1;-1;-1;;BN: keep fleets out of map-edge lake (crash)
+18733;18096;impassable;-1;-1;-1;-1;-1;;BN: keep fleets out of map-edge lake (crash)
+18797;17755;impassable;-1;-1;-1;-1;-1;;BN: keep fleets out of map-edge lake (crash)
+19210;16195;impassable;-1;-1;-1;-1;-1;;BN: keep fleets out of map-edge lake (crash)
+19210;17368;impassable;-1;-1;-1;-1;-1;;BN: keep fleets out of map-edge lake (crash)
+19210;17656;impassable;-1;-1;-1;-1;-1;;BN: keep fleets out of map-edge lake (crash)
+19215;16157;impassable;-1;-1;-1;-1;-1;;BN: keep fleets out of map-edge lake (crash)
+19215;16195;impassable;-1;-1;-1;-1;-1;;BN: keep fleets out of map-edge lake (crash)
+19216;16157;impassable;-1;-1;-1;-1;-1;;BN: keep fleets out of map-edge lake (crash)
+19217;16407;impassable;-1;-1;-1;-1;-1;;BN: keep fleets out of map-edge lake (crash)
+19217;17536;impassable;-1;-1;-1;-1;-1;;BN: keep fleets out of map-edge lake (crash)
+19221;16157;impassable;-1;-1;-1;-1;-1;;BN: keep fleets out of map-edge lake (crash)
+19221;18096;impassable;-1;-1;-1;-1;-1;;BN: keep fleets out of map-edge lake (crash)
+19230;17375;impassable;-1;-1;-1;-1;-1;;BN: keep fleets out of map-edge lake (crash)
+19230;17536;impassable;-1;-1;-1;-1;-1;;BN: keep fleets out of map-edge lake (crash)
 -1;-1;;-1;-1;-1;-1;-1;-1

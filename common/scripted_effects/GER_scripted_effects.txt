@@ -1589,7 +1589,7 @@ GER_setup_monroe_doctrine_countries_to_destabilize_array = { #If this is updated
 						original_tag = USA
 					}
 					OR = {
-						has_idea = USA_monroe_doctrine_idea
+						always = no # BN_MISSING_IDEA: USA_monroe_doctrine_idea
 						is_guaranteed_by = USA
 					}
 					
@@ -1882,7 +1882,7 @@ GER_setup_faction_wide_aoe_effects_from = {
 					always = no # BN_MISSING_FOCUS: GER_pool_technical_know_how
 				}
 			}
-			NOT = { has_idea = GER_pool_technical_know_how }
+			NOT = { always = no } # BN_MISSING_IDEA: GER_pool_technical_know_how
 		}
 		add_ideas = GER_pool_technical_know_how
 	}
@@ -1917,7 +1917,7 @@ GER_setup_faction_wide_aoe_effects_from = {
 				original_tag = GER
 				always = no # BN_MISSING_FOCUS: GER_establish_a_customs_union
 			}
-			NOT = { has_idea = GER_mitteleuropa_customs_union_member }
+			NOT = { always = no } # BN_MISSING_IDEA: GER_mitteleuropa_customs_union_member
 		}
 		add_ideas = GER_mitteleuropa_customs_union_member
 	}
@@ -1936,7 +1936,7 @@ GER_setup_faction_wide_aoe_effects_root = {
 					always = no # BN_MISSING_FOCUS: GER_pool_technical_know_how
 				}
 			}
-			NOT = { has_idea = GER_pool_technical_know_how }
+			NOT = { always = no } # BN_MISSING_IDEA: GER_pool_technical_know_how
 		}
 		FROM = {
 			add_ideas = GER_pool_technical_know_how
@@ -1977,7 +1977,7 @@ GER_setup_faction_wide_aoe_effects_root = {
 				original_tag = GER
 				always = no # BN_MISSING_FOCUS: GER_establish_a_customs_union
 			}
-			NOT = { has_idea = GER_mitteleuropa_customs_union_member }
+			NOT = { always = no } # BN_MISSING_IDEA: GER_mitteleuropa_customs_union_member
 		}
 		FROM = {
 			add_to_tech_sharing_group = GER_mitteleuropa_customs_union_member 
@@ -2495,13 +2495,13 @@ GER_add_todt_effects = {
 GER_remove_todt_effects = {
 	if = {
 		limit = {
-			has_idea = GER_todt_reich_minister_of_armaments
+			always = no # BN_MISSING_IDEA: GER_todt_reich_minister_of_armaments
 		}
 		remove_ideas = GER_todt_reich_minister_of_armaments
 	}
 	else_if = {
 		limit = {
-			has_idea = GER_todt_reich_engineer
+			always = no # BN_MISSING_IDEA: GER_todt_reich_engineer
 		}
 		remove_ideas = GER_todt_reich_engineer
 	}
@@ -2579,13 +2579,13 @@ GER_add_speer_effects = {
 GER_remove_speer_effects = {
 	if = {
 		limit = {
-			has_idea = GER_speer_reich_minister_of_armaments
+			always = no # BN_MISSING_IDEA: GER_speer_reich_minister_of_armaments
 		}
 		remove_ideas = GER_speer_reich_minister_of_armaments
 	}
 	else_if = {
 		limit = {
-			has_idea = GER_speer_reich_architect
+			always = no # BN_MISSING_IDEA: GER_speer_reich_architect
 		}
 		remove_ideas = GER_speer_reich_architect
 	}
@@ -2660,13 +2660,13 @@ GER_add_goring_effects = {
 GER_remove_goring_effects = {
 	if = {
 		limit = {
-			has_idea = GER_goring_four_year_plan_plenipotentiary
+			always = no # BN_MISSING_IDEA: GER_goring_four_year_plan_plenipotentiary
 		}
 		remove_ideas = GER_goring_four_year_plan_plenipotentiary
 	}
 	else_if = {
 		limit = {
-			has_idea = GER_goring_overseer_four_year_plan
+			always = no # BN_MISSING_IDEA: GER_goring_overseer_four_year_plan
 		}
 		remove_ideas = GER_goring_overseer_four_year_plan
 	}
@@ -2753,19 +2753,19 @@ GER_add_himmler_effects = {
 GER_remove_himmler_effects = {
 	if = {
 		limit = {
-			has_idea = GER_himmler_reichsfuhrer_ss
+			always = no # BN_MISSING_IDEA: GER_himmler_reichsfuhrer_ss
 		}
 		remove_ideas = GER_himmler_reichsfuhrer_ss
 	}
 	else_if = {
 		limit = {
-			has_idea = GER_himmler_director_reich_security
+			always = no # BN_MISSING_IDEA: GER_himmler_director_reich_security
 		}
 		remove_ideas = GER_himmler_director_reich_security
 	}
 	else_if = {
 		limit = {
-			has_idea = GER_himmler_chief_of_german_police
+			always = no # BN_MISSING_IDEA: GER_himmler_chief_of_german_police
 		}
 		remove_ideas = GER_himmler_chief_of_german_police
 	}
@@ -2864,25 +2864,25 @@ GER_add_goebbels_effects = {
 GER_remove_goebbels_effects = {
 	if = {
 		limit = {
-			has_idea = GER_goebbels_reich_minister_of_propaganda_master
+			always = no # BN_MISSING_IDEA: GER_goebbels_reich_minister_of_propaganda_master
 		}
 		remove_ideas = GER_goebbels_reich_minister_of_propaganda_master
 	}
 	else_if = {
 		limit = {
-			has_idea = GER_goebbels_reich_minister_of_propaganda_film
+			always = no # BN_MISSING_IDEA: GER_goebbels_reich_minister_of_propaganda_film
 		}
 		remove_ideas = GER_goebbels_reich_minister_of_propaganda_film
 	}
 	else_if = {
 		limit = {
-			has_idea = GER_goebbels_reich_minister_of_propaganda_ministry
+			always = no # BN_MISSING_IDEA: GER_goebbels_reich_minister_of_propaganda_ministry
 		}
 		remove_ideas = GER_goebbels_reich_minister_of_propaganda_ministry
 	}
 	else_if = {
 		limit = {
-			has_idea = GER_goebbels_reich_minister_of_propaganda
+			always = no # BN_MISSING_IDEA: GER_goebbels_reich_minister_of_propaganda
 		}
 		remove_ideas = GER_goebbels_reich_minister_of_propaganda
 	}
@@ -2978,13 +2978,13 @@ GER_remove_hess_effects = {
 	if = {
 		limit = {
 			OR = {
-				has_idea = GER_hess_first_among_equals
-				has_idea = GER_hess_first_among_equals_no_aat
+				always = no # BN_MISSING_IDEA: GER_hess_first_among_equals
+				always = no # BN_MISSING_IDEA: GER_hess_first_among_equals_no_aat
 			}
 		}
 		if = {
 			limit = {
-				has_idea = GER_hess_first_among_equals
+				always = no # BN_MISSING_IDEA: GER_hess_first_among_equals
 			}
 			remove_ideas = GER_hess_first_among_equals
 		}
@@ -2995,13 +2995,13 @@ GER_remove_hess_effects = {
 	else_if = {
 		limit = {
 			OR = {
-				has_idea = GER_hess_party_chancellor_improved
-				has_idea = GER_hess_party_chancellor_improved_no_aat
+				always = no # BN_MISSING_IDEA: GER_hess_party_chancellor_improved
+				always = no # BN_MISSING_IDEA: GER_hess_party_chancellor_improved_no_aat
 			}
 		}
 		if = {
 			limit = {
-				has_idea = GER_hess_party_chancellor_improved
+				always = no # BN_MISSING_IDEA: GER_hess_party_chancellor_improved
 			}
 			remove_ideas = GER_hess_party_chancellor_improved
 		}
@@ -3011,7 +3011,7 @@ GER_remove_hess_effects = {
 	}
 	else_if = {
 		limit = {
-			has_idea = GER_hess_party_chancellor
+			always = no # BN_MISSING_IDEA: GER_hess_party_chancellor
 		}
 		remove_ideas = GER_hess_party_chancellor
 	}
@@ -3094,19 +3094,19 @@ GER_add_bormann_effects = {
 GER_remove_bormann_effects = {
 	if = {
 		limit = {
-			has_idea = GER_bormann_brown_eminence
+			always = no # BN_MISSING_IDEA: GER_bormann_brown_eminence
 		}
 		remove_ideas = GER_bormann_brown_eminence
 	}
 	else_if = {
 		limit = {
-			has_idea = GER_bormann_secretary_to_the_fuhrer_improved
+			always = no # BN_MISSING_IDEA: GER_bormann_secretary_to_the_fuhrer_improved
 		}
 		remove_ideas = GER_bormann_secretary_to_the_fuhrer_improved
 	}
 	else_if = {
 		limit = {
-			has_idea = GER_bormann_secretary_to_the_fuhrer
+			always = no # BN_MISSING_IDEA: GER_bormann_secretary_to_the_fuhrer
 		}
 		remove_ideas = GER_bormann_secretary_to_the_fuhrer
 	}

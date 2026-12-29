@@ -1,103 +1,23 @@
-﻿# Scripted triggers restored from vanilla HoI4 (1.19).
+# Scripted triggers restored from vanilla HoI4 (1.19).
 # The mod uses replace_path on this folder but still calls these.
 
 # from vanilla CHI_scripted_triggers.txt
-CHI_greater_game_states = {
-	OR = {
-		region = 136 
-		region = 268 
-		region = 270 
-		region = 267 
-		region = 269 
-		region = 162 
-		region = 251 
-	}
-}
+CHI_greater_game_states = { always = no } # BN: vanilla region/state ids do not match the Magna Europa map
 
 # from vanilla CHI_scripted_triggers.txt
-CHI_northern_mandate_states = {
-	OR = {
-		region = 149 
-		region = 256 
-		region = 148 
-		region = 266 
-		region = 259 
-		region = 260 
-		region = 262 
-		region = 87 
-		region = 258 
-		region = 257 
-		region = 147 
-	}
-}
+CHI_northern_mandate_states = { always = no } # BN: vanilla region/state ids do not match the Magna Europa map
 
 # from vanilla CHI_scripted_triggers.txt
-CHI_southern_mandate_states = {
-	OR = {
-		region = 142 
-		region = 228 
-		region = 292 
-		region = 229 
-		region = 294 
-		region = 295 
-		region = 188 
-		region = 160 
-		region = 187 
-		region = 159 
-		region = 158 
-		region = 93 
-		region = 293 
-		region = 141 
-		region = 146 
-	}
-}
+CHI_southern_mandate_states = { always = no } # BN: vanilla region/state ids do not match the Magna Europa map
 
 # from vanilla FRA_scripted_triggers.txt
-FRA_is_indochina_state = {
-	OR = {
-		state = 286 
-		state = 670 
-		state = 671 
-		state = 741 
-		state = 1017 
-		state = 1066 
-		state = 1067 
-		state = 1068 
-		state = 1069 
-	}
-}
+# BN: FRA_is_indochina_state removed (unused)
 
 # from vanilla GER_scripted_triggers.txt
-GER_is_RK_south_urals_state = {
-	OR = {
-		state = 401 
-		state = 251 
-		state = 652 
-		state = 582 
-		state = 651 
-		state = 249 
-		state = 256 
-		state = 833 
-		state = 399 
-	}
-}
+# BN: GER_is_RK_south_urals_state removed (unused)
 
 # from vanilla GER_scripted_triggers.txt
-GER_is_RK_west_yenisei_state = {
-	OR = {
-		state = 569 
-		state = 570 
-		state = 571 
-		state = 403 
-		state = 572 
-		state = 653 
-		state = 580 
-		state = 577 
-		state = 578 
-		state = 579 
-		state = 824 
-	}
-}
+# BN: GER_is_RK_west_yenisei_state removed (unused)
 
 # from vanilla HUN_scripted_triggers.txt
 HABSBURG_is_a_habsburg_viable_nation = {
@@ -122,7 +42,6 @@ HABSBURG_is_a_habsburg_viable_nation = {
 		original_tag = SLO
 		original_tag = TRA
 		original_tag = CRO
-		original_tag = LBV
 		original_tag = SIL
 		original_tag = MNT
 		original_tag = BOS
@@ -147,10 +66,10 @@ JAP_army_faction_is_not_dominant = {
 	custom_trigger_tooltip = {
 		tooltip = JAP_army_faction_is_not_dominant_tt
 		NOT = {
-			has_idea = JAP_army_faction_tier_4_greater_1
-			has_idea = JAP_army_faction_tier_4_greater_2
-			has_idea = JAP_army_faction_tier_4_greater_3
-			has_idea = JAP_army_faction_tier_4
+			always = no # BN_MISSING_IDEA: JAP_army_faction_tier_4_greater_1
+			always = no # BN_MISSING_IDEA: JAP_army_faction_tier_4_greater_2
+			always = no # BN_MISSING_IDEA: JAP_army_faction_tier_4_greater_3
+			always = no # BN_MISSING_IDEA: JAP_army_faction_tier_4
 		}
 	}
 }
@@ -160,11 +79,11 @@ JAP_army_faction_is_not_subdued = {
 	custom_trigger_tooltip = {
 		tooltip = JAP_army_faction_is_not_subdued_tt
 		NOT = {
-			has_idea = JAP_army_faction_tier_1_equal_navy
-			has_idea = JAP_army_faction_tier_1_lesser_1
-			has_idea = JAP_army_faction_tier_1_lesser_2
-			has_idea = JAP_army_faction_tier_1_lesser_3 
-			has_idea = JAP_army_faction_tier_1
+			always = no # BN_MISSING_IDEA: JAP_army_faction_tier_1_equal_navy
+			always = no # BN_MISSING_IDEA: JAP_army_faction_tier_1_lesser_1
+			always = no # BN_MISSING_IDEA: JAP_army_faction_tier_1_lesser_2
+			always = no # BN_MISSING_IDEA: JAP_army_faction_tier_1_lesser_3
+			always = no # BN_MISSING_IDEA: JAP_army_faction_tier_1
 		}
 	}
 }
@@ -172,43 +91,43 @@ JAP_army_faction_is_not_subdued = {
 # from vanilla JAP_scripted_triggers.txt
 JAP_army_faction_is_tier_1 = {
 	OR = {
-		has_idea = JAP_army_faction_tier_1_equal_navy
-		has_idea = JAP_army_faction_tier_1_lesser_1
-		has_idea = JAP_army_faction_tier_1_lesser_2
-		has_idea = JAP_army_faction_tier_1_lesser_3 
-		has_idea = JAP_army_faction_tier_1
+		always = no # BN_MISSING_IDEA: JAP_army_faction_tier_1_equal_navy
+		always = no # BN_MISSING_IDEA: JAP_army_faction_tier_1_lesser_1
+		always = no # BN_MISSING_IDEA: JAP_army_faction_tier_1_lesser_2
+		always = no # BN_MISSING_IDEA: JAP_army_faction_tier_1_lesser_3
+		always = no # BN_MISSING_IDEA: JAP_army_faction_tier_1
 	}
 }
 
 # from vanilla JAP_scripted_triggers.txt
 JAP_army_faction_is_tier_2 = {
 	OR = {
-		has_idea = JAP_army_faction_tier_2_equal_navy
-		has_idea = JAP_army_faction_tier_2_greater_1
-		has_idea = JAP_army_faction_tier_2_lesser_1
-		has_idea = JAP_army_faction_tier_2_lesser_2
-		has_idea = JAP_army_faction_tier_2
+		always = no # BN_MISSING_IDEA: JAP_army_faction_tier_2_equal_navy
+		always = no # BN_MISSING_IDEA: JAP_army_faction_tier_2_greater_1
+		always = no # BN_MISSING_IDEA: JAP_army_faction_tier_2_lesser_1
+		always = no # BN_MISSING_IDEA: JAP_army_faction_tier_2_lesser_2
+		always = no # BN_MISSING_IDEA: JAP_army_faction_tier_2
 	}
 }
 
 # from vanilla JAP_scripted_triggers.txt
 JAP_army_faction_is_tier_3 = {
 	OR = {
-		has_idea = JAP_army_faction_tier_3_equal_navy
-		has_idea = JAP_army_faction_tier_3_greater_1
-		has_idea = JAP_army_faction_tier_3_greater_2
-		has_idea = JAP_army_faction_tier_3_lesser_1
-		has_idea = JAP_army_faction_tier_3
+		always = no # BN_MISSING_IDEA: JAP_army_faction_tier_3_equal_navy
+		always = no # BN_MISSING_IDEA: JAP_army_faction_tier_3_greater_1
+		always = no # BN_MISSING_IDEA: JAP_army_faction_tier_3_greater_2
+		always = no # BN_MISSING_IDEA: JAP_army_faction_tier_3_lesser_1
+		always = no # BN_MISSING_IDEA: JAP_army_faction_tier_3
 	}
 }
 
 # from vanilla JAP_scripted_triggers.txt
 JAP_army_faction_is_tier_4 = {
 	OR = {
-		has_idea = JAP_army_faction_tier_4_greater_1
-		has_idea = JAP_army_faction_tier_4_greater_2
-		has_idea = JAP_army_faction_tier_4_greater_3
-		has_idea = JAP_army_faction_tier_4
+		always = no # BN_MISSING_IDEA: JAP_army_faction_tier_4_greater_1
+		always = no # BN_MISSING_IDEA: JAP_army_faction_tier_4_greater_2
+		always = no # BN_MISSING_IDEA: JAP_army_faction_tier_4_greater_3
+		always = no # BN_MISSING_IDEA: JAP_army_faction_tier_4
 	}
 }
 
@@ -217,10 +136,10 @@ JAP_naval_faction_is_not_dominant = {
 	custom_trigger_tooltip = {
 		tooltip = JAP_naval_faction_is_not_dominant_tt
 		NOT = {
-			has_idea = JAP_naval_faction_tier_4_greater_1
-			has_idea = JAP_naval_faction_tier_4_greater_2
-			has_idea = JAP_naval_faction_tier_4_greater_3
-			has_idea = JAP_naval_faction_tier_4
+			always = no # BN_MISSING_IDEA: JAP_naval_faction_tier_4_greater_1
+			always = no # BN_MISSING_IDEA: JAP_naval_faction_tier_4_greater_2
+			always = no # BN_MISSING_IDEA: JAP_naval_faction_tier_4_greater_3
+			always = no # BN_MISSING_IDEA: JAP_naval_faction_tier_4
 		}
 	}
 }
@@ -230,11 +149,11 @@ JAP_naval_faction_is_not_subdued = {
 	custom_trigger_tooltip = {
 		tooltip = JAP_naval_faction_is_not_subdued_tt
 		NOT = {
-			has_idea = JAP_naval_faction_tier_1_equal_army
-			has_idea = JAP_naval_faction_tier_1_lesser_1
-			has_idea = JAP_naval_faction_tier_1_lesser_2
-			has_idea = JAP_naval_faction_tier_1_lesser_3 
-			has_idea = JAP_naval_faction_tier_1
+			always = no # BN_MISSING_IDEA: JAP_naval_faction_tier_1_equal_army
+			always = no # BN_MISSING_IDEA: JAP_naval_faction_tier_1_lesser_1
+			always = no # BN_MISSING_IDEA: JAP_naval_faction_tier_1_lesser_2
+			always = no # BN_MISSING_IDEA: JAP_naval_faction_tier_1_lesser_3
+			always = no # BN_MISSING_IDEA: JAP_naval_faction_tier_1
 		}
 	}
 }
@@ -242,43 +161,43 @@ JAP_naval_faction_is_not_subdued = {
 # from vanilla JAP_scripted_triggers.txt
 JAP_naval_faction_is_tier_1 = {
 	OR = {
-		has_idea = JAP_naval_faction_tier_1_equal_army
-		has_idea = JAP_naval_faction_tier_1_lesser_1
-		has_idea = JAP_naval_faction_tier_1_lesser_2
-		has_idea = JAP_naval_faction_tier_1_lesser_3 
-		has_idea = JAP_naval_faction_tier_1
+		always = no # BN_MISSING_IDEA: JAP_naval_faction_tier_1_equal_army
+		always = no # BN_MISSING_IDEA: JAP_naval_faction_tier_1_lesser_1
+		always = no # BN_MISSING_IDEA: JAP_naval_faction_tier_1_lesser_2
+		always = no # BN_MISSING_IDEA: JAP_naval_faction_tier_1_lesser_3
+		always = no # BN_MISSING_IDEA: JAP_naval_faction_tier_1
 	}
 }
 
 # from vanilla JAP_scripted_triggers.txt
 JAP_naval_faction_is_tier_2 = {
 	OR = {
-		has_idea = JAP_naval_faction_tier_2_equal_army
-		has_idea = JAP_naval_faction_tier_2_greater_1
-		has_idea = JAP_naval_faction_tier_2_lesser_1
-		has_idea = JAP_naval_faction_tier_2_lesser_2
-		has_idea = JAP_naval_faction_tier_2
+		always = no # BN_MISSING_IDEA: JAP_naval_faction_tier_2_equal_army
+		always = no # BN_MISSING_IDEA: JAP_naval_faction_tier_2_greater_1
+		always = no # BN_MISSING_IDEA: JAP_naval_faction_tier_2_lesser_1
+		always = no # BN_MISSING_IDEA: JAP_naval_faction_tier_2_lesser_2
+		always = no # BN_MISSING_IDEA: JAP_naval_faction_tier_2
 	}
 }
 
 # from vanilla JAP_scripted_triggers.txt
 JAP_naval_faction_is_tier_3 = {
 	OR = {
-		has_idea = JAP_naval_faction_tier_3_equal_army
-		has_idea = JAP_naval_faction_tier_3_greater_1
-		has_idea = JAP_naval_faction_tier_3_greater_2
-		has_idea = JAP_naval_faction_tier_3_lesser_1
-		has_idea = JAP_naval_faction_tier_3
+		always = no # BN_MISSING_IDEA: JAP_naval_faction_tier_3_equal_army
+		always = no # BN_MISSING_IDEA: JAP_naval_faction_tier_3_greater_1
+		always = no # BN_MISSING_IDEA: JAP_naval_faction_tier_3_greater_2
+		always = no # BN_MISSING_IDEA: JAP_naval_faction_tier_3_lesser_1
+		always = no # BN_MISSING_IDEA: JAP_naval_faction_tier_3
 	}
 }
 
 # from vanilla JAP_scripted_triggers.txt
 JAP_naval_faction_is_tier_4 = {
 	OR = {
-		has_idea = JAP_naval_faction_tier_4_greater_1
-		has_idea = JAP_naval_faction_tier_4_greater_2
-		has_idea = JAP_naval_faction_tier_4_greater_3
-		has_idea = JAP_naval_faction_tier_4
+		always = no # BN_MISSING_IDEA: JAP_naval_faction_tier_4_greater_1
+		always = no # BN_MISSING_IDEA: JAP_naval_faction_tier_4_greater_2
+		always = no # BN_MISSING_IDEA: JAP_naval_faction_tier_4_greater_3
+		always = no # BN_MISSING_IDEA: JAP_naval_faction_tier_4
 	}
 }
 
@@ -338,7 +257,6 @@ NOR_trotsky_not_in_mex = {
 
 # from vanilla PHI_scripted_triggers.txt
 PHI_SEA = { 
-	original_tag = PHI
 	has_dlc = "No Compromise, No Surrender"
 }
 
@@ -498,29 +416,16 @@ SOV_is_soviet_republic_tag_lax = {
 		tag = AZR
 		tag = UZB
 		tag = TMS
-		tag = KYR
-		tag = TAJ
-		tag = TAN
 
 		tag = DON 
 		tag = KUB 
-		tag = BUK 
-		tag = ALT 
 		tag = KAL 
 		tag = KAR 
 		tag = CRI 
 		tag = TAT 
 		tag = CIN 
 		tag = DAG 
-		tag = BYA 
-		tag = CKK 
-		tag = FER 
-		tag = YAK 
-		tag = VLA 
 		tag = KKP 
-		tag = YAM 
-		tag = TAY 
-		tag = OVO 
 		tag = NEN 
 		tag = KOM 
 		tag = ABK 
@@ -538,7 +443,6 @@ SOV_is_soviet_republic_tag_lax = {
 		tag = LIT
 		tag = POL
 		tag = FIN
-		tag = MON
 	}
 }
 
@@ -553,29 +457,16 @@ SOV_is_soviet_republic_tag_strict = {
 		tag = AZR
 		tag = UZB
 		tag = TMS
-		tag = KYR
-		tag = TAJ
-		tag = TAN
 
 		tag = DON 
 		tag = KUB 
-		tag = BUK 
-		tag = ALT 
 		tag = KAL 
 		tag = KAR 
 		tag = CRI 
 		tag = TAT 
 		tag = CIN 
 		tag = DAG 
-		tag = BYA 
-		tag = CKK 
-		tag = FER 
-		tag = YAK 
-		tag = VLA 
 		tag = KKP 
-		tag = YAM 
-		tag = TAY 
-		tag = OVO 
 		tag = NEN 
 		tag = KOM 
 		tag = ABK 
@@ -889,12 +780,12 @@ SWI_fascist_germany_exists = {
 # from vanilla SWI_scripted_triggers.txt
 SWI_has_any_spirit_of_helvetia = { 
 	OR = {
-		has_idea = SWI_spirit_of_helvetia_passive_peace
-		has_idea = SWI_spirit_of_helvetia_passive_war
-		has_idea = SWI_spirit_of_helvetia_defensive_peace
-		has_idea = SWI_spirit_of_helvetia_defensive_war
-		has_idea = SWI_spirit_of_helvetia_aggressive_peace
-		has_idea = SWI_spirit_of_helvetia_aggressive_war
+		always = no # BN_MISSING_IDEA: SWI_spirit_of_helvetia_passive_peace
+		always = no # BN_MISSING_IDEA: SWI_spirit_of_helvetia_passive_war
+		always = no # BN_MISSING_IDEA: SWI_spirit_of_helvetia_defensive_peace
+		always = no # BN_MISSING_IDEA: SWI_spirit_of_helvetia_defensive_war
+		always = no # BN_MISSING_IDEA: SWI_spirit_of_helvetia_aggressive_peace
+		always = no # BN_MISSING_IDEA: SWI_spirit_of_helvetia_aggressive_war
 	}
 }
 
@@ -1261,33 +1152,12 @@ WTT_is_chinese_warlord = {
 		original_tag = XSM
 		original_tag = SIK
 		original_tag = SHX
-		original_tag = GDC
-		original_tag = XIC
-		original_tag = SND
 		original_tag = SIC
-		original_tag = KHM
-		original_tag = NXM
-		original_tag = GSM
-		original_tag = HBC
 	}
 }
 
 # from vanilla 00_scripted_triggers.txt
-can_unlock_second_track_of_sf_doctrine = {
-	if = {
-		limit = { check_variable = { sf_trees > 1 } }
-		custom_trigger_tooltip = {
-			tooltip = can_unlock_second_track_special_forces_doctrine_yes
-			check_variable = { sf_trees > 1 }
-		}
-	}
-	else = {
-		custom_trigger_tooltip = {
-			tooltip = can_unlock_second_track_special_forces_doctrine_no
-			always = no
-		}
-	}
-}
+# BN: can_unlock_second_track_of_sf_doctrine removed (unused)
 
 # from vanilla 00_scripted_triggers.txt
 has_aat = {
@@ -1315,40 +1185,12 @@ is_chinese_warlord = {
 		original_tag = SHX
 		original_tag = XSM
 		original_tag = SIK
-		original_tag = GDC
-		original_tag = SND
 		original_tag = SIC
-		original_tag = NXM
-		original_tag = GSM
-		original_tag = XIC
-		original_tag = KHM
-		original_tag = KUM
-		original_tag = HBC
 	}
 }
 
 # from vanilla CHI_scripted_triggers.txt
-is_independent_china_or_warlord = { 
-	OR = {
-		original_tag = CHI
-		original_tag = PRC
-		original_tag = GXC
-		original_tag = YUN
-		original_tag = SHX
-		original_tag = XSM
-		original_tag = GDC
-		original_tag = SND
-		original_tag = SIC
-		original_tag = NXM
-		original_tag = GSM
-		original_tag = XIC
-		original_tag = KHM
-		original_tag = KUM
-		original_tag = RNG
-		original_tag = HBC
-	}
-	is_subject = no
-}
+# BN: is_independent_china_or_warlord removed (unused)
 
 # from vanilla CHI_scripted_triggers.txt
 is_literally_china = {
@@ -1360,16 +1202,7 @@ is_literally_china = {
 		original_tag = SHX
 		original_tag = XSM
 		original_tag = SIK
-		original_tag = GDC
-		original_tag = SND
 		original_tag = SIC
-		original_tag = NXM
-		original_tag = GSM
-		original_tag = XIC
-		original_tag = KHM
-		original_tag = KUM
-		original_tag = RNG
-		original_tag = HBC
 	}
 }
 
@@ -1385,25 +1218,11 @@ is_post_ww2_era = {
 is_raj_or_raj_inheritor = {
 	OR = {
 		original_tag = RAJ
-		original_tag = BAN
-		original_tag = PAK
 	}
 }
 
 # from vanilla WTT_scripted_triggers.txt
-is_state_japan_wants = {
-	OR = {
-		state = 743 
-		state = 608 
-		state = 326 
-		state = 729 
-		state = 728 
-		state = 591 
-		state = 597 
-		state = 614 
-		state = 1038 
-	}
-}
+is_state_japan_wants = { always = no } # BN: vanilla region/state ids do not match the Magna Europa map
 
 # from vanilla SWI_scripted_triggers.txt
 is_suitable_fascist_major = { 
@@ -1442,9 +1261,7 @@ should_have_austrian_medals_trigger = {
 }
 
 # from vanilla unit_medals_scripted_triggers.txt
-should_have_chilean_medals_trigger = {
-	original_tag = CHL
-}
+should_have_chilean_medals_trigger = { always = no } # BN: no Chile in this mod
 
 # from vanilla unit_medals_scripted_triggers.txt
 should_have_czechoslovak_medals_trigger = {
@@ -1482,18 +1299,18 @@ wuw_HUN_does_not_have_trianon = {
 	    tooltip = wuw_HUN_does_not_have_trianon_tt		
 	    NOT = {
 	    	OR = {
-	    		has_idea = HUN_treaty_of_triannon
-	    		has_idea = HUN_treaty_of_triannon_aat
-	    		has_idea = HUN_treaty_of_triannon_wuw
-	    		has_idea = HUN_treaty_of_triannon_aat_wuw
-	    		has_idea = HUN_treaty_of_triannon_2
-	    		has_idea = HUN_treaty_of_triannon_3
-	    		has_idea = HUN_treaty_of_triannon_wuw_no_army_exp_debuff
-	    		has_idea = HUN_treaty_of_triannon_aat_wuw_no_army_exp_debuff
-	    		has_idea = HUN_treaty_of_triannon_wuw_no_air_debuff
-	    		has_idea = HUN_treaty_of_triannon_aat_wuw_no_air_debuff
-	    		has_idea = HUN_treaty_of_triannon_wuw_no_air_or_army_debuff
-	    		has_idea = HUN_treaty_of_triannon_aat_wuw_no_air_or_army_debuff
+	    		always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon
+	    		always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_aat
+	    		always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_wuw
+	    		always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_aat_wuw
+	    		always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_2
+	    		always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_3
+	    		always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_wuw_no_army_exp_debuff
+	    		always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_aat_wuw_no_army_exp_debuff
+	    		always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_wuw_no_air_debuff
+	    		always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_aat_wuw_no_air_debuff
+	    		always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_wuw_no_air_or_army_debuff
+	    		always = no # BN_MISSING_IDEA: HUN_treaty_of_triannon_aat_wuw_no_air_or_army_debuff
 	    	}
 	    }
 	}

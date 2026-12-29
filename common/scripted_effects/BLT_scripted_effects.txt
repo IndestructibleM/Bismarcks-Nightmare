@@ -3,13 +3,13 @@
 LIT_iron_wolf_up_effect = {
 	if = {
 		limit = {
-			has_idea = LIT_iron_wolf_idea_good_2
+			always = no # BN_MISSING_IDEA: LIT_iron_wolf_idea_good_2
 		}
 		add_stability = 0.1
 	}
 	else_if = {
 		limit = {
-			has_idea = LIT_iron_wolf_idea_good_1
+			always = no # BN_MISSING_IDEA: LIT_iron_wolf_idea_good_1
 		}
 		swap_ideas = {
 			remove_idea = LIT_iron_wolf_idea_good_1
@@ -18,7 +18,7 @@ LIT_iron_wolf_up_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = LIT_iron_wolf_idea_good_1
+			always = no # BN_MISSING_IDEA: LIT_iron_wolf_idea_good_1
 		}
 		swap_ideas = {
 			remove_idea = LIT_iron_wolf_idea_good_1
@@ -27,7 +27,7 @@ LIT_iron_wolf_up_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = LIT_iron_wolf_idea_bad_1
+			always = no # BN_MISSING_IDEA: LIT_iron_wolf_idea_bad_1
 		}
 		swap_ideas = {
 			remove_idea = LIT_iron_wolf_idea_bad_1
@@ -36,7 +36,7 @@ LIT_iron_wolf_up_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = LIT_iron_wolf_idea_bad_2
+			always = no # BN_MISSING_IDEA: LIT_iron_wolf_idea_bad_2
 		}
 		swap_ideas = {
 			remove_idea = LIT_iron_wolf_idea_bad_2
@@ -45,7 +45,7 @@ LIT_iron_wolf_up_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = LIT_iron_wolf_idea_bad_3
+			always = no # BN_MISSING_IDEA: LIT_iron_wolf_idea_bad_3
 		}
 		swap_ideas = {
 			remove_idea = LIT_iron_wolf_idea_bad_3
@@ -54,7 +54,7 @@ LIT_iron_wolf_up_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = LIT_iron_wolf_idea_bad_4
+			always = no # BN_MISSING_IDEA: LIT_iron_wolf_idea_bad_4
 		}
 		swap_ideas = {
 			remove_idea = LIT_iron_wolf_idea_bad_4
@@ -66,7 +66,7 @@ LIT_iron_wolf_up_effect = {
 LIT_iron_wolf_down_effect = {
 	if = {
 		limit = {
-			has_idea = LIT_iron_wolf_idea_bad_4
+			always = no # BN_MISSING_IDEA: LIT_iron_wolf_idea_bad_4
 		}
 		if = { #Easier civil war for AI on historical since we don't want historical Lithuanian AI to join the Axis and so on
 			limit = {
@@ -113,7 +113,7 @@ LIT_iron_wolf_down_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = LIT_iron_wolf_idea_bad_3
+			always = no # BN_MISSING_IDEA: LIT_iron_wolf_idea_bad_3
 		}
 		swap_ideas = {
 			remove_idea = LIT_iron_wolf_idea_bad_3
@@ -122,7 +122,7 @@ LIT_iron_wolf_down_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = LIT_iron_wolf_idea_bad_2
+			always = no # BN_MISSING_IDEA: LIT_iron_wolf_idea_bad_2
 		}
 		swap_ideas = {
 			remove_idea = LIT_iron_wolf_idea_bad_2
@@ -131,7 +131,7 @@ LIT_iron_wolf_down_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = LIT_iron_wolf_idea_bad_1
+			always = no # BN_MISSING_IDEA: LIT_iron_wolf_idea_bad_1
 		}
 		swap_ideas = {
 			remove_idea = LIT_iron_wolf_idea_bad_1
@@ -140,7 +140,7 @@ LIT_iron_wolf_down_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = LIT_iron_wolf_idea_good_1
+			always = no # BN_MISSING_IDEA: LIT_iron_wolf_idea_good_1
 		}
 		swap_ideas = {
 			remove_idea = LIT_iron_wolf_idea_good_1
@@ -149,7 +149,7 @@ LIT_iron_wolf_down_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = LIT_iron_wolf_idea_good_2
+			always = no # BN_MISSING_IDEA: LIT_iron_wolf_idea_good_2
 		}
 		swap_ideas = {
 			remove_idea = LIT_iron_wolf_idea_good_2
@@ -162,37 +162,37 @@ LIT_iron_wolf_down_effect = {
 LIT_remove_iron_wolf_effect = {
 	if = {
 		limit = {
-			has_idea = LIT_iron_wolf_idea_bad_4
+			always = no # BN_MISSING_IDEA: LIT_iron_wolf_idea_bad_4
 		}
 		remove_ideas = LIT_iron_wolf_idea_bad_4
 	}
 	else_if = {
 		limit = {
-			has_idea = LIT_iron_wolf_idea_bad_3
+			always = no # BN_MISSING_IDEA: LIT_iron_wolf_idea_bad_3
 		}
 		remove_ideas = LIT_iron_wolf_idea_bad_3
 	}
 	else_if = {
 		limit = {
-			has_idea = LIT_iron_wolf_idea_bad_2
+			always = no # BN_MISSING_IDEA: LIT_iron_wolf_idea_bad_2
 		}
 		remove_ideas = LIT_iron_wolf_idea_bad_2
 	}
 	else_if = {
 		limit = {
-			has_idea = LIT_iron_wolf_idea_bad_1
+			always = no # BN_MISSING_IDEA: LIT_iron_wolf_idea_bad_1
 		}
 		remove_ideas = LIT_iron_wolf_idea_bad_1
 	}
 	else_if = {
 		limit = {
-			has_idea = LIT_iron_wolf_idea_good_1
+			always = no # BN_MISSING_IDEA: LIT_iron_wolf_idea_good_1
 		}
 		remove_ideas = LIT_iron_wolf_idea_good_1
 	}
 	else_if = {
 		limit = {
-			has_idea = LIT_iron_wolf_idea_good_2
+			always = no # BN_MISSING_IDEA: LIT_iron_wolf_idea_good_2
 		}
 		remove_ideas = LIT_iron_wolf_idea_good_2
 	}
@@ -202,7 +202,7 @@ LIT_remove_iron_wolf_effect = {
 EST_vaps_down_effect = {
 	if = {
 		limit = {
-			has_idea = EST_vaps_idea_4
+			always = no # BN_MISSING_IDEA: EST_vaps_idea_4
 		}
 		if = { #Easier civil war for AI on historical since we don't want historical Estonian AI to puppet Finland and form the Fino-Ugra Empire
 			limit = {
@@ -238,7 +238,7 @@ EST_vaps_down_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = EST_vaps_idea_3
+			always = no # BN_MISSING_IDEA: EST_vaps_idea_3
 		}
 		swap_ideas = {
 			remove_idea = EST_vaps_idea_3
@@ -247,7 +247,7 @@ EST_vaps_down_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = EST_vaps_idea_2
+			always = no # BN_MISSING_IDEA: EST_vaps_idea_2
 		}
 		swap_ideas = {
 			remove_idea = EST_vaps_idea_2
@@ -256,7 +256,7 @@ EST_vaps_down_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = EST_vaps_idea_1
+			always = no # BN_MISSING_IDEA: EST_vaps_idea_1
 		}
 		swap_ideas = {
 			remove_idea = EST_vaps_idea_1
@@ -268,12 +268,12 @@ EST_vaps_down_effect = {
 EST_vaps_up_effect = {
 	if = {
 		limit = {
-			has_idea = EST_vaps_idea_1
+			always = no # BN_MISSING_IDEA: EST_vaps_idea_1
 		}
 	}
 	else_if = {
 		limit = {
-			has_idea = EST_vaps_idea_2
+			always = no # BN_MISSING_IDEA: EST_vaps_idea_2
 		}
 		swap_ideas = {
 			remove_idea = EST_vaps_idea_2
@@ -282,7 +282,7 @@ EST_vaps_up_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = EST_vaps_idea_3
+			always = no # BN_MISSING_IDEA: EST_vaps_idea_3
 		}
 		swap_ideas = {
 			remove_idea = EST_vaps_idea_3
@@ -291,7 +291,7 @@ EST_vaps_up_effect = {
 	}
 	else_if = {
 		limit = {
-			has_idea = EST_vaps_idea_4
+			always = no # BN_MISSING_IDEA: EST_vaps_idea_4
 		}
 		swap_ideas = {
 			remove_idea = EST_vaps_idea_4
@@ -303,25 +303,25 @@ EST_vaps_up_effect = {
 remove_vaps_effect = {
 	if = {
 		limit = {
-			has_idea = EST_vaps_idea_4
+			always = no # BN_MISSING_IDEA: EST_vaps_idea_4
 		}
 		remove_ideas = EST_vaps_idea_4
 	}
 	else_if = {
 		limit = {
-			has_idea = EST_vaps_idea_3
+			always = no # BN_MISSING_IDEA: EST_vaps_idea_3
 		}
 		remove_ideas = EST_vaps_idea_3
 	}
 	else_if = {
 		limit = {
-			has_idea = EST_vaps_idea_2
+			always = no # BN_MISSING_IDEA: EST_vaps_idea_2
 		}
 		remove_ideas = EST_vaps_idea_2
 	}
 	else_if = {
 		limit = {
-			has_idea = EST_vaps_idea_1
+			always = no # BN_MISSING_IDEA: EST_vaps_idea_1
 		}
 		remove_ideas = EST_vaps_idea_1
 	}
@@ -330,19 +330,19 @@ remove_vaps_effect = {
 remove_perkonkrust_effect = {
 	if = {
 		limit = {
-			has_idea = LAT_perkonkrust_idea_neu_1
+			always = no # BN_MISSING_IDEA: LAT_perkonkrust_idea_neu_1
 		}
 		remove_ideas = LAT_perkonkrust_idea_neu_1
 	}
 	else_if = {
 		limit = {
-			has_idea = LAT_perkonkrust_idea
+			always = no # BN_MISSING_IDEA: LAT_perkonkrust_idea
 		}
 		remove_ideas = LAT_perkonkrust_idea
 	}
 	else_if = {
 		limit = {
-			has_idea = perkonkrust_fas_idea_1
+			always = no # BN_MISSING_IDEA: perkonkrust_fas_idea_1
 		}
 		remove_ideas = perkonkrust_fas_idea_1
 	}
@@ -510,11 +510,11 @@ claim_greater_LIT_effect = {
 }
 remove_all_temp_boosts_baltic = {
 	if = {
-		limit = { has_idea = BALTIC_disloyal_parliament }
+		limit = { always = no } # BN_MISSING_IDEA: BALTIC_disloyal_parliament
 		remove_ideas = BALTIC_disloyal_parliament
 	}
 	if = {
-		limit = { has_idea = BALTIC_restore_workers_republic_idea }
+		limit = { always = no } # BN_MISSING_IDEA: BALTIC_restore_workers_republic_idea
 		remove_ideas = BALTIC_restore_workers_republic_idea
 	}
 }

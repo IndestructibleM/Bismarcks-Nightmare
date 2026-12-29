@@ -1243,19 +1243,19 @@ NOR_deploy_prep_comm_damage = {
 NOR_remove_broken_gun = {
 	if = {
 		limit = {
-			has_idea = NOR_broken_gun_ns
+			always = no # BN_MISSING_IDEA: NOR_broken_gun_ns
 		}
 		remove_ideas = { NOR_broken_gun_ns }
 	}
 	else_if = {
 		limit = {
-			has_idea = NOR_broken_gun_ns_2
+			always = no # BN_MISSING_IDEA: NOR_broken_gun_ns_2
 		}
 		remove_ideas = { NOR_broken_gun_ns_2 }
 	}
 	else_if = {
 		limit = {
-			has_idea = NOR_broken_gun_ns_3
+			always = no # BN_MISSING_IDEA: NOR_broken_gun_ns_3
 		}
 		remove_ideas = { NOR_broken_gun_ns_3 }
 	}
@@ -1506,7 +1506,7 @@ NOR_set_as_government_hq = {
 NOR_reduce_hard_thirties_ns = {
 	if = {
 		limit = {
-			has_idea = NOR_the_hard_thirties_ns
+			always = no # BN_MISSING_IDEA: NOR_the_hard_thirties_ns
 		}
 		swap_ideas = {
 			remove_idea = NOR_the_hard_thirties_ns
@@ -1515,7 +1515,7 @@ NOR_reduce_hard_thirties_ns = {
 	}
 	else_if = {
 		limit = {
-			has_idea = NOR_the_hard_thirties_ns_2
+			always = no # BN_MISSING_IDEA: NOR_the_hard_thirties_ns_2
 		}
 		swap_ideas = {
 			remove_idea = NOR_the_hard_thirties_ns_2
@@ -1524,7 +1524,7 @@ NOR_reduce_hard_thirties_ns = {
 	}
 	else_if = {
 		limit = {
-			has_idea = NOR_the_hard_thirties_ns_3
+			always = no # BN_MISSING_IDEA: NOR_the_hard_thirties_ns_3
 		}
 		remove_ideas = { NOR_the_hard_thirties_ns_3 }
 	}

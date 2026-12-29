@@ -89,7 +89,7 @@ SWI_absolute_neutrality_decisions_category = {
 				always = no # BN_MISSING_FOCUS: SWI_join_france
 			}
 		}
-		has_idea = SWI_swiss_neutrality 		
+		always = no # BN_MISSING_IDEA: SWI_swiss_neutrality
 	}
 
 	#scripted_gui = SWI_absolute_neutrality_decisions_ui

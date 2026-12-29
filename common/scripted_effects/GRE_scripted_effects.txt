@@ -292,19 +292,19 @@ GRE_default_on_debt_effect = {
 		clear_variable = GRE_debt_to_the_ifc_paid_var
 		if = {
 			limit = {
-				has_idea = GRE_debt_to_the_ifc
+				always = no # BN_MISSING_IDEA: GRE_debt_to_the_ifc
 			}
 			remove_ideas = GRE_debt_to_the_ifc
 		}
 		else_if = {
 			limit = {
-				has_idea = GRE_debt_to_the_ifc_2
+				always = no # BN_MISSING_IDEA: GRE_debt_to_the_ifc_2
 			}
 			remove_ideas = GRE_debt_to_the_ifc_2
 		}
 		if = {
 			limit = {
-				has_idea = GRE_debt_to_the_ifc_3
+				always = no # BN_MISSING_IDEA: GRE_debt_to_the_ifc_3
 			}
 			remove_ideas = GRE_debt_to_the_ifc_3
 		}
@@ -322,19 +322,19 @@ GRE_political_instability_update_effect = {
 			}
 			if = {
 				limit = {
-					NOT = { has_idea = GRE_loyal_monarchists }
+					NOT = { always = no } # BN_MISSING_IDEA: GRE_loyal_monarchists
 				}
 				add_ideas = GRE_loyal_monarchists
 			}
 			if = {
 				limit = {
-					has_idea = GRE_friendly_monarchists
+					always = no # BN_MISSING_IDEA: GRE_friendly_monarchists
 				}
 				remove_ideas = GRE_friendly_monarchists
 			}
 			if = {
 				limit = {
-					has_idea = GRE_hostile_monarchists
+					always = no # BN_MISSING_IDEA: GRE_hostile_monarchists
 				}
 				remove_ideas = GRE_hostile_monarchists
 			}
@@ -345,19 +345,19 @@ GRE_political_instability_update_effect = {
 			}
 			if = {
 				limit = {
-					NOT = { has_idea = GRE_friendly_monarchists }
+					NOT = { always = no } # BN_MISSING_IDEA: GRE_friendly_monarchists
 				}
 				add_ideas = GRE_friendly_monarchists
 			}
 			if = {
 				limit = {
-					has_idea = GRE_loyal_monarchists
+					always = no # BN_MISSING_IDEA: GRE_loyal_monarchists
 				}
 				remove_ideas = GRE_loyal_monarchists
 			}
 			if = {
 				limit = {
-					has_idea = GRE_hostile_monarchists
+					always = no # BN_MISSING_IDEA: GRE_hostile_monarchists
 				}
 				remove_ideas = GRE_hostile_monarchists
 			}
@@ -368,19 +368,19 @@ GRE_political_instability_update_effect = {
 			}
 			if = {
 				limit = {
-					NOT = { has_idea = GRE_hostile_monarchists }
+					NOT = { always = no } # BN_MISSING_IDEA: GRE_hostile_monarchists
 				}
 				add_ideas = GRE_hostile_monarchists
 			}
 			if = {
 				limit = {
-					has_idea = GRE_loyal_monarchists
+					always = no # BN_MISSING_IDEA: GRE_loyal_monarchists
 				}
 				remove_ideas = GRE_loyal_monarchists
 			}
 			if = {
 				limit = {
-					has_idea = GRE_friendly_monarchists
+					always = no # BN_MISSING_IDEA: GRE_friendly_monarchists
 				}
 				remove_ideas = GRE_friendly_monarchists
 			}
@@ -388,19 +388,19 @@ GRE_political_instability_update_effect = {
 		else = { #INDIFFERENT/INCONSEQUENTIAL MONARCHISTS
 			if = {
 				limit = {
-					has_idea = GRE_loyal_monarchists
+					always = no # BN_MISSING_IDEA: GRE_loyal_monarchists
 				}
 				remove_ideas = GRE_loyal_monarchists
 			}
 			if = {
 				limit = {
-					has_idea = GRE_friendly_monarchists
+					always = no # BN_MISSING_IDEA: GRE_friendly_monarchists
 				}
 				remove_ideas = GRE_friendly_monarchists
 			}
 			if = {
 				limit = {
-					has_idea = GRE_hostile_monarchists
+					always = no # BN_MISSING_IDEA: GRE_hostile_monarchists
 				}
 				remove_ideas = GRE_hostile_monarchists
 			}
@@ -413,19 +413,19 @@ GRE_political_instability_update_effect = {
 			}
 			if = {
 				limit = {
-					NOT = { has_idea = GRE_loyal_republicans }
+					NOT = { always = no } # BN_MISSING_IDEA: GRE_loyal_republicans
 				}
 				add_ideas = GRE_loyal_republicans
 			}
 			if = {
 				limit = {
-					has_idea = GRE_friendly_republicans
+					always = no # BN_MISSING_IDEA: GRE_friendly_republicans
 				}
 				remove_ideas = GRE_friendly_republicans
 			}
 			if = {
 				limit = {
-					has_idea = GRE_hostile_republicans
+					always = no # BN_MISSING_IDEA: GRE_hostile_republicans
 				}
 				remove_ideas = GRE_hostile_republicans
 			}
@@ -436,19 +436,19 @@ GRE_political_instability_update_effect = {
 			}
 			if = {
 				limit = {
-					NOT = { has_idea = GRE_friendly_republicans }
+					NOT = { always = no } # BN_MISSING_IDEA: GRE_friendly_republicans
 				}
 				add_ideas = GRE_friendly_republicans
 			}
 			if = {
 				limit = {
-					has_idea = GRE_loyal_republicans
+					always = no # BN_MISSING_IDEA: GRE_loyal_republicans
 				}
 				remove_ideas = GRE_loyal_republicans
 			}
 			if = {
 				limit = {
-					has_idea = GRE_hostile_republicans
+					always = no # BN_MISSING_IDEA: GRE_hostile_republicans
 				}
 				remove_ideas = GRE_hostile_republicans
 			}
@@ -459,19 +459,19 @@ GRE_political_instability_update_effect = {
 			}
 			if = {
 				limit = {
-					NOT = { has_idea = GRE_hostile_republicans }
+					NOT = { always = no } # BN_MISSING_IDEA: GRE_hostile_republicans
 				}
 				add_ideas = GRE_hostile_republicans
 			}
 			if = {
 				limit = {
-					has_idea = GRE_loyal_republicans
+					always = no # BN_MISSING_IDEA: GRE_loyal_republicans
 				}
 				remove_ideas = GRE_loyal_republicans
 			}
 			if = {
 				limit = {
-					has_idea = GRE_friendly_republicans
+					always = no # BN_MISSING_IDEA: GRE_friendly_republicans
 				}
 				remove_ideas = GRE_friendly_republicans
 			}
@@ -479,19 +479,19 @@ GRE_political_instability_update_effect = {
 		else = { #INDIFFERENT/INCONSEQUENTIAL REPUBLICANS
 			if = {
 				limit = {
-					has_idea = GRE_loyal_republicans
+					always = no # BN_MISSING_IDEA: GRE_loyal_republicans
 				}
 				remove_ideas = GRE_loyal_republicans
 			}
 			if = {
 				limit = {
-					has_idea = GRE_friendly_republicans
+					always = no # BN_MISSING_IDEA: GRE_friendly_republicans
 				}
 				remove_ideas = GRE_friendly_republicans
 			}
 			if = {
 				limit = {
-					has_idea = GRE_hostile_republicans
+					always = no # BN_MISSING_IDEA: GRE_hostile_republicans
 				}
 				remove_ideas = GRE_hostile_republicans
 			}
@@ -504,19 +504,19 @@ GRE_political_instability_update_effect = {
 			}
 			if = {
 				limit = {
-					NOT = { has_idea = GRE_loyal_communists }
+					NOT = { always = no } # BN_MISSING_IDEA: GRE_loyal_communists
 				}
 				add_ideas = GRE_loyal_communists
 			}
 			if = {
 				limit = {
-					has_idea = GRE_friendly_communists
+					always = no # BN_MISSING_IDEA: GRE_friendly_communists
 				}
 				remove_ideas = GRE_friendly_communists
 			}
 			if = {
 				limit = {
-					has_idea = GRE_hostile_communists
+					always = no # BN_MISSING_IDEA: GRE_hostile_communists
 				}
 				remove_ideas = GRE_hostile_communists
 			}
@@ -527,19 +527,19 @@ GRE_political_instability_update_effect = {
 			}
 			if = {
 				limit = {
-					NOT = { has_idea = GRE_friendly_communists }
+					NOT = { always = no } # BN_MISSING_IDEA: GRE_friendly_communists
 				}
 				add_ideas = GRE_friendly_communists
 			}
 			if = {
 				limit = {
-					has_idea = GRE_loyal_communists
+					always = no # BN_MISSING_IDEA: GRE_loyal_communists
 				}
 				remove_ideas = GRE_loyal_communists
 			}
 			if = {
 				limit = {
-					has_idea = GRE_hostile_communists
+					always = no # BN_MISSING_IDEA: GRE_hostile_communists
 				}
 				remove_ideas = GRE_hostile_communists
 			}
@@ -550,19 +550,19 @@ GRE_political_instability_update_effect = {
 			}
 			if = {
 				limit = {
-					NOT = { has_idea = GRE_hostile_communists }
+					NOT = { always = no } # BN_MISSING_IDEA: GRE_hostile_communists
 				}
 				add_ideas = GRE_hostile_communists
 			}
 			if = {
 				limit = {
-					has_idea = GRE_loyal_communists
+					always = no # BN_MISSING_IDEA: GRE_loyal_communists
 				}
 				remove_ideas = GRE_loyal_communists
 			}
 			if = {
 				limit = {
-					has_idea = GRE_friendly_communists
+					always = no # BN_MISSING_IDEA: GRE_friendly_communists
 				}
 				remove_ideas = GRE_friendly_communists
 			}
@@ -570,19 +570,19 @@ GRE_political_instability_update_effect = {
 		else = { #INDIFFERENT/INCONSEQUENTIAL COMMUNISTS
 			if = {
 				limit = {
-					has_idea = GRE_loyal_communists
+					always = no # BN_MISSING_IDEA: GRE_loyal_communists
 				}
 				remove_ideas = GRE_loyal_communists
 			}
 			if = {
 				limit = {
-					has_idea = GRE_friendly_communists
+					always = no # BN_MISSING_IDEA: GRE_friendly_communists
 				}
 				remove_ideas = GRE_friendly_communists
 			}
 			if = {
 				limit = {
-					has_idea = GRE_hostile_communists
+					always = no # BN_MISSING_IDEA: GRE_hostile_communists
 				}
 				remove_ideas = GRE_hostile_communists
 			}
@@ -595,19 +595,19 @@ GRE_political_instability_update_effect = {
 			}
 			if = {
 				limit = {
-					NOT = { has_idea = GRE_loyal_fascists }
+					NOT = { always = no } # BN_MISSING_IDEA: GRE_loyal_fascists
 				}
 				add_ideas = GRE_loyal_fascists
 			}
 			if = {
 				limit = {
-					has_idea = GRE_friendly_fascists
+					always = no # BN_MISSING_IDEA: GRE_friendly_fascists
 				}
 				remove_ideas = GRE_friendly_fascists
 			}
 			if = {
 				limit = {
-					has_idea = GRE_hostile_fascists
+					always = no # BN_MISSING_IDEA: GRE_hostile_fascists
 				}
 				remove_ideas = GRE_hostile_fascists
 			}
@@ -618,19 +618,19 @@ GRE_political_instability_update_effect = {
 			}
 			if = {
 				limit = {
-					NOT = { has_idea = GRE_friendly_fascists }
+					NOT = { always = no } # BN_MISSING_IDEA: GRE_friendly_fascists
 				}
 				add_ideas = GRE_friendly_fascists
 			}
 			if = {
 				limit = {
-					has_idea = GRE_loyal_fascists
+					always = no # BN_MISSING_IDEA: GRE_loyal_fascists
 				}
 				remove_ideas = GRE_loyal_fascists
 			}
 			if = {
 				limit = {
-					has_idea = GRE_hostile_fascists
+					always = no # BN_MISSING_IDEA: GRE_hostile_fascists
 				}
 				remove_ideas = GRE_hostile_fascists
 			}
@@ -641,19 +641,19 @@ GRE_political_instability_update_effect = {
 			}
 			if = {
 				limit = {
-					NOT = { has_idea = GRE_hostile_fascists }
+					NOT = { always = no } # BN_MISSING_IDEA: GRE_hostile_fascists
 				}
 				add_ideas = GRE_hostile_fascists
 			}
 			if = {
 				limit = {
-					has_idea = GRE_loyal_fascists
+					always = no # BN_MISSING_IDEA: GRE_loyal_fascists
 				}
 				remove_ideas = GRE_loyal_fascists
 			}
 			if = {
 				limit = {
-					has_idea = GRE_friendly_fascists
+					always = no # BN_MISSING_IDEA: GRE_friendly_fascists
 				}
 				remove_ideas = GRE_friendly_fascists
 			}
@@ -661,19 +661,19 @@ GRE_political_instability_update_effect = {
 		else = { #INDIFFERENT/INCONSEQUENTIAL FASCISTS
 			if = {
 				limit = {
-					has_idea = GRE_loyal_fascists
+					always = no # BN_MISSING_IDEA: GRE_loyal_fascists
 				}
 				remove_ideas = GRE_loyal_fascists
 			}
 			if = {
 				limit = {
-					has_idea = GRE_friendly_fascists
+					always = no # BN_MISSING_IDEA: GRE_friendly_fascists
 				}
 				remove_ideas = GRE_friendly_fascists
 			}
 			if = {
 				limit = {
-					has_idea = GRE_hostile_fascists
+					always = no # BN_MISSING_IDEA: GRE_hostile_fascists
 				}
 				remove_ideas = GRE_hostile_fascists
 			}

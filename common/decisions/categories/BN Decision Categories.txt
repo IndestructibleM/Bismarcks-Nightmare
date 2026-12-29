@@ -1,0 +1,4 @@
+release_decisions_cat = {
+	allowed = { always = no }
+    visible = { has_global_flag = Release_Decisions_Enabled }
+}

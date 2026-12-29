@@ -258,6 +258,7 @@ focus_tree = {
         ai_will_do = {
             factor = 2
         }
+        will_lead_to_war_with = GER
         cost = 5
         completion_reward = {
             every_faction_member = {

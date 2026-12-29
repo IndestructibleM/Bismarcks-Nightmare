@@ -127,7 +127,7 @@ SPR_concessions_to_the_left_increase = {
 	if = {
 		limit = {
 			always = no # BN_MISSING_FOCUS: SPA_a_great_spain
-			has_idea = SPR_national_strikes_4
+			always = no # BN_MISSING_IDEA: SPR_national_strikes_4
 		}
 		swap_ideas = {
 			remove_idea = SPR_national_strikes_4
@@ -137,7 +137,7 @@ SPR_concessions_to_the_left_increase = {
 	else_if = {
 		limit = {
 			always = no # BN_MISSING_FOCUS: SPA_a_great_spain
-			has_idea = SPR_national_strikes_3
+			always = no # BN_MISSING_IDEA: SPR_national_strikes_3
 		}
 		swap_ideas = {
 			remove_idea = SPR_national_strikes_3
@@ -147,7 +147,7 @@ SPR_concessions_to_the_left_increase = {
 	else_if = {
 		limit = {
 			always = no # BN_MISSING_FOCUS: SPA_a_great_spain
-			has_idea = SPR_national_strikes_2
+			always = no # BN_MISSING_IDEA: SPR_national_strikes_2
 		}
 		swap_ideas = {
 			remove_idea = SPR_national_strikes_2
@@ -157,7 +157,7 @@ SPR_concessions_to_the_left_increase = {
 	else_if = {
 		limit = {
 			always = no # BN_MISSING_FOCUS: SPA_a_great_spain
-			has_idea = SPR_national_strikes_1
+			always = no # BN_MISSING_IDEA: SPR_national_strikes_1
 		}
 		swap_ideas = {
 			remove_idea = SPR_national_strikes_1
@@ -167,7 +167,7 @@ SPR_concessions_to_the_left_increase = {
 	if = {
 		limit = {
 			always = no # BN_MISSING_FOCUS: SPR_the_popular_front
-			has_idea = SPR_national_strikes_8
+			always = no # BN_MISSING_IDEA: SPR_national_strikes_8
 		}
 		swap_ideas = {
 			remove_idea = SPR_national_strikes_8
@@ -177,7 +177,7 @@ SPR_concessions_to_the_left_increase = {
 	else_if = {
 		limit = {
 			always = no # BN_MISSING_FOCUS: SPR_the_popular_front
-			has_idea = SPR_national_strikes_3
+			always = no # BN_MISSING_IDEA: SPR_national_strikes_3
 		}
 		swap_ideas = {
 			remove_idea = SPR_national_strikes_3
@@ -187,7 +187,7 @@ SPR_concessions_to_the_left_increase = {
 	else_if = {
 		limit = {
 			always = no # BN_MISSING_FOCUS: SPR_the_popular_front
-			has_idea = SPR_national_strikes_7
+			always = no # BN_MISSING_IDEA: SPR_national_strikes_7
 		}
 		swap_ideas = {
 			remove_idea = SPR_national_strikes_7
@@ -197,7 +197,7 @@ SPR_concessions_to_the_left_increase = {
 	else_if = {
 		limit = {
 			always = no # BN_MISSING_FOCUS: SPR_the_popular_front
-			has_idea = SPR_national_strikes_6
+			always = no # BN_MISSING_IDEA: SPR_national_strikes_6
 		}
 		swap_ideas = {
 			remove_idea = SPR_national_strikes_6
@@ -210,7 +210,7 @@ SPR_suppress_the_strikes_increase = {
 	if = {
 		limit = {
 			always = no # BN_MISSING_FOCUS: SPA_a_great_spain
-			has_idea = SPR_national_strikes_2
+			always = no # BN_MISSING_IDEA: SPR_national_strikes_2
 		}
 		swap_ideas = {
 			remove_idea = SPR_national_strikes_2
@@ -220,7 +220,7 @@ SPR_suppress_the_strikes_increase = {
 	else_if = {
 		limit = {
 			always = no # BN_MISSING_FOCUS: SPA_a_great_spain
-			has_idea = SPR_national_strikes_3
+			always = no # BN_MISSING_IDEA: SPR_national_strikes_3
 		}
 		swap_ideas = {
 			remove_idea = SPR_national_strikes_3
@@ -230,7 +230,7 @@ SPR_suppress_the_strikes_increase = {
 	else_if = {
 		limit = {
 			always = no # BN_MISSING_FOCUS: SPA_a_great_spain
-			has_idea = SPR_national_strikes_4
+			always = no # BN_MISSING_IDEA: SPR_national_strikes_4
 		}
 		swap_ideas = {
 			remove_idea = SPR_national_strikes_4
@@ -240,7 +240,7 @@ SPR_suppress_the_strikes_increase = {
 	else_if = {
 		limit = {
 			always = no # BN_MISSING_FOCUS: SPA_a_great_spain
-			has_idea = SPR_national_strikes_5
+			always = no # BN_MISSING_IDEA: SPR_national_strikes_5
 		}
 		swap_ideas = {
 			remove_idea = SPR_national_strikes_5
@@ -250,7 +250,7 @@ SPR_suppress_the_strikes_increase = {
 	if = {
 		limit = {
 			always = no # BN_MISSING_FOCUS: SPR_the_popular_front
-			has_idea = SPR_national_strikes_7
+			always = no # BN_MISSING_IDEA: SPR_national_strikes_7
 		}
 		swap_ideas = {
 			remove_idea = SPR_national_strikes_7
@@ -260,7 +260,7 @@ SPR_suppress_the_strikes_increase = {
 	else_if = {
 		limit = {
 			always = no # BN_MISSING_FOCUS: SPR_the_popular_front
-			has_idea = SPR_national_strikes_3
+			always = no # BN_MISSING_IDEA: SPR_national_strikes_3
 		}
 		swap_ideas = {
 			remove_idea = SPR_national_strikes_3
@@ -270,7 +270,7 @@ SPR_suppress_the_strikes_increase = {
 	else_if = {
 		limit = {
 			always = no # BN_MISSING_FOCUS: SPR_the_popular_front
-			has_idea = SPR_national_strikes_8
+			always = no # BN_MISSING_IDEA: SPR_national_strikes_8
 		}
 		swap_ideas = {
 			remove_idea = SPR_national_strikes_8
@@ -280,7 +280,7 @@ SPR_suppress_the_strikes_increase = {
 	else_if = {
 		limit = {
 			always = no # BN_MISSING_FOCUS: SPR_the_popular_front
-			has_idea = SPR_national_strikes_9
+			always = no # BN_MISSING_IDEA: SPR_national_strikes_9
 		}
 		swap_ideas = {
 			remove_idea = SPR_national_strikes_9
@@ -291,55 +291,55 @@ SPR_suppress_the_strikes_increase = {
 SPR_clr_national_strikes = {
 	if = {
 		limit = {
-			has_idea = SPR_national_strikes_1
+			always = no # BN_MISSING_IDEA: SPR_national_strikes_1
 		}
 		remove_ideas = SPR_national_strikes_1
 	}
 	if = {
 		limit = {
-			has_idea = SPR_national_strikes_2
+			always = no # BN_MISSING_IDEA: SPR_national_strikes_2
 		}
 		remove_ideas = SPR_national_strikes_2
 	}
 	if = {
 		limit = {
-			has_idea = SPR_national_strikes_3
+			always = no # BN_MISSING_IDEA: SPR_national_strikes_3
 		}
 		remove_ideas = SPR_national_strikes_3
 	}
 	if = {
 		limit = {
-			has_idea = SPR_national_strikes_4
+			always = no # BN_MISSING_IDEA: SPR_national_strikes_4
 		}
 		remove_ideas = SPR_national_strikes_4
 	}
 	if = {
 		limit = {
-			has_idea = SPR_national_strikes_5
+			always = no # BN_MISSING_IDEA: SPR_national_strikes_5
 		}
 		remove_ideas = SPR_national_strikes_5
 	}
 	if = {
 		limit = {
-			has_idea = SPR_national_strikes_6
+			always = no # BN_MISSING_IDEA: SPR_national_strikes_6
 		}
 		remove_ideas = SPR_national_strikes_6
 	}
 	if = {
 		limit = {
-			has_idea = SPR_national_strikes_7
+			always = no # BN_MISSING_IDEA: SPR_national_strikes_7
 		}
 		remove_ideas = SPR_national_strikes_7
 	}
 	if = {
 		limit = {
-			has_idea = SPR_national_strikes_8
+			always = no # BN_MISSING_IDEA: SPR_national_strikes_8
 		}
 		remove_ideas = SPR_national_strikes_8
 	}
 	if = {
 		limit = {
-			has_idea = SPR_national_strikes_9
+			always = no # BN_MISSING_IDEA: SPR_national_strikes_9
 		}
 		remove_ideas = SPR_national_strikes_9
 	}

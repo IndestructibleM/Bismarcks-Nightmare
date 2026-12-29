@@ -3936,8 +3936,8 @@ characters = {
 					}
 					else = { #NO-AAT
 						OR = {
-							has_idea = porsche
-							has_idea = GER_porsche_improved
+							always = no # BN_MISSING_IDEA: porsche
+							always = no # BN_MISSING_IDEA: GER_porsche_improved
 						}
 					}
 				}
@@ -3971,8 +3971,8 @@ characters = {
 					}
 					else = { #NO-AAT
 						OR = {
-							has_idea = henschel
-							has_idea = GER_henschel_improved
+							always = no # BN_MISSING_IDEA: henschel
+							always = no # BN_MISSING_IDEA: GER_henschel_improved
 						}
 					}
 				}

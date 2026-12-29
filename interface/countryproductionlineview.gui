@@ -106,10 +106,10 @@ guiTypes = {
 					gridBoxType = {
 						orientation = "CENTER_UP"
 						name = "resources_grid"
-						position = { x = -240 y = 1 }
+						position = { x = -256 y = 1 }
 						size = { width = 100% height = 100% }
-						slotsize = { width = 70 height = 31 }
-						max_slots = { x = 7 y = 1 }
+						slotsize = { width = 64 height = 31 }
+						max_slots = { x = 8 y = 1 } # BN: vanilla 7 slots of 70
 						add_horizontal = no
 						format = "UPPER_LEFT"
 					}
@@ -1139,7 +1139,7 @@ guiTypes = {
 
 			buttonType = {
 				name = "oil_checkbox"
-				position = { x = 28 y = 1 }
+				position = { x = 27 y = 1 }
 				quadTextureSprite ="GFX_generic_checkbox"
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
@@ -1147,7 +1147,7 @@ guiTypes = {
 
 			iconType = {
 				name = "rubber_icon"
-				position = { x=66 y=2 }
+				position = { x=58 y=2 }
 				spriteType = "GFX_resources_strip"
 				frame = 3
 				#pdx_tooltip = "PRODUCTION_MATERIALS_RUBBER"
@@ -1155,7 +1155,7 @@ guiTypes = {
 
 			buttonType = {
 				name = "rubber_checkbox"
-				position = { x = 94 y = 1 }
+				position = { x = 85 y = 1 }
 				quadTextureSprite ="GFX_generic_checkbox"
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
@@ -1163,7 +1163,7 @@ guiTypes = {
 
 			iconType = {
 				name = "steel_icon"
-				position = { x=132 y=2 }
+				position = { x=116 y=2 }
 				spriteType = "GFX_resources_strip"
 				frame = 5
 				#pdx_tooltip = "PRODUCTION_MATERIALS_STEEL"
@@ -1171,7 +1171,7 @@ guiTypes = {
 
 			buttonType = {
 				name = "steel_checkbox"
-				position = { x = 160 y = 1 }
+				position = { x = 143 y = 1 }
 				quadTextureSprite ="GFX_generic_checkbox"
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
@@ -1179,7 +1179,7 @@ guiTypes = {
 
 			iconType = {
 				name = "aluminium_icon"
-				position = { x=198 y=2 }
+				position = { x=174 y=2 }
 				spriteType = "GFX_resources_strip"
 				frame = 2
 				#pdx_tooltip = "PRODUCTION_MATERIALS_ALUMINIUM"
@@ -1187,7 +1187,7 @@ guiTypes = {
 
 			buttonType = {
 				name = "aluminium_checkbox"
-				position = { x = 226 y = 1 }
+				position = { x = 201 y = 1 }
 				quadTextureSprite ="GFX_generic_checkbox"
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
@@ -1195,7 +1195,7 @@ guiTypes = {
 
 			iconType = {
 				name = "tungsten_icon"
-				position = { x=264 y=2 }
+				position = { x=232 y=2 }
 				spriteType = "GFX_resources_strip"
 				frame = 4
 				#pdx_tooltip = "PRODUCTION_MATERIALS_TUNGSTEN"
@@ -1203,7 +1203,7 @@ guiTypes = {
 
 			buttonType = {
 				name = "tungsten_checkbox"
-				position = { x = 292 y = 1 }
+				position = { x = 259 y = 1 }
 				quadTextureSprite ="GFX_generic_checkbox"
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
@@ -1211,7 +1211,7 @@ guiTypes = {
 
 			iconType = {
 				name = "chromium_icon"
-				position = { x=330 y=2 }
+				position = { x=290 y=2 }
 				spriteType = "GFX_resources_strip"
 				frame = 6
 				#pdx_tooltip = "PRODUCTION_MATERIALS_CHROMIUM"
@@ -1219,7 +1219,7 @@ guiTypes = {
 
 			buttonType = {
 				name = "chromium_checkbox"
-				position = { x = 358 y = 1 }
+				position = { x = 317 y = 1 }
 				quadTextureSprite ="GFX_generic_checkbox"
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
@@ -1227,7 +1227,7 @@ guiTypes = {
 
 			iconType = {
 				name = "coal_icon"
-				position = { x=396 y=2 }
+				position = { x=348 y=2 }
 				spriteType = "GFX_resources_strip"
 				frame = 7
 				#pdx_tooltip = "PRODUCTION_MATERIALS_COAL"
@@ -1235,7 +1235,7 @@ guiTypes = {
 
 			buttonType = {
 				name = "coal_checkbox"
-				position = { x = 424 y = 1 }
+				position = { x = 375 y = 1 }
 				quadTextureSprite ="GFX_generic_checkbox"
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
@@ -1243,15 +1243,15 @@ guiTypes = {
 
 			iconType = {
 				name = "grain_icon"
-				position = { x=456 y=2 }
+				position = { x=406 y=2 }
 				spriteType = "GFX_resources_strip"
-				frame = 7
+				frame = 8
 				#pdx_tooltip = "PRODUCTION_MATERIALS_GRAIN"
 			}
 
 			buttonType = {
 				name = "grain_checkbox"
-				position = { x = 490 y = 1 }
+				position = { x = 433 y = 1 }
 				quadTextureSprite ="GFX_generic_checkbox"
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
@@ -4896,7 +4896,7 @@ guiTypes = {
 
 		buttonType = {
 			name = "button"
-			quadTextureSprite ="resource_item_background"
+			quadTextureSprite ="GFX_bn_resource_item_bg"
 		}
 
 		iconType = {

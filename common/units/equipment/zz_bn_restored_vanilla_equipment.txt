@@ -1,4 +1,4 @@
-﻿# Entries restored from vanilla HoI4 1.19: the mod overrides these vanilla files
+# Entries restored from vanilla HoI4 1.19: the mod overrides these vanilla files
 # but its copies no longer define them, while vanilla/mod content still references them.
 equipments = {
 	# from vanilla ship_hull_carrier.txt
