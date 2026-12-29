@@ -18,7 +18,7 @@ characters={
 		advisor = {
 			slot = second_command
 			idea_token = GER_Karl_Liebknecht_sic
-			traits = { socialist_economist }
+			traits = { the_red_prince }
 			can_be_fired = no
 		}
 	}
