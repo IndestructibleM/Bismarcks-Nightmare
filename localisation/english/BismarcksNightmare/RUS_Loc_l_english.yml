@@ -1,6 +1,6 @@
 ﻿l_english:
 
- RUS_the_leader_of_the_old_world_order: "The Leader of the Old World Order"
+ RUS_the_leader_of_the_old_world_order:0 "The Leader of the Old World Order"
  RUS_modernization_of_army: "Modernization of the Imperial Army"
  RUS_bulwark_against_marxism: "Bulwark Against Marxism"
  RUS_the_great_game_continues_south: "The Great Game Continues South"
@@ -34,5 +34,7 @@
 
  RUS_burden_of_industrialization_1: "Burden of Industrialization | §YModerate§!"
  RUS_prestige_of_empire_2: "Presitige of the Empire | §YModerate§!"
- RUS_economic_cartelization_1: "Cartelization of the Russian Economy | §RStrong§!"
+ RUS_economic_cartelization_1:0 "Cartelization of the Russian Economy | §RStrong§!"
+ RUS_economic_cartelization_2:0 "Cartelization of the Russian Economy | §YModerate§!"
  RUS_realities_of_russification_1: "The Realities of Russification | §RStrong§!"
+ RUS_realities_of_russification_2: "The Realities of Russification | §YModerate§!"
