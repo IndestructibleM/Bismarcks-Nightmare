@@ -7,7 +7,6 @@ state={
 	}
 	resources = { oil = 3 }
 	history={
-		owner = RUS
 		add_core_of = POL
 		victory_points = {
 			12722 2 #Bochnia

@@ -5,7 +5,6 @@ state={
 		18642 21287 
 	}
 	history={
-		owner = JOR
 		add_core_of = JOR
 		add_core_of = JDZ
 		owner = JOR

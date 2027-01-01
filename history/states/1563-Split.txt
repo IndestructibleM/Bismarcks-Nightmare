@@ -5,11 +5,10 @@ state={
 		14668 
 	}
 	history = {
-		owner = SER
 		victory_points = {
             14668 10
         }
-		owner = AUS add_core_of = AUS
+		add_core_of = AUS
 		buildings = {
 			infrastructure = 3
 			dockyard = 1

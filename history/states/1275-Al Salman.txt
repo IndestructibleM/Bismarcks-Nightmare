@@ -3,7 +3,6 @@ state={
 	id=1275
 	name="STATE_1275"
 	history = {
-		owner = JOR
 		add_core_of = JOR
 		owner = JOR
 		add_core_of = JOR

@@ -9,7 +9,6 @@ state={
 		aluminium=4
 	}
 	history={
-	    owner = GER
         victory_points = {
             13352 20 #Augsburg
         }

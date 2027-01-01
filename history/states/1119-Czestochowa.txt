@@ -6,7 +6,6 @@ state={
 		9125 12429 12462 
 	}
 	history={
-		owner = RUS
 		add_core_of = POL
 		owner = POL		add_core_of = MLP
 		buildings = {

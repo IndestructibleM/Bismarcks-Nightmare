@@ -2,7 +2,6 @@ state={
 	id=1466
 	name="STATE_1466"
 	history = {
-		owner = AUS 
 		owner = CRO
 		add_core_of = CRO
 		buildings = {

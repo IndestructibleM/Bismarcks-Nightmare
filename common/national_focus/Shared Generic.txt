@@ -1,7 +1,7 @@
 ### Stock Twilight Generic Tree By Indy
 	shared_focus = {
 		id = shared_gen_economic_modernization
-		icon = GFX_generic_cash_stimulus_plan
+		icon = GFX_goal_generic_cash_stimulus_plan
 		cost = 5
 		x = 30
 		y = 0
@@ -26,7 +26,7 @@
 	}
 	shared_focus = {
 		id = shared_gen_factory_plants
-		icon = GFX_generic_improve_industry
+		icon = GFX_goal_generic_improve_industry
 		relative_position_id = shared_gen_economic_modernization
 		cost = 5
 		x = -1
@@ -172,7 +172,7 @@
 	}
 	shared_focus = {
 		id = shared_gen_improve_our_infrastructure
-		icon = GFX_generic_railroad
+		icon = GFX_goal_generic_railroad
 		relative_position_id = shared_gen_economic_modernization
 		cost = 5
 		x = -3
@@ -228,7 +228,7 @@
 	}
 	shared_focus = {
 		id = shared_gen_labor_drive
-		icon = GFX_generic_workers_rights
+		icon = GFX_focus_generic_workers
 		relative_position_id = shared_gen_economic_modernization
 		cost = 5
 		x = -4
@@ -248,7 +248,7 @@
 	}
 	shared_focus = {
 		id = shared_gen_development_scheme
-		icon = GFX_goal_generic_deal
+		icon = GFX_focus_generic_industry_investment
 		relative_position_id = shared_gen_economic_modernization
 		cost = 5
 		x = -3
@@ -277,7 +277,7 @@
 	}
 	shared_focus = {
 		id = shared_gen_electronics_processing
-		icon = GFX_generic_lightbulb
+		icon = GFX_goal_generic_lightbulb
 		relative_position_id = shared_gen_economic_modernization
 		cost = 5
 		x = 0
@@ -301,7 +301,7 @@
 	}
 	shared_focus = {
 		id = shared_gen_resource_prospection
-		icon = GFX_goal_generic_dig_for_wealth
+		icon = GFX_focus_generic_mineral_prospecting
 		relative_position_id = shared_gen_economic_modernization
 		cost = 5
 		x = -2
@@ -351,7 +351,7 @@
 
 	shared_focus = {
 		id = shared_gen_militarization
-		icon = GFX_generic_army_training
+		icon = GFX_goal_generic_army_training
 		cost = 5
 		x = 35
 		y = 0
@@ -376,7 +376,7 @@
 	}
 	shared_focus = {
 		id = shared_gen_weapons_research
-		icon = GFX_generic_military_equipment
+		icon = GFX_focus_generic_military_equipment
 		relative_position_id = shared_gen_militarization
 		cost = 5
 		x = -2
@@ -398,7 +398,7 @@
 	}
 	shared_focus = {
 		id = shared_gen_wargames_field_tests
-		icon = GFX_generic_army_junta
+		icon = GFX_focus_generic_combined_arms
 		relative_position_id = shared_gen_militarization
 		cost = 5
 		x = 2
@@ -420,7 +420,7 @@
 	}
 	shared_focus = {
 		id = shared_gen_planes_trains_automobiles
-		icon = GFX_generic_mechanized_infantry
+		icon = GFX_goal_generic_mechanized_infantry
 		relative_position_id = shared_gen_militarization
 		cost = 5
 		x = 0
@@ -456,7 +456,7 @@
 	}
 	shared_focus = {
 		id = shared_gen_quantity_doctrine
-		icon = GFX_generic_join_faction
+		icon = GFX_goal_generic_join_faction
 		relative_position_id = shared_gen_militarization
 		cost = 5
 		x = -1
@@ -482,7 +482,7 @@
 	}
 	shared_focus = {
 		id = shared_gen_quality_doctrine
-		icon = GFX_generic_corporatism
+		icon = GFX_goal_generic_corporatism
 		relative_position_id = shared_gen_militarization
 		cost = 5
 		x = 1
@@ -508,7 +508,7 @@
 	}
 	shared_focus = {
 		id = shared_gen_man_thousand_bullets
-		icon = GFX_generic_artillery_factories
+		icon = GFX_goal_generic_artillery_factories
 		relative_position_id = shared_gen_militarization
 		cost = 5
 		x = -1
@@ -531,7 +531,7 @@
 
 	shared_focus = {
 		id = shared_gen_thousand_bullets_man
-		icon = GFX_generic_evil_skull
+		icon = GFX_focus_generic_army_attack
 		relative_position_id = shared_gen_militarization
 		cost = 5
 		x = 1
@@ -553,7 +553,7 @@
 	}
 	shared_focus = {
 		id = shared_gen_armor_of_masses
-		icon = GFX_generic_mechanized_wave
+		icon = GFX_goal_generic_mechanized_wave
 		relative_position_id = shared_gen_militarization
 		cost = 5
 		x = -1
@@ -577,7 +577,7 @@
 	}
 	shared_focus = {
 		id = shared_gen_armor_of_gods
-		icon = GFX_generic_tank
+		icon = GFX_focus_generic_heavy_tank
 		relative_position_id = shared_gen_militarization
 		cost = 5
 		x = 1
@@ -601,7 +601,7 @@
 	}
 	shared_focus = {
 		id = shared_gen_common_soldier
-		icon = GFX_generic_helmet_soldier
+		icon = GFX_focus_generic_manpower
 		relative_position_id = shared_gen_militarization
 		cost = 5
 		x = -3
@@ -619,7 +619,7 @@
 	}
 	shared_focus = {
 		id = shared_gen_warrior_soldier
-		icon = GFX_generic_sparta_helmet
+		icon = GFX_goal_generic_special_forces
 		relative_position_id = shared_gen_militarization
 		cost = 5
 		x = 3
@@ -641,7 +641,7 @@
 	
 	shared_focus = {
 		id = shared_gen_skies_and_seas
-		icon = GFX_generic_sea_and_air
+		icon = GFX_goal_generic_sea_and_air
 		cost = 5
 		x = 40
 		y = 0
@@ -670,7 +670,7 @@
 	}
 	shared_focus = {
 		id = shared_gen_combat_support_roles
-		icon = GFX_generic_air_CAS_new
+		icon = GFX_goal_generic_air_CAS_new
 		relative_position_id = shared_gen_skies_and_seas
 		cost = 5
 		x = -1
@@ -692,7 +692,7 @@
 	}
 	shared_focus = {
 		id = shared_gen_dockyard_buildup
-		icon = GFX_generic_naval_industry
+		icon = GFX_goal_generic_naval_industry
 		relative_position_id = shared_gen_skies_and_seas
 		cost = 5
 		x = 1
@@ -735,7 +735,7 @@
 	}
 	shared_focus = {
 		id = shared_gen_capitol_airbase
-		icon = GFX_generic_airports
+		icon = GFX_goal_generic_airports
 		relative_position_id = shared_gen_skies_and_seas
 		cost = 5
 		x = 3
@@ -758,7 +758,7 @@
 	}
 	shared_focus = {
 		id = shared_gen_submarine_effort
-		icon = GFX_generic_naval_submarine2
+		icon = GFX_goal_generic_naval_submarine2
 		relative_position_id = shared_gen_skies_and_seas
 		cost = 5
 		x = 1
@@ -779,7 +779,7 @@
 	}
 	shared_focus = {
 		id = shared_gen_jets_copters
-		icon = GFX_generic_air_jet_2
+		icon = GFX_goal_generic_air_jet_2
 		relative_position_id = shared_gen_skies_and_seas
 		cost = 5
 		x = -1
@@ -805,7 +805,7 @@
 	}
 	shared_focus = {
 		id = shared_gen_destroyers_cruisers
-		icon = GFX_generic_naval_cruiser2
+		icon = GFX_goal_generic_naval_cruiser2
 		relative_position_id = shared_gen_skies_and_seas
 		cost = 5
 		x = 2
@@ -831,7 +831,7 @@
 	}
 	shared_focus = {
 		id = shared_gen_dogfight_training
-		icon = GFX_generic_air_command
+		icon = GFX_goal_generic_air_command
 		relative_position_id = shared_gen_skies_and_seas
 		cost = 5
 		x = 3
@@ -853,7 +853,7 @@
 	}
 	shared_focus = {
 		id = shared_gen_highseas_excersizes
-		icon = GFX_generic_sea_focused_navy2
+		icon = GFX_goal_generic_sea_focused_navy2
 		relative_position_id = shared_gen_skies_and_seas
 		cost = 5
 		x = 0
@@ -901,7 +901,7 @@
 	}
 	shared_focus = {
 		id = shared_gen_plan_ports
-		icon = GFX_generic_naval_base
+		icon = GFX_goal_generic_naval_base
 		relative_position_id = shared_gen_skies_and_seas
 		cost = 5
 		x = 1
@@ -940,7 +940,7 @@
 	}
 	shared_focus = {
 		id = shared_gen_forward_development
-		icon = GFX_goal_generic_industrial_planning
+		icon = GFX_focus_generic_central_planning
 		relative_position_id = shared_gen_militarization
 		cost = 5
 		x = -2
@@ -965,7 +965,7 @@
 	}
 	shared_focus = {
 		id = shared_gen_become_death
-		icon = GFX_generic_big_fuckoff_nuke_explosion
+		icon = GFX_focus_generic_nuclear_development
 		relative_position_id = shared_gen_militarization
 		cost = 5
 		x = 0

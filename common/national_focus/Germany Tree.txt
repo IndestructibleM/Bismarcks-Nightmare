@@ -12,8 +12,6 @@ focus_tree = {
 	shared_focus = shared_gen_economic_modernization
     shared_focus = shared_gen_militarization
     shared_focus = shared_gen_skies_and_seas
-
-    # BN: allow_branch is only valid inside a focus; removed here
 	
 	continuous_focus_position = { x = 100 y = 1600 }
 

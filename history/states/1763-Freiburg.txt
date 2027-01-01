@@ -4,7 +4,6 @@ state={
 	name="STATE_1763"
 
 	history={
-		owner = GER
 		victory_points = {
 			13519 20 #Freiburg im Breisgau
 		}

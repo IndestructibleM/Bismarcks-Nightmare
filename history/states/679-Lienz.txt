@@ -3,7 +3,6 @@ state={
 	id=679
 	name="STATE_679"
 	history={
-		owner = AUS
 		add_core_of = AUS
 		buildings = {
 			infrastructure = 1

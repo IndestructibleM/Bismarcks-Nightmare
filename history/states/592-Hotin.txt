@@ -4,7 +4,6 @@ state={
 	name="STATE_592"
 
 	history={
-		owner = ROM
 		add_core_of = ROM
 		add_core_of = UKR
 		owner = RUS add_core_of = RUS

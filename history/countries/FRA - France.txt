@@ -192,7 +192,6 @@ if = {
 		cruiser_submarines = 1
 		coastal_defense_ships = 1
 	}
-	add_ideas = MTG_naval_treaty_cheating
 }
 if = {
 	limit = {

@@ -6,8 +6,7 @@ state={
 		14483 14530 20124 
 	}
 	history={
-		owner = SER
-		owner = AUS add_core_of = AUS
+		add_core_of = AUS
 		owner = CRO
 		add_core_of = CRO
 		add_core_of = BHC

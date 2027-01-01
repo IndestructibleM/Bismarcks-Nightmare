@@ -1,0 +1,835 @@
+focus_tree = {
+	id = RUS_focus
+
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = RUS
+		}
+	}
+
+	shared_focus = shared_gen_economic_modernization
+	shared_focus = shared_gen_militarization
+	shared_focus = shared_gen_skies_and_seas
+
+
+	default = no
+
+	focus = {
+		id = RUS_the_leader_of_the_old_world_order
+		icon = GFX_focus_SOV_patriarch_of_all_russia
+		x = 17
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available = {
+			has_completed_focus = RUS_all_the_tsars_men
+		}
+		completion_reward = {
+			add_political_power = 100
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+	
+	focus = {
+		id = RUS_modernization_of_army
+		icon = GFX_goal_RUS_soldier_with_flag
+		x = 17
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = RUS_the_leader_of_the_old_world_order }
+		completion_reward = {
+			army_experience = 50
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.35
+				uses = 2
+				category = land_doctrine
+			}
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = RUS_bulwark_against_marxism
+		icon = GFX_goal_anti_comintern_pact
+		x = -3
+		y = 1
+		relative_position_id = RUS_the_leader_of_the_old_world_order
+		cost = 5
+		prerequisite = { focus = RUS_the_leader_of_the_old_world_order }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			add_stability = 0.05
+			add_popularity = {
+				ideology = communism
+				popularity = -0.05
+			}
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = RUS_the_great_game_continues_south
+		icon = GFX_goal_generic_territory_or_war
+		x = -1
+		y = 1
+		relative_position_id = RUS_the_leader_of_the_old_world_order
+		cost = 5
+		prerequisite = { focus = RUS_the_leader_of_the_old_world_order }
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
+
+		completion_reward = {
+			custom_effect_tooltip = ToDo
+			army_experience = 10
+			add_command_power = 30
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = RUS_propose_formal_alliance_with_serbia
+		icon = GFX_goal_generic_alliance
+		x = 1
+		y = 1
+		relative_position_id = RUS_the_leader_of_the_old_world_order
+		cost = 5
+		prerequisite = { focus = RUS_the_leader_of_the_old_world_order }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			if = {
+				limit = { country_exists = SER }
+				give_guarantee = SER
+				SER = {
+					add_ai_strategy = {
+						type = alliance
+						id = RUS
+						value = 200
+					}
+				}
+			}
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = RUS_delegation_to_romania_for_alliance
+		icon = GFX_focus_invite_romania
+		x = 3
+		y = 1
+		relative_position_id = RUS_the_leader_of_the_old_world_order
+		cost = 5
+		prerequisite = { focus = RUS_the_leader_of_the_old_world_order }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			if = {
+				limit = { country_exists = ROM }
+				give_guarantee = ROM
+				ROM = {
+					add_ai_strategy = {
+						type = alliance
+						id = RUS
+						value = 200
+					}
+				}
+			}
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = RUS_alaska_and_the_union_remember_us
+		icon = GFX_goal_generic_positive_trade_relations
+		x = -2
+		y = 2
+		relative_position_id = RUS_the_leader_of_the_old_world_order
+		cost = 6
+		prerequisite = { focus = RUS_bulwark_against_marxism }
+		prerequisite = { focus = RUS_the_great_game_continues_south }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			add_political_power = 100
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = RUS_the_greek_project
+		icon = GFX_focus_GRE_reviving_the_double_headed_eagle
+		x = 2
+		y = 2
+		relative_position_id = RUS_the_leader_of_the_old_world_order
+		cost = 6
+		prerequisite = { focus = RUS_propose_formal_alliance_with_serbia }
+		prerequisite = { focus = RUS_delegation_to_romania_for_alliance }
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
+
+		completion_reward = {
+			add_war_support = 0.05
+			if = {
+				limit = { country_exists = GRE }
+				GRE = {
+					add_ai_strategy = {
+						type = alliance
+						id = RUS
+						value = 200
+					}
+				}
+				give_guarantee = GRE
+			}
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = RUS_the_american_is_our_friend
+		icon = GFX_focus_generic_befriend_usa
+		x = -2
+		y = 3
+		relative_position_id = RUS_the_leader_of_the_old_world_order
+		cost = 6
+		prerequisite = { focus = RUS_alaska_and_the_union_remember_us }
+		prerequisite = { focus = RUS_the_greek_project }
+		prerequisite = { focus = RUS_modernization_of_army }
+		mutually_exclusive = { focus = RUS_a_new_holy_league focus = RUS_paris_moscow_pact }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			if = {
+				limit = { country_exists = USA }
+				USA = {
+					add_ai_strategy = {
+						type = alliance
+						id = RUS
+						value = 200
+					}
+				}
+				create_faction = juneau_pact
+				add_to_faction = RUS
+				add_to_faction = USA
+			}
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = RUS_a_new_holy_league
+		icon = GFX_goal_generic_military_sphere
+		x = 0
+		y = 3
+		relative_position_id = RUS_the_leader_of_the_old_world_order
+		cost = 6
+		prerequisite = { focus = RUS_alaska_and_the_union_remember_us }
+		prerequisite = { focus = RUS_the_greek_project }
+		prerequisite = { focus = RUS_modernization_of_army }
+		mutually_exclusive = { focus = RUS_the_american_is_our_friend focus = RUS_paris_moscow_pact }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			create_faction = holy_league
+			add_to_faction = RUS
+			add_to_faction = AUS
+			add_to_faction = BAY
+			add_political_power = 50
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = RUS_paris_moscow_pact
+		icon = GFX_focus_chi_reach_out_to_france
+		x = 2
+		y = 3
+		relative_position_id = RUS_the_leader_of_the_old_world_order
+		cost = 6
+		prerequisite = { focus = RUS_alaska_and_the_union_remember_us }
+		prerequisite = { focus = RUS_the_greek_project }
+		prerequisite = { focus = RUS_modernization_of_army }
+		mutually_exclusive = { focus = RUS_the_american_is_our_friend focus = RUS_a_new_holy_league }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			if = {
+				limit = { country_exists = FRA }
+				FRA = {
+					add_ai_strategy = {
+						type = alliance
+						id = RUS
+						value = 200
+					}
+					add_to_faction = RUS
+				}
+			}
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = RUS_march_to_budapest_once_more
+		icon = GFX_focus_generic_communist_attack_hungary
+		x = -1
+		y = 4
+		relative_position_id = RUS_the_leader_of_the_old_world_order
+		cost = 6
+		prerequisite = { focus = RUS_the_american_is_our_friend focus = RUS_a_new_holy_league focus = RUS_paris_moscow_pact }
+		available = {
+			country_exists = HUN
+			has_war = no
+		}
+		bypass = {
+			NOT = { country_exists = HUN }
+		}
+		will_lead_to_war_with = HUN
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
+
+		completion_reward = {
+			create_wargoal = {
+				type = topple_government
+				target = HUN
+			}
+			add_command_power = 30
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = RUS_destroy_the_german_communists
+		icon = GFX_focus_GER_end_european_communism
+		x = 1
+		y = 4
+		relative_position_id = RUS_the_leader_of_the_old_world_order
+		cost = 6
+		prerequisite = { focus = RUS_the_american_is_our_friend focus = RUS_a_new_holy_league focus = RUS_paris_moscow_pact }
+		available = {
+			country_exists = GER
+			has_war = no
+		}
+		bypass = {
+			NOT = { country_exists = GER }
+		}
+		will_lead_to_war_with = GER
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
+
+		completion_reward = {
+			create_wargoal = {
+				type = topple_government
+				target = GER
+			}
+			add_command_power = 30
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = RUS_the_third_rome
+		icon = GFX_focus_SOV_third_rome
+		x = 6
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			add_political_power = 100
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = RUS_the_electric_tsardom
+		icon = GFX_goal_generic_construct_infrastructure
+		x = -4
+		y = 1
+		relative_position_id = RUS_the_third_rome
+		cost = 6
+		prerequisite = { focus = RUS_the_third_rome }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = RUS_the_electric_tsardom
+				bonus = 0.5
+				uses = 3
+				category = electronics
+			}
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = RUS_the_okhrana_knows_all
+		icon = GFX_goal_RUS_okhrana
+		x = -2
+		y = 1
+		relative_position_id = RUS_the_third_rome
+		cost = 6
+		prerequisite = { focus = RUS_the_third_rome }
+		search_filters = { FOCUS_FILTER_STABILITY }
+
+		completion_reward = {
+			add_stability = 0.05
+			create_intelligence_agency = {
+				name = Okhrana
+			}
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = RUS_leash_the_hounds
+		icon = GFX_goal_RUS_solidify_power
+		x = 0
+		y = 1
+		relative_position_id = RUS_the_third_rome
+		cost = 6
+		prerequisite = { focus = RUS_the_third_rome }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			add_popularity = {
+				ideology = ultranationalism
+				popularity = -0.05
+			}
+			add_popularity = {
+				ideology = reactionism
+				popularity = 0.03
+			}
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = military_police_tech
+			}
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = RUS_fight_the_decades_decadence
+		icon = GFX_goal_generic_dangerous_deal
+		x = 2
+		y = 1
+		relative_position_id = RUS_the_third_rome
+		cost = 6
+		prerequisite = { focus = RUS_the_third_rome }
+		mutually_exclusive = { focus = RUS_further_alliance_with_industrialists }
+		search_filters = { FOCUS_FILTER_STABILITY }
+
+		completion_reward = {
+			upgrade_taxation_law = yes
+			add_stability = 0.05
+			add_political_power = 50
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = RUS_further_alliance_with_industrialists
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 4
+		y = 1
+		relative_position_id = RUS_the_third_rome
+		cost = 6
+		prerequisite = { focus = RUS_the_third_rome }
+		mutually_exclusive = { focus = RUS_fight_the_decades_decadence }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 2
+				category = industry
+			}
+			random_owned_controlled_state = {
+				limit = { is_core_of = RUS }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_political_power = -35
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = RUS_the_tractor_age
+		icon = GFX_goal_generic_production
+		x = -3
+		y = 2
+		relative_position_id = RUS_the_third_rome
+		cost = 6
+		prerequisite = { focus = RUS_the_electric_tsardom }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_building_construction = {
+					type = farm
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_building_construction = {
+					type = farm
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_building_construction = {
+					type = farm
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = RUS_the_question_of_the_pale
+		icon = GFX_focus_generic_subjugation
+		x = -1
+		y = 2
+		relative_position_id = RUS_the_third_rome
+		cost = 6
+		prerequisite = { focus = RUS_the_okhrana_knows_all }
+		prerequisite = { focus = RUS_leash_the_hounds }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			add_political_power = 50
+			add_ideas = segregation4
+			swap_ideas = {
+				remove_idea = RUS_realities_of_russification_1
+				add_idea = RUS_realities_of_russification_2
+			}
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = RUS_settlement_of_the_steppe
+		icon = GFX_focus_generic_full_employment
+		x = 1
+		y = 2
+		relative_position_id = RUS_the_third_rome
+		cost = 6
+		prerequisite = { focus = RUS_the_okhrana_knows_all }
+		prerequisite = { focus = RUS_leash_the_hounds }
+		search_filters = { FOCUS_FILTER_MANPOWER }
+
+		completion_reward = {
+			add_manpower = -25000
+			every_owned_state = {
+				limit = { is_core_of = KAZ }
+				add_extra_state_shared_building_slots = 1
+				add_manpower = 35000
+			}
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = RUS_russian_captains_of_industry
+		icon = GFX_focus_generic_expropriate_industrialist
+		x = 3
+		y = 2
+		relative_position_id = RUS_the_third_rome
+		cost = 6
+		prerequisite = { focus = RUS_fight_the_decades_decadence focus = RUS_further_alliance_with_industrialists }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			capital_scope = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			swap_ideas = {
+				remove_idea = RUS_economic_cartelization_1
+				add_idea = RUS_economic_cartelization_2
+			}
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = RUS_reconvert_the_hagia_sophia
+		icon = GFX_goal_RUS_authdem
+		x = -2
+		y = 3
+		relative_position_id = RUS_the_third_rome
+		cost = 6
+		prerequisite = { focus = RUS_the_tractor_age }
+		prerequisite = { focus = RUS_the_okhrana_knows_all }
+		search_filters = { FOCUS_FILTER_STABILITY }
+
+		completion_reward = {
+			932 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_stability = 0.05
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = RUS_all_the_tsars_men
+		icon = GFX_goal_RUS_monarchy
+		x = 0
+		y = 3
+		relative_position_id = RUS_the_third_rome
+		cost = 6
+		prerequisite = { focus = RUS_the_question_of_the_pale }
+		prerequisite = { focus = RUS_settlement_of_the_steppe }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			add_political_power = 50
+			upgrade_draft_law = yes
+			add_war_support = 0.10
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = RUS_the_tsar_supreme
+		icon = GFX_focus_SOV_zemsky_sobor
+		x = 0
+		y = 4
+		relative_position_id = RUS_the_third_rome
+		cost = 6
+		prerequisite = { focus = RUS_all_the_tsars_men }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		mutually_exclusive = {
+			focus = RUS_the_officers_win_out
+			focus = RUS_black_hundreds_ascendent
+		}
+		completion_reward = {
+			add_popularity = {
+				ideology = despotism
+				popularity = 0.10
+			}
+			add_popularity = {
+				ideology = reactionism
+				popularity = 0.08
+			}
+			set_politics = {
+				ruling_party = reactionism
+			}
+			set_party_name = {
+				ideology = reactionism
+				name = "House of Romanov"
+				long_name = "House of Romanov"
+			}
+			add_ideas = abs_monarchy
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+	
+	focus = {
+		id = RUS_black_hundreds_ascendent
+		icon = GFX_focus_SOV_the_true_tsars
+		x = 2
+		y = 4
+		relative_position_id = RUS_the_third_rome
+		cost = 6
+		prerequisite = { focus = RUS_all_the_tsars_men }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		mutually_exclusive = {
+			focus = RUS_the_tsar_supreme
+			focus = RUS_the_officers_win_out
+		}
+		completion_reward = {
+			add_popularity = {
+				ideology = ultranationalism
+				popularity = 0.10
+			}
+			add_popularity = {
+				ideology = reactionism
+				popularity = 0.10
+			}
+			set_politics = {
+				ruling_party = reactionism
+			}
+			add_ideas = abs_monarchy
+			add_ideas = corporatism
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+	
+	focus = {
+		id = RUS_the_officers_win_out
+		icon = GFX_goal_RUS_wrangel
+		x = -2
+		y = 4
+		relative_position_id = RUS_the_third_rome
+		cost = 6
+		prerequisite = { focus = RUS_all_the_tsars_men }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		mutually_exclusive = {
+			focus = RUS_black_hundreds_ascendent
+			focus = RUS_the_tsar_supreme
+		}
+		completion_reward = {
+			add_popularity = {
+				ideology = despotism
+				popularity = 0.10
+			}
+			add_popularity = {
+				ideology = ultranationalism
+				popularity = -0.05
+			}
+			set_politics = {
+				ruling_party = despotism
+			}
+			add_ideas = stratocracy
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	focus = {
+		id = RUS_language_reform_and_education_funding
+		icon = GFX_goal_generic_scientific_exchange
+		x = 3
+		y = 3
+		relative_position_id = RUS_the_third_rome
+		cost = 6
+		prerequisite = { focus = RUS_russian_captains_of_industry }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			add_research_slot = 1
+			upgrade_education_law = yes
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+}

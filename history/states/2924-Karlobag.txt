@@ -6,7 +6,6 @@ state={
 		14458 20125 
 	}
 	history = {
-		owner = AUS
 		owner = CRO
 		add_core_of = CRO
 		buildings = { infrastructure = 1 }

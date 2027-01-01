@@ -2,7 +2,6 @@ state={
 	id=1483
 	name="STATE_1483"
 	history = {
-		owner = ITA
 		add_core_of = ITA
 		owner = AUS		add_core_of = AUS
 		add_core_of = TST

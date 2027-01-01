@@ -4,7 +4,6 @@ state={
 	name="STATE_553"
 
 	history={
-		owner = GER
 		victory_points = {
 			13060 10 
 		}

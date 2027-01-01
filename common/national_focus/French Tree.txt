@@ -13,10 +13,6 @@ focus_tree = {
     shared_focus = shared_gen_militarization
     shared_focus = shared_gen_skies_and_seas
 
-    allow_branch = {
-        always = yes
-    }
-
     focus = {
         id = FRA_the_domain_of_france
         x = 12

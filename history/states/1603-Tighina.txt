@@ -3,7 +3,6 @@ state={
 	id=1603
 	name="STATE_1603"
 	history={
-		owner = ROM
 		add_core_of = ROM
 		add_core_of = MOL
 		owner = RUS add_core_of = RUS

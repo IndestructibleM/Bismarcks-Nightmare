@@ -5,7 +5,6 @@ state={
 		8154 12889 12918 12932 12954 20779 
 	}
 	history={
-	    owner = GER
         victory_points = {
             12918 20 #Nürnberg
         }

@@ -21,6 +21,12 @@ defined_text = {
 	}
 	text = {
 		trigger = {
+			has_government = reactionism
+		}
+		localization_key = "[GetSubIdeologyAth]"
+	}
+	text = {
+		trigger = {
 			has_government = ultranationalism
 		}
 		localization_key = "[GetSubIdeologyFas]"
@@ -104,14 +110,20 @@ defined_text = {
 		localization_key = labour_zionism
 	}
 }
+
 defined_text = {
 	name = GetSubIdeologyAth
 	text = {
 		trigger = {
 			has_country_leader_ideology = monarchism
 		}
-		localization_key = "Semi-Constitutional Monarchism"
-		
+		localization_key = "Monarchism"
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = absolute_monarchism
+		}
+		localization_key = "Absolute Monarchism"
 	}
 	text = {
 		trigger = {
@@ -119,18 +131,7 @@ defined_text = {
 		}
 		localization_key = Kemalism
 	}
-	text = {
-		trigger = {
-			has_country_leader_ideology = absolute_monarchism
-		}
-		localization_key = absolute_monarchism
-	}
-	text = {
-		trigger = {
-			has_country_leader_ideology = anarchism
-		}
-		localization_key = anarchism
-	}
+	
 	text = {
 		trigger = {
 			has_country_leader_ideology = moderatism

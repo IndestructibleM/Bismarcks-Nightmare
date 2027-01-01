@@ -5,7 +5,6 @@ state={
 		19647 
 	}
 	history = {
-		owner = GER
 		add_core_of = GER
 		add_core_of = PRE
 		owner = SHL

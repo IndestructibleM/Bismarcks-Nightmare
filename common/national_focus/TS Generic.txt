@@ -15,7 +15,7 @@ focus_tree = {
 
 	focus = {
 		id = gen_adventures_in_politics
-		icon = GFX_goal_generic_adventures_in_politics
+		icon = GFX_goal_generic_speech
 		cost = 6
 		ai_will_do = {
 			factor = 2
@@ -29,7 +29,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_everlasting_liberty
-		icon = GFX_goal_generic_everlasting_liberty
+		icon = GFX_focus_generic_bastion_of_democracy
 		cost = 6
 		relative_position_id = gen_adventures_in_politics
 		x = -4
@@ -58,7 +58,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_declare_rights
-		icon = GFX_goal_generic_declare_rights
+		icon = GFX_goal_generic_elections_agreement
 		cost = 6
 		relative_position_id = gen_adventures_in_politics
 		x = -5
@@ -77,7 +77,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_begin_welfare
-		icon = GFX_goal_generic_Welfare_for_the_People
+		icon = GFX_focus_generic_welfare
 		cost = 6
 		relative_position_id = gen_adventures_in_politics
 		mutually_exclusive = { focus = gen_protect_conservative_values }
@@ -96,12 +96,12 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_protect_conservative_values
-		icon = GFX_goal_generic_protect_conservative_values
+		icon = GFX_goal_generic_stable_government
 		cost = 6
 		relative_position_id = gen_adventures_in_politics
 		mutually_exclusive = { focus = gen_begin_welfare }
 		available = {
-				has_government = conservative
+			has_government = conservative
 		}
 		x = -5
 		y = 2
@@ -110,13 +110,12 @@ focus_tree = {
 		}
 		prerequisite = { focus = gen_everlasting_liberty }
 		completion_reward = {
-			# add_ideas = cultural_norms # BN_MISSING_IDEA: not defined yet
 			add_war_support = 0.1
 		}
 	}
 	focus = {
 		id = gen_trust_in_market
-		icon = GFX_goal_generic_trust_market
+		icon = GFX_goal_generic_financial_markets
 		cost = 6
 		relative_position_id = gen_adventures_in_politics
 		x = -3
@@ -134,7 +133,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_entrench_democracy
-		icon = GFX_goal_generic_entrench_democracy
+		icon = GFX_goal_generic_parliament
 		cost = 6
 		relative_position_id = gen_adventures_in_politics
 		x = -4
@@ -156,7 +155,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_defend_freedoms
-		icon = GFX_goal_generic_defend_freedoms
+		icon = GFX_goal_generic_allies_build_infantry
 		cost = 6
 		relative_position_id = gen_adventures_in_politics
 		x = -4
@@ -178,7 +177,7 @@ focus_tree = {
 
 	focus = {
 		id = gen_advancing_the_old_world
-		icon = GFX_goal_generic_reactionary_modernity
+		icon = GFX_focus_generic_monarchy_2
 		cost = 6
 		relative_position_id = gen_adventures_in_politics
 		x = 0
@@ -204,7 +203,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_the_national_state
-		icon = GFX_goal_generic_Honor_Tradition
+		icon = GFX_focus_generic_military_dictatorship
 		cost = 6
 		relative_position_id = gen_adventures_in_politics
 		x = 1
@@ -222,7 +221,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_the_strong_state
-		icon = GFX_goal_generic_Empower_the_State
+		icon = GFX_focus_generic_authoritarian_government
 		cost = 6
 		relative_position_id = gen_adventures_in_politics
 		x = -1
@@ -245,7 +244,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_iron_destiny
-		icon = GFX_goal_generic_iron_destiny
+		icon = GFX_focus_generic_eagle
 		cost = 6
 		relative_position_id = gen_adventures_in_politics
 		x = -1
@@ -263,7 +262,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_flame_never_die
-		icon = GFX_goal_generic_flame_never_die
+		icon = GFX_focus_generic_phoenix
 		cost = 6
 		relative_position_id = gen_adventures_in_politics
 		x = 1
@@ -281,7 +280,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_warrior_power
-		icon = GFX_goal_generic_warrior_power
+		icon = GFX_goal_generic_militarism
 		cost = 6
 		relative_position_id = gen_adventures_in_politics
 		x = 0
@@ -300,7 +299,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_marches_for_country
-		icon = GFX_goal_generic_marches_for_country
+		icon = GFX_focus_generic_soldier_salute
 		cost = 6
 		relative_position_id = gen_adventures_in_politics
 		x = 0
@@ -321,7 +320,7 @@ focus_tree = {
 
 	focus = {
 		id = gen_socialism_unites_human_race
-		icon = GFX_goal_generic_socialist_weltrepublic
+		icon = GFX_goal_generic_spreading_the_revolution
 		cost = 6
 		relative_position_id = gen_adventures_in_politics
 		x = 4
@@ -348,7 +347,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_empower_unions
-		icon = GFX_goal_generic_empower_unions
+		icon = GFX_goal_generic_union_agreement
 		cost = 6
 		relative_position_id = gen_adventures_in_politics
 		x = 3
@@ -370,7 +369,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_democratic_decentralization
-		icon = GFX_goal_generic_democratic_decentral
+		icon = GFX_goal_generic_syndicalist_council
 		cost = 6
 		relative_position_id = gen_adventures_in_politics
 		mutually_exclusive = { focus = gen_party_of_proletariat }
@@ -392,7 +391,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_seize_capitalist_property
-		icon = GFX_goal_generic_seize_capital
+		icon = GFX_goal_generic_takeover_industries
 		cost = 6
 		relative_position_id = gen_adventures_in_politics
 		x = 5
@@ -414,7 +413,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_party_of_proletariat
-		icon = GFX_goal_generic_party_proletariat
+		icon = GFX_goal_generic_revolutionary_government
 		cost = 6
 		relative_position_id = gen_adventures_in_politics
 		mutually_exclusive = { focus = gen_democratic_decentralization }
@@ -434,7 +433,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_collectivist_democracy
-		icon = GFX_goal_generic_Collectivist_Democracy
+		icon = GFX_goal_generic_workers_democracy
 		cost = 6
 		relative_position_id = gen_adventures_in_politics
 		x = 4
@@ -454,7 +453,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_worker_liberation
-		icon = GFX_goal_generic_worker_liberation
+		icon = GFX_focus_generic_workers_and_farmers_rise
 		cost = 6
 		relative_position_id = gen_adventures_in_politics
 		x = 4
@@ -474,7 +473,7 @@ focus_tree = {
 	
 	focus = {
 		id = gen_genesis_of_a_nation
-		icon = GFX_goal_generic_genesis_of_a_nation
+		icon = GFX_goal_generic_national_unity
 		cost = 6
 		relative_position_id = gen_adventures_in_politics
 		x = 0
@@ -494,7 +493,7 @@ focus_tree = {
 
 	focus = {
 		id = gen_economic_modernization
-		icon = GFX_goal_generic_economic_modernization
+		icon = GFX_goal_generic_cash_stimulus_plan
 		cost = 6
 		x = 18
 		y = 0
@@ -511,7 +510,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_factory_plants
-		icon = GFX_goal_generic_factory_plants
+		icon = GFX_goal_generic_improve_industry
 		relative_position_id = gen_economic_modernization
 		cost = 6
 		x = -1
@@ -549,7 +548,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_military_depots
-		icon = GFX_goal_generic_military_depots
+		icon = GFX_goal_generic_construct_mil_factory
 		relative_position_id = gen_economic_modernization
 		cost = 6
 		x = 1
@@ -587,7 +586,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_forges_of_nation
-		icon = GFX_goal_generic_forges_of_nation
+		icon = GFX_generic_heavy_industry
 		relative_position_id = gen_economic_modernization
 		cost = 6
 		x = -1
@@ -619,7 +618,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_workshops_factories
-		icon = GFX_goal_generic_workshop_factories
+		icon = GFX_focus_generic_mass_production
 		relative_position_id = gen_economic_modernization
 		cost = 6
 		x = 1
@@ -657,7 +656,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_improve_our_infrastructure
-		icon = GFX_goal_generic_Improve_Our_Infrastructure
+		icon = GFX_goal_generic_railroad
 		relative_position_id = gen_economic_modernization
 		cost = 6
 		x = -3
@@ -713,7 +712,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_labor_drive
-		icon = GFX_goal_generic_labor_drive
+		icon = GFX_focus_generic_workers
 		relative_position_id = gen_economic_modernization
 		cost = 6
 		x = 1
@@ -734,7 +733,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_development_scheme
-		icon = GFX_goal_generic_dev_scheme
+		icon = GFX_focus_generic_industry_investment
 		relative_position_id = gen_economic_modernization
 		cost = 6
 		x = -3
@@ -763,7 +762,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_electronics_processing
-		icon = GFX_goal_generic_electronics_processing
+		icon = GFX_goal_generic_lightbulb
 		relative_position_id = gen_economic_modernization
 		cost = 6
 		x = 1
@@ -784,7 +783,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_resource_prospection
-		icon = GFX_goal_generic_resource_prospection
+		icon = GFX_focus_generic_mineral_prospecting
 		relative_position_id = gen_economic_modernization
 		cost = 6
 		x = -1
@@ -815,7 +814,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_highest_science
-		icon = GFX_goal_generic_highest_science
+		icon = GFX_focus_research2
 		relative_position_id = gen_economic_modernization
 		cost = 6
 		x = -1
@@ -833,7 +832,7 @@ focus_tree = {
 
 	focus = {
 		id = gen_militarization
-		icon = GFX_goal_generic_militarization
+		icon = GFX_goal_generic_army_training
 		cost = 6
 		x = 24
 		y = 0
@@ -852,7 +851,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_weapons_research
-		icon = GFX_goal_generic_weapons_research
+		icon = GFX_focus_generic_military_equipment
 		relative_position_id = gen_militarization
 		cost = 6
 		x = -1
@@ -874,7 +873,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_wargames_field_tests
-		icon = GFX_goal_generic_wargame_field_tests
+		icon = GFX_focus_generic_combined_arms
 		relative_position_id = gen_militarization
 		cost = 6
 		x = 1
@@ -891,7 +890,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_planes_trains_automobiles
-		icon = GFX_goal_generic_planes_trains_automobile
+		icon = GFX_goal_generic_mechanized_infantry
 		relative_position_id = gen_militarization
 		cost = 6
 		x = -3
@@ -922,7 +921,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_tank_tech_advancements
-		icon = GFX_goal_generic_tank_tech_advancements
+		icon = GFX_goal_generic_army_tanks3
 		relative_position_id = gen_militarization
 		cost = 6
 		x = 3
@@ -943,7 +942,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_quantity_doctrine
-		icon = GFX_goal_generic_quantity_doctrine
+		icon = GFX_goal_generic_join_faction
 		relative_position_id = gen_militarization
 		cost = 6
 		x = -1
@@ -979,7 +978,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_quality_doctrine
-		icon = GFX_goal_generic_quality_doctrine
+		icon = GFX_goal_generic_corporatism
 		relative_position_id = gen_militarization
 		cost = 6
 		x = 1
@@ -1015,7 +1014,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_man_thousand_bullets
-		icon = GFX_goal_generic_man_thousand_bullets
+		icon = GFX_goal_generic_artillery_factories
 		relative_position_id = gen_militarization
 		cost = 6
 		x = -2
@@ -1038,7 +1037,7 @@ focus_tree = {
 
 	focus = {
 		id = gen_thousand_bullets_man
-		icon = GFX_goal_generic_thousand_bullets_man
+		icon = GFX_focus_generic_army_attack
 		relative_position_id = gen_militarization
 		cost = 6
 		x = 2
@@ -1060,7 +1059,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_armor_of_masses
-		icon = GFX_goal_generic_armor_of_masses
+		icon = GFX_goal_generic_mechanized_wave
 		relative_position_id = gen_militarization
 		cost = 6
 		x = -3
@@ -1084,7 +1083,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_armor_of_gods
-		icon = GFX_goal_generic_armor_of_gods
+		icon = GFX_focus_generic_heavy_tank
 		relative_position_id = gen_militarization
 		cost = 6
 		x = 3
@@ -1108,7 +1107,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_common_soldier
-		icon = GFX_goal_generic_common_soldier
+		icon = GFX_focus_generic_manpower
 		relative_position_id = gen_militarization
 		cost = 6
 		x = -1
@@ -1126,7 +1125,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_warrior_soldier
-		icon = GFX_goal_generic_warrior_soldier
+		icon = GFX_goal_generic_special_forces
 		relative_position_id = gen_militarization
 		cost = 6
 		x = 1
@@ -1148,7 +1147,7 @@ focus_tree = {
 	
 	focus = {
 		id = gen_skies_and_seas
-		icon = GFX_goal_generic_skies_and_seas
+		icon = GFX_goal_generic_sea_and_air
 		cost = 6
 		x = 30
 		y = 0
@@ -1170,7 +1169,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_combat_support_roles
-		icon = GFX_goal_generic_combat_support_roles
+		icon = GFX_goal_generic_air_CAS_new
 		relative_position_id = gen_skies_and_seas
 		cost = 6
 		x = -1
@@ -1192,7 +1191,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_dockyard_buildup
-		icon = GFX_goal_generic_dockyard_buildup
+		icon = GFX_goal_generic_naval_industry
 		relative_position_id = gen_skies_and_seas
 		cost = 6
 		x = 1
@@ -1235,7 +1234,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_capitol_airbase
-		icon = GFX_goal_generic_capitol_airbase
+		icon = GFX_goal_generic_airports
 		relative_position_id = gen_skies_and_seas
 		cost = 6
 		x = -1
@@ -1258,7 +1257,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_submarine_effort
-		icon = GFX_goal_generic_submarine_effort
+		icon = GFX_goal_generic_naval_submarine2
 		relative_position_id = gen_skies_and_seas
 		cost = 6
 		x = 1
@@ -1279,7 +1278,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_jets_copters
-		icon = GFX_goal_generic_jets_and_copters
+		icon = GFX_goal_generic_air_jet_2
 		relative_position_id = gen_skies_and_seas
 		cost = 6
 		x = -1
@@ -1305,7 +1304,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_destroyers_cruisers
-		icon = GFX_goal_generic_destroyers_cruisers
+		icon = GFX_goal_generic_naval_cruiser2
 		relative_position_id = gen_skies_and_seas
 		cost = 6
 		x = 3
@@ -1331,7 +1330,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_dogfight_training
-		icon = GFX_goal_generic_dogfight_training
+		icon = GFX_goal_generic_air_command
 		relative_position_id = gen_skies_and_seas
 		cost = 6
 		x = -1
@@ -1353,7 +1352,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_highseas_excersizes
-		icon = GFX_goal_generic_highseas_excersizes
+		icon = GFX_goal_generic_sea_focused_navy2
 		relative_position_id = gen_skies_and_seas
 		cost = 6
 		x = 3
@@ -1375,7 +1374,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_fuel_control
-		icon = GFX_goal_generic_fuel_control
+		icon = GFX_focus_generic_stockpile_fuel
 		relative_position_id = gen_skies_and_seas
 		cost = 6
 		x = 1
@@ -1403,7 +1402,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_plan_ports
-		icon = GFX_goal_generic_plan_ports
+		icon = GFX_goal_generic_naval_base
 		relative_position_id = gen_skies_and_seas
 		cost = 6
 		x = 1
@@ -1439,7 +1438,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_forward_development
-		icon = GFX_goal_generic_forward_development
+		icon = GFX_focus_generic_central_planning
 		relative_position_id = gen_militarization
 		cost = 6
 		x = -2
@@ -1467,7 +1466,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_boundless_military_science
-		icon = GFX_goal_generic_boundless_military_science
+		icon = GFX_focus_generic_socialist_science
 		relative_position_id = gen_militarization
 		cost = 6
 		x = 2
@@ -1491,7 +1490,7 @@ focus_tree = {
 
 	focus = {
 		id = gen_approach_world_powers
-		icon = GFX_goal_generic_approach_world_powers
+		icon = GFX_goal_generic_globe
 		cost = 5
 		relative_position_id = gen_adventures_in_politics
 		x = 0
@@ -1508,7 +1507,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gen_new_allies_or_confidence
-		icon = GFX_goal_generic_new_allies_or_confidence
+		icon = GFX_goal_generic_major_alliance
 		cost = 5
 		relative_position_id = gen_adventures_in_politics
 		x = 0

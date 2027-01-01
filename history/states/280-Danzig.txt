@@ -4,8 +4,6 @@ state={
 	name="STATE_280"
 
 	history={
-		owner = DNZ
-		owner = GER
 		add_core_of = GER
 		buildings = {
 			infrastructure = 4

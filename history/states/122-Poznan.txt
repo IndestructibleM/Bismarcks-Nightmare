@@ -6,7 +6,6 @@ state={
 		833 4226 4870 6219 11571 11687 11746 
 	}
 	history={
-		owner = RUS
 		
 		add_core_of = POL
 		owner = GER

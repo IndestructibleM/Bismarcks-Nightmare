@@ -5,7 +5,6 @@ state={
 		20128 
 	}
 	history={
-		owner = SER
 		add_core_of = YUG
 		owner = CRO
 		add_core_of = CRO

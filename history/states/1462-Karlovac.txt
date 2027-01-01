@@ -4,8 +4,7 @@ state={
 	name="STATE_1462"
 
 	history={
-		owner = SER
-		owner = AUS add_core_of = AUS
+		add_core_of = AUS
 		owner = CRO
 		add_core_of = CRO
 		add_core_of = BHC

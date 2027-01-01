@@ -67,6 +67,7 @@ ideologies = {
 
 			reactionary_test = {}
 			reactionary_nationalism = { }
+			absolute_monarchism = {}
 			### NEW
 
 		}

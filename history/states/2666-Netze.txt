@@ -5,7 +5,6 @@ state={
 		4806 11425 11481 
 	}
 	history={
-		owner = GER
 		add_core_of = GER
 		buildings = {
 			infrastructure = 3
@@ -21,7 +20,6 @@ state={
 		}
 		add_core_of = PRE
 		add_core_of = POM
-		owner = GER
 		add_core_of = WSP
 		owner = GER
 	}

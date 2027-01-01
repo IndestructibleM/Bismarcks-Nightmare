@@ -1262,7 +1262,7 @@
  assorted_laws: "Assorted Laws"
 
  oligarchy: "Oligarchy"
- tratocracy: "Stratocracy"
+ stratocracy: "Stratocracy"
  warlordism: "Warlordism"
  colonial_gov: "Colonial Government"
  abs_monarchy: "Absolute Monarchy"
@@ -1271,7 +1271,7 @@
  soviet_democracy: "Council Republic"
  partystate: "Party-State"
  totalitarianism: "Totalitarianism"
-
+ 
  taxation: "Taxation Policy"
  taxation1: "Low Taxation"
  taxation2: "Moderate Taxation"

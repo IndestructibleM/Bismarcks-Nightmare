@@ -133,7 +133,13 @@ characters={
 			}		
 		}
 		country_leader= {
-			ideology = reactionary_nationalism
+			ideology = absolute_monarchism
+			traits={  }
+			expire="1965.1.1.1"
+			id=-1
+		}
+		country_leader= {
+			ideology = monarchism
 			traits={  }
 			expire="1965.1.1.1"
 			id=-1

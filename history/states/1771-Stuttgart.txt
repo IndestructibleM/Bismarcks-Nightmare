@@ -6,7 +6,6 @@ state={
 		aluminium=4
 	}
 	history={
-		owner = GER
 		victory_points = {
 			1598 40 #Stuttgart
 		}

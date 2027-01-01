@@ -9,8 +9,7 @@ ideas = {
 				stability_factor = -0.075
 				liberalism_drift = 0.02
 				socialism_drift = 0.02
-				political_power_factor = -0.15
-				conscription_factor = -0.075
+				political_power_factor = -0.10
 				factory_energy_consumption = 0.1
 			}
 		}
@@ -23,7 +22,32 @@ ideas = {
 				economy_cost_factor = 0.5
 				consumer_goods_factor = 0.2
 				production_factory_efficiency_gain_factor = -0.15
-				production_factory_max_efficiency_factor = -0.075
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
+		RUS_economic_cartelization_2 = {
+			name = RUS_economic_cartelization_2
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = ARG_political_corruption_modifier
+			modifier = {
+				economy_cost_factor = 0.35
+				consumer_goods_factor = 0.15
+				production_factory_efficiency_gain_factor = -0.075
+				production_factory_max_efficiency_factor = 0.10
+			}
+		}
+		RUS_economic_cartelization_3 = {
+			name = RUS_economic_cartelization_3
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = ARG_political_corruption_modifier
+			modifier = {
+				economy_cost_factor = 0.15
+				production_factory_efficiency_gain_factor = 0.05
+				production_factory_max_efficiency_factor = 0.10
 			}
 		}
 		RUS_realities_of_russification_1 = {
@@ -36,7 +60,33 @@ ideas = {
 				resistance_target = 0.08
 				consumer_goods_expected_value = 0.05
 				compliance_growth = -0.15
-				political_power_factor = -0.25
+				political_power_factor = -0.20
+			}
+		}
+		RUS_realities_of_russification_1 = {
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = chi_war_of_resistance3
+			modifier = {
+				non_core_manpower = -0.35
+				resistance_target = 0.08
+				consumer_goods_expected_value = 0.05
+				compliance_growth = -0.15
+				political_power_factor = -0.20
+			}
+		}
+		RUS_realities_of_russification_2 = {
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = chi_war_of_resistance3
+			modifier = {
+				non_core_manpower = -0.35
+				resistance_target = 0.05
+				consumer_goods_expected_value = 0.05
+				compliance_growth = -0.10
+				political_power_factor = -0.10
 			}
 		}
 		RUS_prestige_of_empire_2 = {
@@ -45,10 +95,8 @@ ideas = {
 			}
 			picture = SOV_the_true_tsars
 			modifier = {
-				political_power_gain = 0.05
+				political_power_gain = 0.08
 				defensive_war_stability_factor = 0.1
-				despotism_drift = 0.02
-				ultranationalism_drift = 0.02
 				conscription_factor = 0.1
 				war_support_factor = 0.1
 				army_core_defence_factor = 0.1
