@@ -89,10 +89,7 @@ if = {
 #	}
 #}
 
-set_autonomy = {
-	target = BNT
-	autonomy_type = integrated_puppet
-}
+puppet = BNT
 
 #Start Horty as neutral if DOD
 recruit_character = HUN_miklos_horthy
